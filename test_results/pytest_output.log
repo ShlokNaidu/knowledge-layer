@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.6, pytest-9.1.1, pluggy-1.6.0 -- /app/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /app
+configfile: pytest.ini
+plugins: anyio-4.14.1, asyncio-1.4.0, respx-0.23.1
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=session, asyncio_default_test_loop_scope=session
+collecting ... collected 8 items
+
+tests/integration/test_repositories.py::test_document_crud_and_cascade PASSED [ 12%]
+tests/integration/test_repositories.py::test_uow_rollback PASSED         [ 25%]
+tests/integration/test_retrieval_smoke.py::test_retrieval_quality_smoke PASSED [ 37%]
+tests/integration/test_vector_store.py::test_vector_store_similarity_search PASSED [ 50%]
+tests/unit/test_embeddings.py::test_embed_single_success PASSED          [ 62%]
+tests/unit/test_embeddings.py::test_embed_many_batching PASSED           [ 75%]
+tests/unit/test_embeddings.py::test_embed_retry_on_rate_limit PASSED     [ 87%]
+tests/unit/test_embeddings.py::test_embed_failure_raises_domain_exception PASSED [100%]
+
+=============================== warnings summary ===============================
+knowledge_service/infrastructure/database/models/base.py:3
+  /app/knowledge_service/infrastructure/database/models/base.py:3: MovedIn20Warning: The ``declarative_base()`` function is now available as sqlalchemy.orm.declarative_base(). (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    Base = declarative_base()
+
+.venv/lib/python3.14/site-packages/_pytest/config/__init__.py:1624
+  /app/.venv/lib/python3.14/site-packages/_pytest/config/__init__.py:1624: PytestConfigWarning: No files were found in testpaths; consider removing or adjusting your testpaths configuration. Searching recursively from the current directory instead.
+    self.args, self.args_source = self._decide_args(
+
+tests/integration/test_repositories.py: 6 warnings
+tests/integration/test_retrieval_smoke.py: 15 warnings
+tests/integration/test_vector_store.py: 4 warnings
+  /app/.venv/lib/python3.14/site-packages/pydantic/main.py:263: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+
+tests/integration/test_retrieval_smoke.py::test_retrieval_quality_smoke
+tests/integration/test_retrieval_smoke.py::test_retrieval_quality_smoke
+tests/integration/test_retrieval_smoke.py::test_retrieval_quality_smoke
+tests/integration/test_retrieval_smoke.py::test_retrieval_quality_smoke
+tests/integration/test_retrieval_smoke.py::test_retrieval_quality_smoke
+tests/integration/test_vector_store.py::test_vector_store_similarity_search
+tests/integration/test_vector_store.py::test_vector_store_similarity_search
+  /app/.venv/lib/python3.14/site-packages/sqlalchemy/sql/schema.py:3623: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    return util.wrap_callable(lambda ctx: fn(), fn)  # type: ignore
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 34 warnings in 9.64s ========================

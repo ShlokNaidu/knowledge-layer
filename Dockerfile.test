@@ -1,0 +1,23 @@
+FROM python:3.12-slim
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install uv
+RUN curl -LsSf https://astral.sh/uv/install.sh | env UV_INSTALL_DIR="/usr/local/bin" sh
+
+WORKDIR /app
+COPY pyproject.toml .
+
+RUN uv venv && uv pip install -e . --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+RUN uv pip install pytest pytest-asyncio respx
+
+COPY . .
+
+# Run script to run migrations, tests, and benchmarks
+COPY run_tests.sh /app/run_tests.sh
+RUN chmod +x /app/run_tests.sh
+
+CMD ["/app/run_tests.sh"]

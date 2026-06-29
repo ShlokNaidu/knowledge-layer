@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  test_db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: knowledge_test_db
+    ports:
+      - "5433:5432"
+
+  tester:
+    build: 
+      context: .
+      dockerfile: Dockerfile.test
+    environment:
+      - APP_ENV=test
+      - DB_HOST=test_db
+      - DB_DB_NAME=knowledge_test_db
+      - OPENAI_API_KEY=test-sk
+    depends_on:
+      - test_db
+    volumes:
+      - ./test_results:/app/test_results
