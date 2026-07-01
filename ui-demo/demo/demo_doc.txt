@@ -1,0 +1,1 @@
+This is a demonstration document for the Knowledge Service. The system supports full text chunking, embedding, and hybrid retrieval. Let's make sure it can answer a question about the demonstration document's capability to do hybrid retrieval.

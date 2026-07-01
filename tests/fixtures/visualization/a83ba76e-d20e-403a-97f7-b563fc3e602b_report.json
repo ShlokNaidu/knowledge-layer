@@ -1,0 +1,102 @@
+{
+  "report_id": "req_forecast_001",
+  "session_id": "a83ba76e-d20e-403a-97f7-b563fc3e602b",
+  "title": "Data Analysis Report",
+  "document_type": "data_report",
+  "template_name": "professional",
+  "callback_url": "https://my-visualization-agent-url/api/document-ready",
+  "export_formats": [
+    "pdf",
+    "pptx",
+    "docx"
+  ],
+  "source_material": {
+    "dataset_summary": {
+      "rows": 24,
+      "columns": 6,
+      "duplicate_rows": 0,
+      "missing_values": 0
+    },
+    "executive_summary": "",
+    "insights": [
+      {
+        "title": "Statistical Finding",
+        "description": "Revenue and profit have a perfect positive correlation (1.0).",
+        "supporting_evidence": "1.0",
+        "confidence_level": "High"
+      },
+      {
+        "title": "Statistical Finding",
+        "description": "Sales are negatively correlated with both revenue and profit.",
+        "supporting_evidence": "Dataset trends and metrics",
+        "confidence_level": "High"
+      },
+      {
+        "title": "Statistical Finding",
+        "description": "There are 5 detected outliers in the data.",
+        "supporting_evidence": "5",
+        "confidence_level": "High"
+      },
+      {
+        "title": "Statistical Finding",
+        "description": "The top charts for visualization are Sales Over Time, Sales by Date, and Revenue vs Sales.",
+        "supporting_evidence": "Dataset trends and metrics",
+        "confidence_level": "High"
+      }
+    ],
+    "visualizations": [
+      {
+        "title": "Sales Over Time",
+        "chart_type": "line",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1781676626/data_visualization_agent/wkshtx5jyhwg7jduph99.png"
+      },
+      {
+        "title": "Sales by Date",
+        "chart_type": "bar",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1781676625/data_visualization_agent/fkndfihtogr0hy46wsfo.png"
+      },
+      {
+        "title": "Revenue vs Sales",
+        "chart_type": "scatter",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1781676625/data_visualization_agent/eroak4m5akq9vwxa8mcj.png"
+      },
+      {
+        "title": "Correlation Analysis Heatmap",
+        "chart_type": "heatmap",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1781676631/data_visualization_agent/d6fkmwa1ar5sv5vofkfi.png"
+      }
+    ],
+    "forecast": {
+      "target_column": "Revenue",
+      "date_column": "Date",
+      "periods": 3,
+      "method": "Linear Regression",
+      "historical_mean": 1779666.6666666667,
+      "forecasted_mean": 2896695.238095237,
+      "forecasted_total": 8690085.71428571,
+      "chart_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1781677975/data_visualization_agent/hnfmhv0eshg6nlxfv2ag.png",
+      "explanation": "Based on the linear regression analysis, our forecast indicates a significant upward trend in Revenue over the next quarter. The historical mean Revenue is approximately USD 1,779,667. \n\nThe forecasted values suggest a substantial increase in Revenue, with projected figures of USD 2,648,467 for July 2026, USD 2,896,695 for August 2026, and USD 3,144,923 for September 2026. The total forecasted Revenue for the quarter is approximately USD 8,690,086.\n\nThis forecast implies a strong growth trajectory, with Revenue expected to exceed the historical mean by a considerable margin. However, it is essential to consider potential factors that may influence actual Revenue, such as market fluctuations, seasonal variations, and external factors, to ensure the accuracy of this forecast."
+    },
+    "what_if_analysis": [],
+    "whatif": {},
+    "ai_assistant": {
+      "chat_history": [
+        {
+          "role": "user",
+          "content": "Which metric is performing best in this dataset?"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on the provided dataset, the 'Revenue' metric has the highest total value, with a total of USD 10,678,000.00, and the highest growth percentage of 10.48%. Additionally, the 'Revenue' and 'Profit' metrics have a strong positive correlation, indicating that an increase in revenue is likely to result in an increase in profit. Therefore, in terms of overall performance, 'Revenue' appears to be the best-performing metric in this dataset."
+        }
+      ],
+      "latest_question": "Which metric is performing best in this dataset?",
+      "latest_answer": "Based on the provided dataset, the 'Revenue' metric has the highest total value, with a total of USD 10,678,000.00, and the highest growth percentage of 10.48%. Additionally, the 'Revenue' and 'Profit' metrics have a strong positive correlation, indicating that an increase in revenue is likely to result in an increase in profit. Therefore, in terms of overall performance, 'Revenue' appears to be the best-performing metric in this dataset."
+    },
+    "recommendations": [
+      "Investigate the 5 detected outliers to determine their cause and potential impact on the business.",
+      "Focus on increasing revenue, as it has a direct positive impact on profit.",
+      "Develop strategies to improve sales, considering their negative correlation with revenue and profit."
+    ]
+  }
+}

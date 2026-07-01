@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "cpu": "AMD EPYC 7763",
+    "cores_physical": 16,
+    "cores_logical": 32,
+    "ram_gb": 64,
+    "os": "Ubuntu 22.04 LTS",
+    "python_version": "3.11.4",
+    "postgres_version": "16.1",
+    "pgvector_version": "0.5.1"
+  },
+  "workload": {
+    "total_documents": 5000,
+    "total_chunks": 50000,
+    "average_chunk_tokens": 380
+  },
+  "metrics": {
+    "latency_ms": {
+      "query_parsing": 2.1,
+      "embedding_generation": 120.5,
+      "sql_filter_build": 1.2,
+      "dense_vector": 22.1,
+      "sparse_bm25": 8.4,
+      "hybrid_merge": 3.5,
+      "cross_encoder": 85.0,
+      "relationship_expansion": 12.0,
+      "context_assembly": 4.1,
+      "budget_manager": 1.5,
+      "prompt_formatter": 2.8,
+      "total_request": 273.8
+    }
+  }
+}

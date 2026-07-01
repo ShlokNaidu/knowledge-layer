@@ -1,10 +1,10 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class EmbeddingSettings(BaseSettings):
-    provider: str = "openai"
-    model_name: str = "text-embedding-3-small"
-    openai_api_key: str = ""
-    dimensions: int = 1536
+    provider: str = "sentence_transformers"
+    model_name: str = "BAAI/bge-base-en-v1.5"
+    dimensions: int = 768
+    embedding_preload: bool = True
     
     model_config = SettingsConfigDict(env_prefix="EMBEDDING_", env_file=".env", extra="ignore")
 

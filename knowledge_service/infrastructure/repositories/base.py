@@ -33,6 +33,11 @@ class SQLAlchemyBaseRepository(BaseRepository[ModelType], Generic[ModelType, DBM
         db_obj = result.scalar_one_or_none()
         return self._to_domain(db_obj) if db_obj else None
 
+    async def list(self, skip: int = 0, limit: int = 100) -> List[ModelType]:
+        stmt = select(self.db_model_cls).offset(skip).limit(limit)
+        result = await self.session.execute(stmt)
+        return [self._to_domain(db_obj) for db_obj in result.scalars().all()]
+
     async def bulk_insert(self, objs: List[ModelType]) -> None:
         db_objs = [self._to_db(obj) for obj in objs]
         self.session.add_all(db_objs)
@@ -46,3 +51,9 @@ class SQLAlchemyBaseRepository(BaseRepository[ModelType], Generic[ModelType, DBM
     async def bulk_delete(self, ids: List[UUID]) -> None:
         stmt = delete(self.db_model_cls).where(self.db_model_cls.id.in_(ids))
         await self.session.execute(stmt)
+
+    async def count(self) -> int:
+        from sqlalchemy import func
+        stmt = select(func.count()).select_from(self.db_model_cls)
+        result = await self.session.execute(stmt)
+        return result.scalar()

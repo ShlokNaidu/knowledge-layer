@@ -5,6 +5,7 @@ from sqlalchemy import select, delete, update
 from knowledge_service.domain.interfaces.vector_store import VectorStoreInterface, ScoredChunk
 from knowledge_service.domain.models.chunk import Chunk
 from knowledge_service.infrastructure.database.models.chunk import DBChunk, DBEmbedding
+from knowledge_service.infrastructure.database.models.document import DBDocument
 
 class PgVectorStore(VectorStoreInterface):
     def __init__(self, session_factory):
@@ -48,14 +49,22 @@ class PgVectorStore(VectorStoreInterface):
             await session.execute(delete(DBEmbedding).where(DBEmbedding.chunk_id.in_(chunk_ids)))
             await session.commit()
 
-    async def similarity_search(self, query_vector: List[float], top_k: int) -> List[ScoredChunk]:
+    async def similarity_search(self, query_vector: List[float], top_k: int, filters: Dict[str, Any] = None) -> List[ScoredChunk]:
         async with self.session_factory() as session:
             stmt = (
                 select(DBChunk, DBEmbedding.embedding.cosine_distance(query_vector).label("distance"))
                 .join(DBEmbedding, DBChunk.id == DBEmbedding.chunk_id)
-                .order_by("distance")
-                .limit(top_k)
+                .join(DBDocument, DBChunk.document_id == DBDocument.id)
             )
+            
+            if filters:
+                if filters.get("user_id"):
+                    stmt = stmt.where(DBDocument.metadata_["user_id"].astext == str(filters["user_id"]))
+                if filters.get("source_agent"):
+                    stmt = stmt.where(DBDocument.source_agent_id == filters["source_agent"])
+                # Could add other specific filters here
+                
+            stmt = stmt.order_by("distance").limit(top_k)
             result = await session.execute(stmt)
             scored_chunks = []
             for db_chunk, distance in result.all():

@@ -1,0 +1,464 @@
+{
+  "document_category": "Unknown",
+  "document_type": "unknown",
+  "extraction_strategy": "NarrativeSynthesis",
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "",
+    "author": "DELL",
+    "subject": "",
+    "keywords": "",
+    "creator": "Microsoft® Word 2021",
+    "producer": "Microsoft® Word 2021",
+    "creationDate": "D:20260131175640+05'30'",
+    "modDate": "D:20260131195439+05'30'",
+    "trapped": "",
+    "encryption": null,
+    "pdf_toc": [
+      [
+        1,
+        "Blank Page",
+        2
+      ],
+      [
+        1,
+        "Blank Page",
+        8
+      ],
+      [
+        1,
+        "Blank Page",
+        231
+      ]
+    ]
+  },
+  "completeness": {
+    "average_score": 1
+  },
+  "confidence": {
+    "overall": 0.5
+  },
+  "low_confidence_sections": [],
+  "structured_data": {
+    "line_items": [
+      {
+        "col_0": "recommends under clauses (1) and (3) of article 117, read with clause (1) of article 274, of the",
+        "The President, having been informed of the subject matter of the proposed Bill,": ""
+      },
+      {
+        "col_0": "Constitution of India, the introduction of the Finance Bill, 2026 to the Lok Sabha and also",
+        "The President, having been informed of the subject matter of the proposed Bill,": ""
+      },
+      {
+        "col_0": "recommends to the Lok Sabha the consideration of the Bill.",
+        "The President, having been informed of the subject matter of the proposed Bill,": ""
+      },
+      {
+        "It is proposed to amend the said sub- clause so as to substitute the word “certificate”": "with the words “certificate of registration”."
+      },
+      {
+        "It is further proposed to amend the said sub-section so as to insert reference to": "designated authority as appointed by the respective State Governments under the Inland"
+      },
+      {
+        "It is further proposed to amend the said sub-section so as to insert reference to": "Vessels Act, 2021."
+      },
+      {
+        "It is further proposed to amend the said sub-section so as to insert reference to": "Sub-section (17) of the said section provides that the average of net tonnage shall be"
+      },
+      {
+        "It is further proposed to amend the said sub-section so as to insert reference to": "computed in the manner prescribed, in consultation with the Director-General of Shipping."
+      },
+      {
+        "It is further proposed to amend the said sub-section so as to insert reference to": "It is also proposed to amend the said sub-section so as to insert reference to the Inland"
+      },
+      {
+        "It is further proposed to amend the said sub-section so as to insert reference to": "Waterways Authority of India."
+      },
+      {
+        "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "collected at source for the purpose of sale of––"
+      },
+      {
+        "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(i) alcoholic liquor for human consumption;"
+      },
+      {
+        "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(ii) tendu leaves;"
+      },
+      {
+        "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(iii) scrap; and"
+      },
+      {
+        "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(iv) minerals being coal or lignite or iron ore,"
+      }
+    ]
+  },
+  "discovered_insights": [],
+  "entity_memory": [],
+  "conflicts": [],
+  "raw_tables": [
+    {
+      "table_id": "p112_t0",
+      "type": "Generic",
+      "data": [
+        {
+          "col_0": "",
+          "Declaration under the Provisional Collection of Taxes Act, 2023": "It is hereby declared that it is expedient in the public interest that the provisions of sub-clause (a) of clause 136 of this Bill shall have immediate effect under the Provisional Collection of Taxes Act, 2023.",
+          "col_2": "50 of 2023."
+        }
+      ]
+    },
+    {
+      "table_id": "p138_t0",
+      "type": "Financial",
+      "data": [
+        {
+          "TABLE 1": "Sl. No.",
+          "col_1": "Person",
+          "col_2": "Rate of surcharge"
+        },
+        {
+          "TABLE 1": "A",
+          "col_1": "B",
+          "col_2": "C"
+        },
+        {
+          "TABLE 1": "1.",
+          "col_1": "(i) Every individual; or (ii) Hindu undivided family; or (iii) association of persons, except in a case of an association of persons consisting of only companies as its members, whether incorporated or not; or (iv) body of individuals, whether incorporated or not; or (v) every artificial juridical person referred to in section 2(77)(g) of the said Act.",
+          "col_2": "(i) Where the total income (including dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 5000000 but does not exceed ₹ 10000000, at the rate of 10%; (ii) where the total income (including dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 10000000 but does not exceed ₹ 20000000, at the rate of 15%; (iii) where the total income (excluding dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 20000000 but does not exceed ₹ 50000000, at the rate of 25%; (iv) where the total income (excluding dividend income or capital gains under the provisions"
+        }
+      ]
+    },
+    {
+      "table_id": "p139_t0",
+      "type": "Financial",
+      "data": [
+        {
+          "col_0": "2.",
+          "col_1": "Association of persons consisting of only companies as its members.",
+          "of sections 196, 197 and 198 of the said Act) exceeds ₹ 50000000, at the rate of 37%; (v) where the total income (including dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 20000000, but is not covered in (iii) and (iv) above, at the rate of 15%; (vi) where the total income includes any dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act, the rate of surcharge on the amount of income-tax computed in respect of that part of income shall not exceed 15% and the provisions of clause (i) or (ii), as the case may be, shall apply accordingly.": "(i) Where the total income exceeds ₹ 5000000 but does not exceed ₹ 10000000, at the rate of 10%; (ii) where the total income exceeds ₹ 10000000, at the rate of 15%."
+        },
+        {
+          "col_0": "3.",
+          "col_1": "Every co-operative society.",
+          "of sections 196, 197 and 198 of the said Act) exceeds ₹ 50000000, at the rate of 37%; (v) where the total income (including dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 20000000, but is not covered in (iii) and (iv) above, at the rate of 15%; (vi) where the total income includes any dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act, the rate of surcharge on the amount of income-tax computed in respect of that part of income shall not exceed 15% and the provisions of clause (i) or (ii), as the case may be, shall apply accordingly.": "(i) Where the total income exceeds ₹ 10000000 but does not exceed ₹ 100000000, at the rate of 7%; (ii) where the total income exceeds ₹ 100000000, at the rate of 12%."
+        },
+        {
+          "col_0": "4.",
+          "col_1": "Every firm or local authority.",
+          "of sections 196, 197 and 198 of the said Act) exceeds ₹ 50000000, at the rate of 37%; (v) where the total income (including dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 20000000, but is not covered in (iii) and (iv) above, at the rate of 15%; (vi) where the total income includes any dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act, the rate of surcharge on the amount of income-tax computed in respect of that part of income shall not exceed 15% and the provisions of clause (i) or (ii), as the case may be, shall apply accordingly.": "Where the total income exceeds ₹ 10000000, at the rate of 12%."
+        },
+        {
+          "col_0": "5.",
+          "col_1": "Every domestic company.",
+          "of sections 196, 197 and 198 of the said Act) exceeds ₹ 50000000, at the rate of 37%; (v) where the total income (including dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 20000000, but is not covered in (iii) and (iv) above, at the rate of 15%; (vi) where the total income includes any dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act, the rate of surcharge on the amount of income-tax computed in respect of that part of income shall not exceed 15% and the provisions of clause (i) or (ii), as the case may be, shall apply accordingly.": "(i) Where the total income exceeds ₹ 10000000 but does not exceed ₹ 100000000, at the rate of 7%; (ii) where the total income exceeds ₹ 100000000, at the rate of 12%."
+        },
+        {
+          "col_0": "6.",
+          "col_1": "Every company, other than a domestic company.",
+          "of sections 196, 197 and 198 of the said Act) exceeds ₹ 50000000, at the rate of 37%; (v) where the total income (including dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act) exceeds ₹ 20000000, but is not covered in (iii) and (iv) above, at the rate of 15%; (vi) where the total income includes any dividend income or capital gains under the provisions of sections 196, 197 and 198 of the said Act, the rate of surcharge on the amount of income-tax computed in respect of that part of income shall not exceed 15% and the provisions of clause (i) or (ii), as the case may be, shall apply accordingly.": "(i) Where the total income exceeds ₹ 10000000 but does not exceed ₹ 100000000, at the rate of 2%;"
+        }
+      ]
+    },
+    {
+      "table_id": "p170_t0",
+      "type": "Transactional",
+      "data": [
+        {
+          "col_0": "recommends under clauses (1) and (3) of article 117, read with clause (1) of article 274, of the",
+          "The President, having been informed of the subject matter of the proposed Bill,": ""
+        },
+        {
+          "col_0": "Constitution of India, the introduction of the Finance Bill, 2026 to the Lok Sabha and also",
+          "The President, having been informed of the subject matter of the proposed Bill,": ""
+        },
+        {
+          "col_0": "recommends to the Lok Sabha the consideration of the Bill.",
+          "The President, having been informed of the subject matter of the proposed Bill,": ""
+        }
+      ]
+    },
+    {
+      "table_id": "p195_t0",
+      "type": "Transactional",
+      "data": [
+        {
+          "It is proposed to amend the said sub- clause so as to substitute the word “certificate”": "with the words “certificate of registration”."
+        }
+      ]
+    },
+    {
+      "table_id": "p196_t0",
+      "type": "Transactional",
+      "data": [
+        {
+          "It is further proposed to amend the said sub-section so as to insert reference to": "designated authority as appointed by the respective State Governments under the Inland"
+        },
+        {
+          "It is further proposed to amend the said sub-section so as to insert reference to": "Vessels Act, 2021."
+        },
+        {
+          "It is further proposed to amend the said sub-section so as to insert reference to": "Sub-section (17) of the said section provides that the average of net tonnage shall be"
+        },
+        {
+          "It is further proposed to amend the said sub-section so as to insert reference to": "computed in the manner prescribed, in consultation with the Director-General of Shipping."
+        },
+        {
+          "It is further proposed to amend the said sub-section so as to insert reference to": "It is also proposed to amend the said sub-section so as to insert reference to the Inland"
+        },
+        {
+          "It is further proposed to amend the said sub-section so as to insert reference to": "Waterways Authority of India."
+        }
+      ]
+    },
+    {
+      "table_id": "p204_t0",
+      "type": "Financial",
+      "data": [
+        {
+          "It is further proposed to amend clause (a)(i) of sub-section (4) [Table: Sl. No. 7. C] so": "as to provide that interest income paid or credited to any co-operative society engaged in"
+        },
+        {
+          "It is further proposed to amend clause (a)(i) of sub-section (4) [Table: Sl. No. 7. C] so": "carrying on the business of banking (including a co-operative land mortgage bank) shall be"
+        },
+        {
+          "It is further proposed to amend clause (a)(i) of sub-section (4) [Table: Sl. No. 7. C] so": "exempt from applicability of deduction of tax at source."
+        }
+      ]
+    },
+    {
+      "table_id": "p205_t0",
+      "type": "Transactional",
+      "data": [
+        {
+          "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "collected at source for the purpose of sale of––"
+        },
+        {
+          "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(i) alcoholic liquor for human consumption;"
+        },
+        {
+          "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(ii) tendu leaves;"
+        },
+        {
+          "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(iii) scrap; and"
+        },
+        {
+          "It is proposed to amend the said sub-section so as to rationalise the rates of tax": "(iv) minerals being coal or lignite or iron ore,"
+        }
+      ]
+    },
+    {
+      "table_id": "p205_t1",
+      "type": "Financial",
+      "data": [
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "certificates."
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "Sub-section (1) of the said section provides for issuance of certificate for tax deduction"
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "at source at Nil or lower rates."
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "It is proposed to insert a new sub-section (6) in the said section so as to provide that the"
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "application referred to in sub-section (1) of the said section may also be filed before the"
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "prescribed income-tax authority, subject to such conditions as may be provided by rules, and"
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "such authority on electronic verification of the contents of the application, may either issue"
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "a certificate for lower or no deduction or, as the case may be, reject such application for non-"
+        },
+        {
+          "Clause 74 seeks to amend section 395 of the Income-tax Act, 2025 relating to": "fulfillment of the prescribed conditions or on account of the application being incomplete."
+        }
+      ]
+    },
+    {
+      "table_id": "p228_t0",
+      "type": "Financial",
+      "data": [
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "The provisions of the Bill, inter alia, empower the Central Government to issue notifications and the Board to make rules for various purposes as specified therein.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "Clause 15 of the Bill seeks to amend section 270AA of the Income- tax Act, 1961 relating to immunity from imposition of penalty, etc. Sub- section (2) of the said section empowers the Board to provide by rules the form for application to grant immunity and the manner of verification of such application.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "Clause 69 of the Bill seeks to amend section 352 of the Income-tax Act, 2025 relating to tax on accreted income. It is proposed to substitute serial number 8 and the entries relating thereto of the Table in sub-section (4) of the said section so as to empower the Board to provide by rules for the conditions for merger for the purposes of the said section.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "Clause 70 of the Bill seeks to insert a new section 354A in the Income-tax Act, 2025 relating to merger of registered non-profit organisations in certain cases. The said section empowers the Board to provide by rules for the conditions of merger for the purposes of said the section.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "Clause 74 of the Bill seeks to amend section 395 of the Income-tax Act, 2025 relating to certificates. Sub-section (6) of the said section empowers the Board to provide by rules for the conditions for filing application to the prescribed income-tax authority.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "Clause 85 of the Bill seeks to amend section 440 of the Income-tax Act, 2025 relating to immunity from imposition of penalty, etc. Sub- section (2) of the said section empowers the Board to provide by rules the form and the manner of verification of application for grant of waiver of penalty and immunity from initiation of proceeding for prosecution.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "Clause 109 of the Bill seeks to amend Schedule IV of the Income-tax Act, 2025 relating to income not to be included in total income of eligible non-residents, foreign companies and other such persons. It is proposed to amend the said Schedule so as to empower the Board to provide by rules for the conditions to be fulfilled by person rendering any service in India in connection with any scheme.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "MEMORANDUM REGARDING DELEGATED LEGISLATION": "Clause 110 of the Bill seeks to amend Schedule VI of the Income-tax Act, 2025 relating to income not to be included in the total income of certain eligible persons in International Financial Services Centre or having income therefrom. Sub-item (II) of item C of the said Schedule empowers the Board to provide by rules for the conditions for holding of number of units.",
+          "col_2": ""
+        }
+      ]
+    },
+    {
+      "table_id": "p228_t1",
+      "type": "Financial",
+      "data": [
+        {
+          "Clause 74 of the Bill seeks to amend section 395 of the Income-tax": "Act, 2025 relating to certificates. Sub-section (6) of the said section"
+        },
+        {
+          "Clause 74 of the Bill seeks to amend section 395 of the Income-tax": "empowers the Board to provide by rules for the conditions for filing"
+        },
+        {
+          "Clause 74 of the Bill seeks to amend section 395 of the Income-tax": "application to the prescribed income-tax authority."
+        }
+      ]
+    },
+    {
+      "table_id": "p229_t0",
+      "type": "Financial",
+      "data": [
+        {
+          "col_0": "",
+          "Clauses 114 to 128 of the Bill seeks to insert a new Chapter relating to the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026. Clause 128 empowers the Board to make rules for carrying out the provisions of the said Scheme.": "Indirect taxes",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "Clauses 114 to 128 of the Bill seeks to insert a new Chapter relating to the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026. Clause 128 empowers the Board to make rules for carrying out the provisions of the said Scheme.": "Clause 133 of the Bill seeks to insert a new section 56A in the Customs Act. Sub-section (1) of the said section 56A empowers the Central Government to make rules to provide for the manner and the conditions subject to which the fish harvested by an Indian-flagged fishing vessel beyond territorial waters of India may be brought into India free of duty and the fish that has landed at a foreign port may be treated as export of goods. Sub-section (2) of the said section empowers the Central Board of Indirect Taxes and Customs to make regulations to provide for the form and manner of making an entry in respect of fish harvested including its declaration, custody, examination, assessment of duty, clearance, transit or transhipment.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "Clauses 114 to 128 of the Bill seeks to insert a new Chapter relating to the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026. Clause 128 empowers the Board to make rules for carrying out the provisions of the said Scheme.": "Clause 135 of the Bill seeks to amend clause (b) of section 84 of the Customs Act, so as to empower the Board to make regulations for the custody of goods imported or to be exported by post or courier.",
+          "col_2": ""
+        },
+        {
+          "col_0": "",
+          "Clauses 114 to 128 of the Bill seeks to insert a new Chapter relating to the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026. Clause 128 empowers the Board to make rules for carrying out the provisions of the said Scheme.": "2. The matters in respect of which rules or regulations may be made are matters of procedure and details and it is not practicable to provide for them in the Bill itself. 3. The delegation of legislative powers is, therefore, of a normal character.",
+          "col_2": ""
+        }
+      ]
+    }
+  ],
+  "anomalies": [],
+  "document_summary": "The President was informed of the subject matter of the Finance Bill 2026 and recommended its consideration by the Lok Sa ba under clauses (1) and (3) of article 117 read with clause (1) of article 274 of the Constitution of India. The bill proposes to amend a sub‑clause by replacing the word “certificate” with “certificate of registration.” It also seeks to insert a reference to a designated authority appointed by each State Government under the Inland Vessels Act 2021. A further amendment adds that the average net tonnage shall be computed in the manner prescribed, in consultation with the Director‑General of Shipping. The Inland Waterways Authority of India is to be referenced in the same sub‑section. The bill aims to rationalise tax‑at‑source rates for alcoholic liquor for human consumption, tendu leaves, scrap, and minerals such as coal, lignite, and iron ore. No validation anomalies were detected.",
+  "processing_steps": [
+    "structure] 22.39s | 0 tokens",
+    "routing] 0.02s | 0 tokens",
+    "tables] 0.01s | 0 tokens",
+    "financial_resolver] 0.00s | 0 tokens",
+    "budget] 0.00s | 0 tokens",
+    "extract] 0.47s | 0 tokens",
+    "merge] 0.00s | 0 tokens",
+    "validate] 0.00s | 0 tokens",
+    "summarize] 1.17s | 1295 tokens",
+    "Total Runtime: 24.06s | Total Tokens: 1295"
+  ],
+  "metrics": {
+    "steps": [
+      {
+        "step": "structure",
+        "runtime": 22.389391000033356,
+        "tokens": {}
+      },
+      {
+        "step": "routing",
+        "runtime": 0.023504600045271218,
+        "tokens": {}
+      },
+      {
+        "step": "tables",
+        "runtime": 0.0053813999984413385,
+        "tokens": {}
+      },
+      {
+        "step": "financial_resolver",
+        "runtime": 0.00018500001169741154,
+        "tokens": {}
+      },
+      {
+        "step": "budget",
+        "runtime": 0.0004065000102855265,
+        "tokens": {}
+      },
+      {
+        "step": "extract",
+        "runtime": 0.4714825000264682,
+        "tokens": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      {
+        "step": "merge",
+        "runtime": 0.0024122000322677195,
+        "tokens": {}
+      },
+      {
+        "step": "validate",
+        "runtime": 0.00042349996510893106,
+        "tokens": {}
+      },
+      {
+        "step": "summarize",
+        "runtime": 1.1690418000216596,
+        "tokens": {
+          "prompt_tokens": 934,
+          "completion_tokens": 361,
+          "total_tokens": 1295
+        }
+      }
+    ],
+    "total_runtime": 24.062228500144556,
+    "total_tokens": {
+      "prompt_tokens": 934,
+      "completion_tokens": 361,
+      "total_tokens": 1295
+    },
+    "llm_traces": [
+      {
+        "prompt_tokens": 13276,
+        "completion_tokens": 2048,
+        "extraction_purpose": "NarrativeSynthesis",
+        "section_name": "Introduction"
+      }
+    ],
+    "extraction_traces": {
+      "line_items": {
+        "field_name": "line_items",
+        "value": "[5 rows from p205_t0]",
+        "source_method": "deterministic_table_fallback",
+        "source_location": "p205_t0",
+        "confidence": 1,
+        "merge_action": "fallback_insert"
+      }
+    }
+  }
+}

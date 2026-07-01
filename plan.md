@@ -578,3 +578,7 @@ Do not proceed to Phase 3 without passing the following benchmarks:
 ## User Review Required
 > [!IMPORTANT]
 > The implementation plan for Phase 2 has been heavily revised to mandate a Staff-level data access architecture: Unit of Work for transactions, robust vector store methods, resilient embedding providers, explicit embedding versioning, and rigorous testing/benchmarking requirements. If you approve these changes, I will update our task list and begin implementing Phase 2 immediately.
+
+
+
+Recommendation for Future Refactoring: Transition LocalModelManager to a Registry Pattern using register(name, loader) and get(name) to arbitrarily support OCR models, custom embedding variants, or vision models without requiring manual class property additions for every new ML capability.

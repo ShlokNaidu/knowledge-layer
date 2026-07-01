@@ -1,0 +1,140 @@
+{
+  "ingestion": [
+    {
+      "filename": "response_1.json",
+      "agent": "unknown",
+      "size_bytes": 3220,
+      "time_s": 0.968,
+      "knowledge_id": "6bc263d3-1c4f-447a-843c-a02eb2c2d9fd",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "response_2.json",
+      "agent": "unknown",
+      "size_bytes": 3725,
+      "time_s": 0.768,
+      "knowledge_id": "127971b5-7b07-42b1-a5dd-fd05dcb0ed80",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "output_1.json",
+      "agent": "unknown",
+      "size_bytes": 26253,
+      "time_s": 4.209,
+      "knowledge_id": "4431686e-6eed-49c1-bc3d-60da0d0c331a",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "output_2.json",
+      "agent": "unknown",
+      "size_bytes": 139757,
+      "time_s": 14.458,
+      "knowledge_id": "737336b1-4c34-45bb-9083-6a9cc972fff7",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "output_3.json",
+      "agent": "unknown",
+      "size_bytes": 3605,
+      "time_s": 0.744,
+      "knowledge_id": "fbc5653c-1719-4f7e-9c79-24cdf34a8bad",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "doc_0fe25720e2c3.json",
+      "agent": "unknown",
+      "size_bytes": 62898,
+      "time_s": 8.446,
+      "knowledge_id": "26109d8c-d52a-48f5-8286-32b18f7309e1",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "doc_1d024c512d1a.json",
+      "agent": "unknown",
+      "size_bytes": 183690,
+      "time_s": 19.623,
+      "knowledge_id": "6961b79b-997a-4daf-b171-620f5e07e92d",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "doc_1e1dd69abfce.json",
+      "agent": "unknown",
+      "size_bytes": 62876,
+      "time_s": 9.079,
+      "knowledge_id": "adc2fe84-03f8-448b-a8a7-93e0e3bd41fa",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "Report_create_me_detailed_research_on_20260625_112353.json",
+      "agent": "unknown",
+      "size_bytes": 9250,
+      "time_s": 0.251,
+      "knowledge_id": "4517d5ae-c458-4c19-8d6c-3264aae21f92",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "Report_how_will_ai_affect_employment_20260624_164648.json",
+      "agent": "unknown",
+      "size_bytes": 10201,
+      "time_s": 0.282,
+      "knowledge_id": "a7cd5747-a54b-453e-9c49-cd23e99003fa",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "Report_What_is_the_impact_of_using_ai_20260629_164446.json",
+      "agent": "unknown",
+      "size_bytes": 15043,
+      "time_s": 0.236,
+      "knowledge_id": "98415e74-1090-4f9f-9402-425d5894853e",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "a76e738f-30b8-4d28-9e86-c27512c889d7_report.json",
+      "agent": "unknown",
+      "size_bytes": 2401,
+      "time_s": 0.755,
+      "knowledge_id": "37e5cae0-3afd-42f3-81c6-8a271d3935f0",
+      "status": "success",
+      "chunks_created": 0
+    },
+    {
+      "filename": "a83ba76e-d20e-403a-97f7-b563fc3e602b_report.json",
+      "agent": "unknown",
+      "size_bytes": 5328,
+      "time_s": 0.906,
+      "knowledge_id": "1de0d180-489c-4134-92d7-cc5fb1f3d580",
+      "status": "success",
+      "chunks_created": 0
+    }
+  ],
+  "analysis": {
+    "database": {
+      "documents": 13,
+      "chunks": 220,
+      "embeddings": 220,
+      "foreign_keys_valid": true
+    },
+    "chunking": {
+      "max_chunk_chars": 2400,
+      "min_chunk_chars": 405,
+      "avg_chunk_chars": 1731.47,
+      "executed_chunkers": []
+    },
+    "embedding": {
+      "embedding_dimension": 768,
+      "total_embedded_chunks": 220,
+      "parity_chunks_vs_embeddings": true
+    }
+  }
+}

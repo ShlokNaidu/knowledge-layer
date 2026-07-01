@@ -9,7 +9,9 @@ from typing import Sequence, Union
 
 from alembic import op
 import sqlalchemy as sa
+from sqlalchemy.dialects import postgresql
 import pgvector
+from knowledge_service.config.embedding import embedding_settings
 
 # revision identifiers, used by Alembic.
 revision: str = '81071b8ee395'
@@ -58,7 +60,7 @@ def upgrade() -> None:
     op.create_table('embeddings',
     sa.Column('id', sa.UUID(), nullable=False),
     sa.Column('chunk_id', sa.UUID(), nullable=False),
-    sa.Column('embedding', pgvector.sqlalchemy.vector.VECTOR(dim=1536), nullable=False),
+    sa.Column('embedding', pgvector.sqlalchemy.vector.VECTOR(dim=embedding_settings.dimensions), nullable=False),
     sa.Column('provider', sa.String(), nullable=False),
     sa.Column('model_name', sa.String(), nullable=False),
     sa.ForeignKeyConstraint(['chunk_id'], ['chunks.id'], ),

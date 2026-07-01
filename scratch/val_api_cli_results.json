@@ -1,0 +1,61 @@
+{
+  "api_validation": {
+    "health": {
+      "status": 200,
+      "schema_valid": true
+    },
+    "stats": {
+      "status": 200,
+      "schema_valid": true
+    },
+    "retrieve": {
+      "status": 200,
+      "schema_valid": false
+    },
+    "retrieve_debug": {
+      "status": 200,
+      "schema_valid": true
+    },
+    "ingest_validation": {
+      "status": 422,
+      "is_422": true
+    }
+  },
+  "cli_validation": {
+    "retrieve": {
+      "exit_code": 0,
+      "status": "VERIFIED",
+      "stderr_snippet": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable hig"
+    },
+    "health": {
+      "exit_code": 2,
+      "status": "NOT_IN_MVP",
+      "stderr_snippet": "usage: python.exe -m knowledge_service.cli [-h] {retrieve} query\npython.exe -m knowledge_service.cli"
+    },
+    "stats": {
+      "exit_code": 2,
+      "status": "NOT_IN_MVP",
+      "stderr_snippet": "usage: python.exe -m knowledge_service.cli [-h] {retrieve} query\npython.exe -m knowledge_service.cli"
+    },
+    "ingest": {
+      "exit_code": 2,
+      "status": "NOT_IN_MVP",
+      "stderr_snippet": "usage: python.exe -m knowledge_service.cli [-h] {retrieve} query\npython.exe -m knowledge_service.cli"
+    },
+    "delete": {
+      "exit_code": 2,
+      "status": "NOT_IN_MVP",
+      "stderr_snippet": "usage: python.exe -m knowledge_service.cli [-h] {retrieve} query\npython.exe -m knowledge_service.cli"
+    },
+    "benchmark": {
+      "exit_code": 2,
+      "status": "NOT_IN_MVP",
+      "stderr_snippet": "usage: python.exe -m knowledge_service.cli [-h] {retrieve} query\npython.exe -m knowledge_service.cli"
+    },
+    "reindex": {
+      "exit_code": 2,
+      "status": "NOT_IN_MVP",
+      "stderr_snippet": "usage: python.exe -m knowledge_service.cli [-h] {retrieve} query\npython.exe -m knowledge_service.cli"
+    }
+  }
+}

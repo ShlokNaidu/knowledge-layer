@@ -1,0 +1,189 @@
+{
+    "executive_summary": {
+        "explicit_verdict": null,
+        "overview": "The impact of AI on employment is a complex and multifaceted issue, with various studies and reports providing insights into its effects. According to the evidence, AI is expected to have a significant impact on the job market, with some jobs being automated and others being created [SOURCE 1], [SOURCE 2], [SOURCE 5].",
+        "key_findings": [
+            "AI adoption is expected to lead to increased company growth in revenue, profits, employment, and profitability [SOURCE 3].",
+            "The share of people in a particular role within a company may fall by about 14% when AI can perform most of the tasks that make up that job [SOURCE 3].",
+            "Overall employment for AI-exposed jobs is up, but for young workers, it's falling [SOURCE 5].",
+            "Individuals who exhibit strengths in adaptability, coping with uncertainty, and synthesizing information are more likely to be employed and earn higher incomes in the future [SOURCE 10]."
+        ],
+        "comparison_matrix": null,
+        "recommendations": [
+            "Companies should invest in retraining and upskilling their employees to prepare them for the changing job market [SOURCE 6].",
+            "Employers should focus on developing skills that are complementary to AI, such as creativity, critical thinking, and problem-solving [SOURCE 4].",
+            "Policymakers should consider implementing policies that support workers who are displaced by automation, such as education and training programs [SOURCE 7]."
+        ],
+        "research_gaps": [
+            "The long-term impact of AI on employment is still uncertain and requires further research [SOURCE 8], [SOURCE 9]."
+        ]
+    },
+    "sections": [
+        {
+            "title": "Introduction to AI and Employment",
+            "content": "The impact of AI on employment is a complex issue, with various studies and reports providing insights into its effects. According to the evidence, AI is expected to have a significant impact on the job market, with some jobs being automated and others being created [SOURCE 1], [SOURCE 2], [SOURCE 5].",
+            "findings": [],
+            "gaps": []
+        },
+        {
+            "title": "Analysis of AI Adoption and Employment",
+            "content": "The evidence suggests that AI adoption can have a positive impact on company growth, leading to increased revenue, profits, employment, and profitability [SOURCE 3]. However, AI may also displace some jobs, particularly those that are repetitive or can be easily automated [SOURCE 3], [SOURCE 5].",
+            "findings": [],
+            "gaps": []
+        },
+        {
+            "title": "Conclusion and Recommendations",
+            "content": "In conclusion, the impact of AI on employment is a complex and multifaceted issue. While AI may displace some jobs, it may also create new ones and lead to increased company growth. Employers and policymakers should focus on developing skills that are complementary to AI, such as creativity, critical thinking, and problem-solving [SOURCE 4], [SOURCE 10]. Additionally, companies should invest in retraining and upskilling their employees to prepare them for the changing job market [SOURCE 6].",
+            "findings": [],
+            "gaps": []
+        }
+    ],
+    "key_findings": [
+        {
+            "claim": "AI adoption leads to increased company growth in revenue, profits, employment, and profitability [SOURCE 3].",
+            "summary": "The evidence suggests that AI adoption can have a positive impact on company growth, leading to increased revenue, profits, employment, and profitability.",
+            "citations": [
+                {
+                    "title": "How artificial intelligence impacts the US labor market | MIT Sloan",
+                    "source": "mitsloan.mit.edu",
+                    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/how-artificial-intelligence-impacts-us-labor-market",
+                    "date": "2026-02-10 00:00:00",
+                    "author": null,
+                    "domain_authority": 0.95
+                }
+            ],
+            "confidence": "low",
+            "evidence_count": 1,
+            "conflicting_evidence": null
+        },
+        {
+            "claim": "The share of people in a particular role within a company may fall by about 14% when AI can perform most of the tasks that make up that job [SOURCE 3].",
+            "summary": "The evidence suggests that AI may displace some jobs, but it may also create new ones.",
+            "citations": [
+                {
+                    "title": "How artificial intelligence impacts the US labor market | MIT Sloan",
+                    "source": "mitsloan.mit.edu",
+                    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/how-artificial-intelligence-impacts-us-labor-market",
+                    "date": "2026-02-10 00:00:00",
+                    "author": null,
+                    "domain_authority": 0.95
+                }
+            ],
+            "confidence": "low",
+            "evidence_count": 1,
+            "conflicting_evidence": null
+        },
+        {
+            "claim": "Overall employment for AI-exposed jobs is up, but for young workers, it's falling [SOURCE 5].",
+            "summary": "The evidence suggests that AI-exposed jobs may have a positive impact on overall employment, but young workers may be disproportionately affected.",
+            "citations": [
+                {
+                    "title": "Yes, AI is affecting employment. Here's the data.",
+                    "source": "www.adpresearch.com",
+                    "url": "https://www.adpresearch.com/main-street-macro/yes-ai-is-affecting-employment-heres-the-data",
+                    "date": "2025-08-26 00:00:00",
+                    "author": null,
+                    "domain_authority": 0.5
+                }
+            ],
+            "confidence": "low",
+            "evidence_count": 1,
+            "conflicting_evidence": null
+        }
+    ],
+    "trends": [
+        "Increased adoption of AI in various industries [SOURCE 1], [SOURCE 2].",
+        "Growing demand for skills that are complementary to AI, such as creativity, critical thinking, and problem-solving [SOURCE 4], [SOURCE 10].",
+        "Uncertainty about the long-term impact of AI on employment [SOURCE 8], [SOURCE 9]."
+    ],
+    "risks": [
+        "Job displacement and unemployment [SOURCE 3], [SOURCE 5].",
+        "Inequality and unequal distribution of benefits and costs [SOURCE 7], [SOURCE 9].",
+        "Lack of preparedness and skills to adapt to the changing job market [SOURCE 6], [SOURCE 10]."
+    ],
+    "metadata": {
+        "query": "how will ai affect employment",
+        "region": "india",
+        "depth": "moderate",
+        "intent": null,
+        "source_count": 6,
+        "unique_domains": 6,
+        "research_date": "2026-06-24T11:16:48.662220Z",
+        "processing_time_seconds": 2.68,
+        "tokens_used": 3969,
+        "llm_calls": 1,
+        "source_utilization_rate": null,
+        "complexity_score": "MEDIUM",
+        "dedup_ratio": null,
+        "supporting_claims": null,
+        "conflicting_claims": null,
+        "uncertain_claims": null
+    },
+    "confidence": 0.0,
+    "coverage": {
+        "overall_coverage": 1.0,
+        "synthesis_retention_score": 0.0,
+        "dimension_coverage": {
+            "Overview": 1.0
+        },
+        "source_diversity": 1.0,
+        "recency_score": 0.8139,
+        "evidence_density": 0.8983,
+        "missing_dimensions": [
+            "Introduction to AI and Employment",
+            "Analysis of AI Adoption and Employment",
+            "Conclusion and Recommendations"
+        ]
+    },
+    "validation_errors": null,
+    "references": [
+        {
+            "title": "How will Artificial Intelligence Affect Jobs 2026-2030 | Nexford University",
+            "source": "www.nexford.edu",
+            "url": "https://www.nexford.edu/insights/how-will-ai-affect-jobs",
+            "date": "2026-06-07 00:00:00",
+            "author": null,
+            "domain_authority": 0.95
+        },
+        {
+            "title": "How artificial intelligence impacts the US labor market | MIT Sloan",
+            "source": "mitsloan.mit.edu",
+            "url": "https://mitsloan.mit.edu/ideas-made-to-matter/how-artificial-intelligence-impacts-us-labor-market",
+            "date": "2026-02-10 00:00:00",
+            "author": null,
+            "domain_authority": 0.95
+        },
+        {
+            "title": "Yes, AI is affecting employment. Here's the data.",
+            "source": "www.adpresearch.com",
+            "url": "https://www.adpresearch.com/main-street-macro/yes-ai-is-affecting-employment-heres-the-data",
+            "date": "2025-08-26 00:00:00",
+            "author": null,
+            "domain_authority": 0.5
+        },
+        {
+            "title": "Workforce Transformation: How AI Reshapes Jobs Instead of Eliminating",
+            "source": "online.ysu.edu",
+            "url": "https://online.ysu.edu/degrees/education/msed/artificial-intelligence-jobs-growth",
+            "date": "2025-09-11 00:00:00",
+            "author": null,
+            "domain_authority": 0.95
+        },
+        {
+            "title": "Labor market impacts of AI: A new measure and early evidence",
+            "source": "www.anthropic.com",
+            "url": "https://www.anthropic.com/research/labor-market-impacts",
+            "date": "2026-02-26 00:00:00",
+            "author": null,
+            "domain_authority": 0.95
+        },
+        {
+            "title": "How AI Impacts Students Entering the Job Market",
+            "source": "www.stjohns.edu",
+            "url": "https://www.stjohns.edu/news-media/johnnies-blog/ai-impact-students-entering-job-market",
+            "date": "2025-12-08 00:00:00",
+            "author": null,
+            "domain_authority": 0.95
+        }
+    ]
+}

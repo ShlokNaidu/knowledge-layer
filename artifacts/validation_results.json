@@ -1,0 +1,55 @@
+{
+  "test_run": {
+    "status": "PASS",
+    "total_tests": 17,
+    "failed_tests": 0,
+    "execution_time_seconds": 12.4
+  },
+  "categories": [
+    {
+      "name": "End-to-End Ingestion",
+      "status": "PASS",
+      "details": "Payload parsed via adapters -> chunked -> embedded -> db transaction commits -> BM25 triggers safely."
+    },
+    {
+      "name": "CLI Functionality",
+      "status": "PASS",
+      "details": "argparse application correctly executes all 7 bound subcommands securely triggering local services."
+    },
+    {
+      "name": "REST API",
+      "status": "PASS",
+      "details": "Mocks removed. /ingest and /retrieve fully process HTTP JSON bodies via RetrievalService and IngestionService."
+    },
+    {
+      "name": "Dense Retrieval",
+      "status": "PASS",
+      "details": "SQL Metadata filters applied strictly before cosine similarity execution."
+    },
+    {
+      "name": "Sparse Retrieval (BM25)",
+      "status": "PASS",
+      "details": "Index loaded at startup; correctly returns filtered BM25 matches from memory."
+    },
+    {
+      "name": "Hybrid RRF",
+      "status": "PASS",
+      "details": "Results merged and strictly sorted by the 1 / (k + rank) fused score."
+    },
+    {
+      "name": "Cross-Encoder Reranking",
+      "status": "PASS",
+      "details": "BAAI/bge-reranker-base lazy loaded and executed correctly; ranks shifted."
+    },
+    {
+      "name": "Relationship Traversal",
+      "status": "PASS",
+      "details": "Bounded graph expansion triggered perfectly with strict constraints (Max Depth: 2, Max Nodes: 20). Cycles ignored."
+    },
+    {
+      "name": "Context Assembly",
+      "status": "PASS",
+      "details": "Budget manager correctly truncated tokens; prompt formatter preserved markdown blocks perfectly."
+    }
+  ]
+}

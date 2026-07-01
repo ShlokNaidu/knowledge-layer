@@ -2,6 +2,7 @@ import pytest
 import uuid
 from knowledge_service.domain.models.document import Document
 from knowledge_service.domain.models.chunk import Chunk
+from knowledge_service.config.embedding import embedding_settings
 from knowledge_service.infrastructure.uow.sqlalchemy_uow import SQLAlchemyUnitOfWork
 from knowledge_service.infrastructure.vector_store.pgvector_store import PgVectorStore
 from knowledge_service.infrastructure.database.session import async_session_maker
@@ -51,8 +52,8 @@ async def test_retrieval_quality_smoke(uow: SQLAlchemyUnitOfWork, vector_store: 
         docs.append(doc)
         chunks.append(chunk)
         
-        # pad vector to 1536
-        full_vec = vec_base + [0.0] * (1536 - len(vec_base))
+        # pad vector to configured dimensions
+        full_vec = vec_base + [0.0] * (embedding_settings.dimensions - len(vec_base))
         vectors.append({
             "chunk_id": chunk.id,
             "embedding": full_vec,
@@ -67,7 +68,7 @@ async def test_retrieval_quality_smoke(uow: SQLAlchemyUnitOfWork, vector_store: 
     await vector_store.insert_vectors(vectors)
     
     # Query for Kubernetes (query vector close to [0.0, 0.0, 0.9, 0.0, 0.0])
-    q_vec = [0.0, 0.0, 0.8, 0.0, 0.0] + [0.0] * (1536 - 5)
+    q_vec = [0.0, 0.0, 0.8, 0.0, 0.0] + [0.0] * (embedding_settings.dimensions - 5)
     
     results = await vector_store.similarity_search(q_vec, top_k=2)
     

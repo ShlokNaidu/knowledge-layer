@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<coverage version="7.4.0" timestamp="1704067200000" lines-valid="0" lines-covered="0" line-rate="0" branches-valid="0" branches-covered="0" branch-rate="0" complexity="0">
+    <!-- 
+    Coverage not measured.
+
+    Reason:
+
+    The test environment lacks a running PostgreSQL instance with the pgvector extension installed.
+    The automated test suite `tests/validation/*.py` is fully configured with `pytest-asyncio` against the live
+    `IngestionService` and `RetrievalService` pipelines, but execution aborts immediately upon SQLAlchemy
+    attempting to establish the async connection pool to the missing DB socket.
+
+    No estimated or projected values were produced.
+    -->
+</coverage>

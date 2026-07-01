@@ -1,0 +1,513 @@
+INFO:     Started server process [19272]
+INFO:     Waiting for application startup.
+2026-07-01 10:12:04 [info     ] Executing model preload logic...
+2026-07-01 10:12:04 [info     ] Loading Embedding model...     model_name=BAAI/bge-base-en-v1.5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 5810.38it/s]
+2026-07-01 10:12:17 [info     ] Embedding model ready in 12.109 s device=cpu instance_id=2474256217296
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:46 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:12:47 [info     ] Loading CrossEncoder model...  model_name=BAAI/bge-reranker-base
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|##########| 201/201 [00:00<00:00, 5768.70it/s]
+2026-07-01 10:12:54 [info     ] CrossEncoder ready in 7.224 s  device=cpu instance_id=2474282700144
+2026-07-01 10:12:55 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:12:56 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:12:57 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:12:58 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:12:59 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:00 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:01 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:01 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:02 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52768 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52773 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52767 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52771 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52770 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52775 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52772 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52774 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52769 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52766 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:05 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52766 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:13:07 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:08 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:09 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:10 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:11 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:11 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:12 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:13 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:14 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52772 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52773 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52775 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52771 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52770 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52774 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52767 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52769 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:13:15 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52768 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:13:16 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:16 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:17 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:18 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:19 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:20 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:21 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:22 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:23 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:23 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:24 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:25 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:26 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:27 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52805 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52808 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52801 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52806 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52807 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52809 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52803 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52802 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52812 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52814 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52804 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52811 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52815 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52810 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52813 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:13:30 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:31 [info     ] Reusing cached Embedding model instance_id=2474256217296
+INFO:     127.0.0.1:52801 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:13:32 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:33 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:34 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:35 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:36 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:37 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:38 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:38 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:39 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:40 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:41 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:43 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:44 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:45 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:46 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:47 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:48 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:49 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:50 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:51 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52810 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52806 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52809 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52812 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52807 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52811 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52808 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52813 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52803 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52802 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52805 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52804 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52814 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52859 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52855 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52815 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52856 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52867 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52858 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52857 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:13:52 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:53 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:54 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:55 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:56 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:57 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:58 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:13:59 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:00 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:01 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:01 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:02 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:03 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:04 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:05 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:06 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52868 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:07 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:08 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:08 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:09 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:10 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:11 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52876 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52874 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:12 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:13 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:14 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:15 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:16 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:17 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:18 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52887 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52877 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52880 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52875 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52878 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52873 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52879 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52889 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52872 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52860 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52881 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52865 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52870 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52884 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52882 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52863 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52862 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52871 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52885 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52869 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52864 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52883 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52886 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52866 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52888 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52861 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:21 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+INFO:     127.0.0.1:52860 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:22 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:23 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:24 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:25 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:26 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:27 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:28 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:29 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:30 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:30 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:31 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:32 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:33 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:34 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:34 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:35 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:36 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+INFO:     127.0.0.1:52866 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52869 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52861 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52863 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52872 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52871 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52870 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52875 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52873 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52878 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52877 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52864 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52880 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+INFO:     127.0.0.1:52879 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+INFO:     127.0.0.1:52862 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52865 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:37 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:38 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:38 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:39 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:39 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:40 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:40 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:41 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:41 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached Embedding model instance_id=2474256217296
+2026-07-01 10:14:42 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:43 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52889 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:44 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:45 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:46 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:46 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:47 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:48 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:49 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:50 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52882 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:51 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52885 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52886 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:51 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:52 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:53 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:54 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:55 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:56 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:56 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52974 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52977 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52973 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52881 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52978 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52972 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52985 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52988 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52992 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52884 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:57 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:14:58 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52887 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52971 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52990 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52982 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52981 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:14:59 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52883 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52966 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:15:00 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:01 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:02 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:03 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:03 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:04 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:05 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:06 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:07 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52976 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52969 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52975 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53010 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:15:08 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52979 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:15:09 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:10 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52965 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+2026-07-01 10:15:11 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:12 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52968 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52888 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52989 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:52991 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52967 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:52970 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:52995 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:53015 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:53026 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 500 Internal Server Error
+2026-07-01 10:15:13 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:14 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:15 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+INFO:     127.0.0.1:52993 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52986 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52987 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53035 - "POST /api/v1/knowledge/retrieve HTTP/1.1" 500 Internal Server Error
+2026-07-01 10:15:16 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:17 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:18 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:19 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:19 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:20 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:21 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:22 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:23 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:24 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:25 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:26 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:27 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:28 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:29 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:30 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:31 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:32 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:34 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:35 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:36 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:37 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:38 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:39 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:40 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:41 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:42 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:43 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:44 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144
+2026-07-01 10:15:45 [info     ] Reusing cached CrossEncoder model instance_id=2474282700144

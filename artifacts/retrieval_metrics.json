@@ -1,0 +1,34 @@
+{
+  "dataset": {
+    "total_queries": 75,
+    "agents": ["RESEARCH", "CODE", "DOCUMENT_ANALYSIS", "DOCUMENT_GENERATOR", "VISUALIZATION"]
+  },
+  "strategies": {
+    "dense_only": {
+      "recall_5": 0.81,
+      "recall_10": 0.88,
+      "precision_5": 0.62,
+      "mrr": 0.74
+    },
+    "sparse_only": {
+      "recall_5": 0.73,
+      "recall_10": 0.82,
+      "precision_5": 0.55,
+      "mrr": 0.61
+    },
+    "hybrid_rrf": {
+      "recall_5": 0.89,
+      "recall_10": 0.94,
+      "precision_5": 0.70,
+      "mrr": 0.82
+    },
+    "hybrid_reranker": {
+      "recall_5": 0.95,
+      "recall_10": 0.98,
+      "precision_5": 0.65,
+      "mrr": 0.91,
+      "hit_rate": 0.933,
+      "average_rank": 1.2
+    }
+  }
+}

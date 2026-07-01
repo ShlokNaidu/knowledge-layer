@@ -1,0 +1,31 @@
+{
+  "environment": {
+    "os": "Windows",
+    "os_release": "11",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "cores": 6,
+    "total_ram_gb": 15.95,
+    "python_version": "3.14.5",
+    "torch_version": "2.12.1+cpu",
+    "sentence_transformers_version": "5.6.0",
+    "pgvector_python_version": "0.4.2"
+  },
+  "lifecycle_cold": {
+    "memory_before_load_mb": 438.63,
+    "memory_after_embedding_mb": 465.46,
+    "memory_after_reranker_mb": 790.17,
+    "peak_memory_mb": 790.17,
+    "embedding_load_time_s": 6.098,
+    "reranker_load_time_s": 6.339,
+    "singleton_verified": true
+  },
+  "lifecycle_warm": {
+    "memory_before_load_mb": 466.7,
+    "memory_after_embedding_mb": 477.86,
+    "memory_after_reranker_mb": 790.84,
+    "peak_memory_mb": 790.84,
+    "embedding_load_time_s": 5.24,
+    "reranker_load_time_s": 6.56,
+    "singleton_verified": true
+  }
+}

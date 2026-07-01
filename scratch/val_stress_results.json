@@ -1,0 +1,111 @@
+{
+  "stress_test": [
+    {
+      "concurrency": 10,
+      "elapsed_s": 16.636,
+      "success": 10,
+      "errors": 0,
+      "throughput_req_per_s": 0.6
+    },
+    {
+      "concurrency": 25,
+      "elapsed_s": 22.513,
+      "success": 25,
+      "errors": 0,
+      "throughput_req_per_s": 1.11
+    },
+    {
+      "concurrency": 50,
+      "elapsed_s": 49.46,
+      "success": 50,
+      "errors": 0,
+      "throughput_req_per_s": 1.01
+    },
+    {
+      "concurrency": 100,
+      "elapsed_s": 60.653,
+      "success": 51,
+      "errors": 49,
+      "throughput_req_per_s": 0.84
+    }
+  ],
+  "stability_test": [
+    {
+      "request_num": 1,
+      "latency_s": 8.319,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 50,
+      "latency_s": 0.853,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 100,
+      "latency_s": 0.884,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 150,
+      "latency_s": 0.626,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 200,
+      "latency_s": 0.62,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 250,
+      "latency_s": 0.612,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 300,
+      "latency_s": 0.601,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 350,
+      "latency_s": 0.686,
+      "memory_mb": 27.42,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 400,
+      "latency_s": 0.592,
+      "memory_mb": 27.57,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 450,
+      "latency_s": 0.889,
+      "memory_mb": 27.57,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    },
+    {
+      "request_num": 500,
+      "latency_s": 0.54,
+      "memory_mb": 27.57,
+      "bm25_corpus_size": 0,
+      "model_instance_id": "BAAI/bge-base-en-v1.5"
+    }
+  ]
+}

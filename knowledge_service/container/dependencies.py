@@ -9,7 +9,7 @@ from knowledge_service.infrastructure.uow.sqlalchemy_uow import SQLAlchemyUnitOf
 from knowledge_service.domain.interfaces.vector_store import VectorStoreInterface
 from knowledge_service.infrastructure.vector_store.pgvector_store import PgVectorStore
 from knowledge_service.domain.interfaces.embeddings import BaseEmbeddingProvider
-from knowledge_service.infrastructure.embeddings.openai_provider import OpenAIEmbeddingProvider
+from knowledge_service.infrastructure.embeddings.sentence_transformer_provider import SentenceTransformerEmbeddingProvider
 
 logger = logging.getLogger(__name__)
 
@@ -44,5 +44,5 @@ container.register(
 # We'll use a lambda for lazy instantiation
 container.register(
     BaseEmbeddingProvider, 
-    lambda: OpenAIEmbeddingProvider()
+    lambda: SentenceTransformerEmbeddingProvider()
 )

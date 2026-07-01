@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 from typing import TypeVar, Generic, List, Optional
 from uuid import UUID
-from knowledge_service.domain.models.document import Document
+from knowledge_service.domain.models.document import KnowledgeDocument
 from knowledge_service.domain.models.chunk import Chunk, Embedding
 from knowledge_service.domain.models.relationship import KnowledgeLink
 
@@ -23,8 +23,12 @@ class BaseRepository(Generic[ModelType], ABC):
     @abstractmethod
     async def bulk_delete(self, ids: List[UUID]) -> None:
         pass
+        
+    @abstractmethod
+    async def count(self) -> int:
+        pass
 
-class DocumentRepository(BaseRepository[Document]):
+class DocumentRepository(BaseRepository[KnowledgeDocument]):
     @abstractmethod
     async def delete_document_cascade(self, document_id: UUID) -> None:
         pass

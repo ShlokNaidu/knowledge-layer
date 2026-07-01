@@ -1,0 +1,3073 @@
+{
+  "metadata": {
+    "title": "Doc Analysis Document",
+    "document_type": "doc_analysis",
+    "tone": "Professional",
+    "template_name": "professional",
+    "length_mode": "standard",
+    "document_mode": "report",
+    "academic_mode": false,
+    "author": "Document Studio Engine",
+    "created_at": "2026-06-29T12:10:23.048754",
+    "source_attribution": {},
+    "research_mode": null,
+    "answers": {
+      "status": "success",
+      "agent": "document_intelligence",
+      "request_id": "req-1782733232055",
+      "execution_time": 25.624062299728394,
+      "payload": {
+        "document_category": "Legal",
+        "document_type": "policy",
+        "extraction_strategy": "ClauseExtraction",
+        "metadata": {
+          "format": "PDF 1.5",
+          "title": "",
+          "author": "Sanket Shah",
+          "subject": "",
+          "keywords": "",
+          "creator": "Microsoft® Word 2016",
+          "producer": "www.ilovepdf.com",
+          "creationDate": "D:20230720054356+00'00'",
+          "modDate": "D:20230720054358Z",
+          "trapped": "",
+          "encryption": null,
+          "pdf_toc": [
+            [
+              1,
+              "TABLE OF CONTENTS",
+              2
+            ],
+            [
+              1,
+              "INTRODUCTION",
+              5
+            ],
+            [
+              2,
+              "A. PURPOSE OF THE POLICY",
+              5
+            ],
+            [
+              2,
+              "B. APPLICABILITY AND SCOPE",
+              5
+            ],
+            [
+              2,
+              "C. DEFINITIONS OF KEY TERMS",
+              5
+            ],
+            [
+              1,
+              "POLICY STATEMENT",
+              6
+            ],
+            [
+              2,
+              "A. COMMITMENT TO MENTAL HEALTH AT THE WORKPLACE",
+              6
+            ],
+            [
+              2,
+              "B. INTEGRATION OF MENTAL HEALTH IN THE CORPORATE CULTURE",
+              6
+            ],
+            [
+              2,
+              "C. LEGAL COMPLIANCE AND RISK MITIGATION",
+              6
+            ],
+            [
+              2,
+              "D. EMPLOYEE ENGAGEMENT AND INVOLVEMENT",
+              6
+            ],
+            [
+              2,
+              "E. LEADERSHIP RESPONSIBILITY",
+              6
+            ],
+            [
+              2,
+              "F. CONTINUAL IMPROVEMENT AND EVALUATION",
+              7
+            ],
+            [
+              1,
+              "PROMOTION OF MENTAL HEALTH",
+              8
+            ],
+            [
+              2,
+              "A. AWARENESS CAMPAIGNS",
+              8
+            ],
+            [
+              2,
+              "B. COMMUNICATION CHANNELS FOR SUPPORT",
+              8
+            ],
+            [
+              2,
+              "C. EMPLOYEE ASSISTANCE PROGRAM (EAP)",
+              8
+            ],
+            [
+              2,
+              "D. MENTAL HEALTH AND WELL-BEING INITIATIVES",
+              8
+            ],
+            [
+              1,
+              "ANTI-DISCRIMINATION AND HARASSMENT",
+              10
+            ],
+            [
+              2,
+              "A. PROHIBITION OF DISCRIMINATION BASED ON MENTAL HEALTH",
+              10
+            ],
+            [
+              2,
+              "B. PREVENTION OF HARASSMENT RELATED TO MENTAL HEALTH",
+              10
+            ],
+            [
+              2,
+              "C. REPORTING AND INVESTIGATION PROCEDURES",
+              10
+            ],
+            [
+              2,
+              "D. REMEDIAL MEASURES AND DISCIPLINARY ACTION",
+              10
+            ],
+            [
+              2,
+              "E. RETALIATION PROTECTION",
+              11
+            ],
+            [
+              2,
+              "F. TRAINING AND EDUCATION",
+              11
+            ],
+            [
+              2,
+              "G. REVIEW AND IMPROVEMENT",
+              11
+            ],
+            [
+              1,
+              "REASONABLE ACCOMMODATIONS",
+              12
+            ],
+            [
+              2,
+              "A. INDIVIDUALIZED ACCOMMODATIONS",
+              12
+            ],
+            [
+              2,
+              "B. ACCOMMODATION REQUEST PROCESS",
+              12
+            ],
+            [
+              2,
+              "C. REVIEW AND REASSESSMENT",
+              13
+            ],
+            [
+              2,
+              "D. TRAINING AND AWARENESS",
+              13
+            ],
+            [
+              2,
+              "E. NON-RETALIATION",
+              13
+            ],
+            [
+              1,
+              "PRIVACY AND CONFIDENTIALITY",
+              14
+            ],
+            [
+              2,
+              "A. HANDLING OF MENTAL HEALTH INFORMATION",
+              14
+            ],
+            [
+              2,
+              "B. CONSENT AND DISCLOSURE",
+              14
+            ],
+            [
+              2,
+              "C. DATA RETENTION AND DISPOSAL",
+              14
+            ],
+            [
+              2,
+              "D. LEGAL COMPLIANCE",
+              15
+            ],
+            [
+              2,
+              "E. NON-DISCRIMINATION IN PRIVACY PROTECTION",
+              15
+            ],
+            [
+              2,
+              "F. CONTINUOUS IMPROVEMENT",
+              15
+            ],
+            [
+              1,
+              "EMPLOYEE WELL-BEING AND SUPPORT",
+              16
+            ],
+            [
+              2,
+              "A. PROMOTING A CULTURE OF WELL-BEING",
+              16
+            ],
+            [
+              2,
+              "B. EMPLOYEE ASSISTANCE PROGRAMS",
+              16
+            ],
+            [
+              2,
+              "C. TRAINING AND AWARENESS",
+              16
+            ],
+            [
+              2,
+              "D. RETURN-TO-WORK PROGRAMS",
+              16
+            ],
+            [
+              2,
+              "E. PERFORMANCE MANAGEMENT AND FEEDBACK",
+              17
+            ],
+            [
+              2,
+              "F. CONTINUOUS IMPROVEMENT AND REVIEW",
+              17
+            ],
+            [
+              1,
+              "TRAINING AND EDUCATION",
+              18
+            ],
+            [
+              2,
+              "A. MANAGER AND SUPERVISOR TRAINING",
+              18
+            ],
+            [
+              2,
+              "B. EMPLOYEE TRAINING",
+              18
+            ],
+            [
+              2,
+              "C. ONGOING EDUCATION AND AWARENESS",
+              19
+            ],
+            [
+              2,
+              "D. EVALUATION AND FEEDBACK",
+              19
+            ],
+            [
+              1,
+              "POLICY IMPLEMENTATION AND COMPLIANCE",
+              20
+            ],
+            [
+              2,
+              "A. COMMUNICATION AND DISSEMINATION",
+              20
+            ],
+            [
+              2,
+              "B. REPORTING AND COMPLAINT MECHANISMS",
+              20
+            ],
+            [
+              2,
+              "C. MONITORING AND REVIEW",
+              20
+            ],
+            [
+              2,
+              "D. CONSEQUENCES OF NON-COMPLIANCE",
+              21
+            ],
+            [
+              2,
+              "E. POLICY REVIEW",
+              21
+            ],
+            [
+              1,
+              "CONFIDENTIALITY AND PRIVACY",
+              22
+            ],
+            [
+              2,
+              "A. CONFIDENTIALITY OF MENTAL HEALTH INFORMATION",
+              22
+            ],
+            [
+              2,
+              "B. NON-DISCRIMINATION AND STIGMA REDUCTION",
+              22
+            ],
+            [
+              2,
+              "C. DATA PROTECTION AND RETENTION",
+              22
+            ],
+            [
+              2,
+              "D. LEGAL AND ETHICAL COMPLIANCE",
+              23
+            ],
+            [
+              2,
+              "E. REPORTING BREACHES OR CONCERNS",
+              23
+            ],
+            [
+              1,
+              "EVALUATION AND CONTINUOUS IMPROVEMENT",
+              24
+            ],
+            [
+              2,
+              "A. MONITORING AND EVALUATION",
+              24
+            ],
+            [
+              2,
+              "B. FEEDBACK AND EMPLOYEE INVOLVEMENT",
+              24
+            ],
+            [
+              2,
+              "C. BEST PRACTICES AND INDUSTRY STANDARDS",
+              24
+            ],
+            [
+              2,
+              "D. POLICY REVIEW AND REVISION",
+              25
+            ],
+            [
+              1,
+              "POLICY COMMUNICATION AND TRAINING",
+              26
+            ],
+            [
+              2,
+              "A. POLICY COMMUNICATION",
+              26
+            ],
+            [
+              2,
+              "B. TRAINING AND EDUCATION",
+              26
+            ],
+            [
+              2,
+              "C. TRACKING AND DOCUMENTATION",
+              26
+            ],
+            [
+              2,
+              "D. POLICY ACKNOWLEDGMENT",
+              27
+            ],
+            [
+              1,
+              "REPORTING AND SUPPORT MECHANISMS",
+              28
+            ],
+            [
+              2,
+              "A. REPORTING PROCEDURES",
+              28
+            ],
+            [
+              2,
+              "B. INVESTIGATION AND RESOLUTION PROCESS",
+              28
+            ],
+            [
+              2,
+              "C. SUPPORTIVE RESOURCES AND ACCOMMODATIONS",
+              28
+            ],
+            [
+              2,
+              "D. FOLLOW-UP AND CONTINUOUS SUPPORT",
+              29
+            ],
+            [
+              1,
+              "POLICY COMPLIANCE AND ENFORCEMENT",
+              30
+            ],
+            [
+              2,
+              "A. COMPLIANCE WITH THE POLICY",
+              30
+            ],
+            [
+              2,
+              "B. DISCIPLINARY MEASURES",
+              30
+            ],
+            [
+              2,
+              "C. NON-RETALIATION",
+              30
+            ],
+            [
+              2,
+              "D. REVIEW AND ENFORCEMENT",
+              31
+            ],
+            [
+              1,
+              "POLICY REVIEW AND AMENDMENTS",
+              32
+            ],
+            [
+              2,
+              "A. PERIODIC POLICY REVIEW",
+              32
+            ],
+            [
+              2,
+              "B. AMENDMENTS AND COMMUNICATION",
+              32
+            ],
+            [
+              2,
+              "C. POLICY DISSEMINATION",
+              32
+            ],
+            [
+              2,
+              "D. CONTINUOUS IMPROVEMENT",
+              33
+            ]
+          ]
+        },
+        "completeness": {
+          "average_score": 0.0
+        },
+        "confidence": {
+          "overall": 0.3
+        },
+        "low_confidence_sections": [],
+        "structured_data": {
+          "Purpose of the Policy": "to establish a framework that promotes a supportive and mentally healthy work environment at MoreYeahs IT Technologies Pvt. Ltd.",
+          "Applicability and Scope": "all employees, contractors, consultants, temporary staff, interns, and any other individuals engaged in work-related activities at MoreYeahs IT Technologies Pvt. Ltd.",
+          "Definition of Mental Health": "a state of well-being in which individuals can cope with the normal stresses of work, engage in productive activities, and contribute effectively to the workplace",
+          "Definition of Mental Health Conditions": "a broad range of disorders, illnesses, or conditions that affect an individual's mental well-being and functioning",
+          "Definition of Discrimination": "any unfair or unequal treatment of individuals based on their mental health conditions, actual or perceived",
+          "Definition of Harassment": "any unwelcome behaviour, action, or comment directed towards individuals based on their mental health conditions, which creates an intimidating, hostile, or offensive work environment",
+          "Definition of Reasonable Accommodations": "modifications or adjustments made to enable employees with mental health conditions to perform their job duties effectively",
+          "Policy Statement": "POLICY STATEMENT",
+          "Commitment to Mental Health": "MoreYeahs IT Technologies Pvt. Ltd. is committed to fostering a work environment that promotes and prioritizes the mental health and well-being of its employees.",
+          "Integration of Mental Health in Corporate Culture": "MoreYeahs IT Technologies Pvt. Ltd. believes that a mentally healthy work environment contributes to increased employee satisfaction, engagement, productivity, and retention.",
+          "Legal Compliance and Risk Mitigation": "MoreYeahs IT Technologies Pvt. Ltd. is committed to complying with all applicable laws and regulations related to mental health and well-being in the workplace.",
+          "Employee Engagement and Involvement": "MoreYeahs recognizes that the success of this policy relies on the active participation and engagement of all employees.",
+          "Leadership Responsibility": "MoreYeahs IT Technologies Pvt. Ltd. emphasizes that promoting mental health is a shared responsibility among all levels of management.",
+          "Awareness Campaigns": "Training sessions and workshops, Education on mental health and its impact",
+          "Communication Channels for Support": "Confidential reporting mechanisms, Channels for seeking guidance and support",
+          "Employee Assistance Program (EAP)": "Access to confidential counselling services, Referral networks and resources for mental health support",
+          "Mental Health and Well-being Initiatives": "Not explicitly defined in the document",
+          "Company Name": "MoreYeahs IT Technologies Pvt. Ltd.",
+          "Prohibition of Discrimination": "The company strictly prohibits any form of discrimination or adverse treatment of employees based on their mental health status, history, or perceived mental health status.",
+          "Prevention of Harassment": "Harassment based on mental health, including verbal, written, or physical conduct that creates an intimidating, hostile, or offensive environment, is strictly prohibited.",
+          "Reporting Mechanism": "MoreYeahs will establish clear and accessible channels for reporting discrimination or harassment related to mental health.",
+          "Investigation Process": "The investigation will be conducted by trained individuals who will gather evidence, interview relevant parties, and take appropriate actions to address the complaint.",
+          "Accommodation Policy": "MoreYeahs will make reasonable accommodations that enable employees to perform the essential functions of their job, as long as these accommodations do not impose undue hardship on the company.",
+          "Types of Accommodations": [
+            "Flexible work arrangements",
+            "Modification of duties",
+            "Workspace modifications",
+            "Leave of absence",
+            "Assistance animals",
+            "Workplace support"
+          ],
+          "Accommodation Request Procedure": "Employees seeking accommodations for mental health conditions should submit a written request to the HR department or any designated",
+          "Confidentiality commitment": "MoreYeahs IT Technologies Pvt. Ltd. recognizes the sensitive nature of mental health information and is committed to maintaining the highest level of confidentiality.",
+          "Limited access": "Access to mental health information will be restricted to authorized personnel who have a legitimate need to know, such as supervisors, HR personnel, and individuals involved in the accommodation process.",
+          "Security measures": "MoreYeahs will implement appropriate security measures to protect the confidentiality and integrity of mental health information.",
+          "Consent for disclosure": "The company will obtain explicit consent from employees before disclosing any mental health-related information to third parties, except where required by law or in cases where there is a significant risk to the individual or others.",
+          "Necessity and proportionality": "MoreYeahs will exercise discretion and make disclosures of mental health information only when necessary and proportionate to the circumstances.",
+          "Reporting obligations": "In certain situations where there is a legal or ethical duty to report, such as instances of self-harm, harm to others, or abuse, MoreYeahs may be obligated to disclose mental health information without the employee's consent.",
+          "Retention period": "Not specified in the provided document text.",
+          "Wellness Initiatives": "educational programs, workshops, seminars, and awareness campaigns",
+          "Work Environment Goals": "open communication, collaboration, and mutual respect among employees",
+          "Workload Management Strategy": "monitoring work distribution, providing resources or tools to enhance productivity, and encouraging employees to take breaks and utilize their allocated vacation time",
+          "Employee Assistance Programs": "confidential counseling, mental health consultations, referrals to mental health professionals",
+          "Communication and Promotion of EAPs": "through various channels, such as employee handbooks, intranet portals, and periodic reminders",
+          "Mental Health Awareness Programs": "workshops, seminars, or online resources that educate employees about common mental health conditions, signs of distress, destigmatization, and the importance of seeking help when needed",
+          "Manager Training": "specialized training for managers and supervisors to equip them with the skills to identify signs of mental health issues, initiate supportive conversations, and appropriately refer employees to available resources",
+          "MANAGER_AND_SUPERVISOR_TRAINING": "Mental health awareness, recognition and support, accommodation process, confidentiality and privacy",
+          "EMPLOYEE_TRAINING": "Mental health awareness, recognizing signs of distress, accessing resources",
+          "Policy Awareness": "MoreYeahs IT Technologies Pvt. Ltd. will ensure that all employees are aware of the mental health policy and their rights and responsibilities outlined within it.",
+          "New Employee Onboarding": "New employees will receive a comprehensive orientation that includes an overview of the mental health policy.",
+          "Updates and Reminders": "The company will periodically communicate updates or revisions to the mental health policy to all employees.",
+          "Non-Retaliation": "MoreYeahs strictly prohibits retaliation against employees who report concerns, violations, or instances of non-compliance related to the mental health policy.",
+          "Reporting Channels": "The policy will provide clear guidance on the reporting channels available to employees.",
+          "Complaint Resolution": "MoreYeahs will establish procedures for promptly addressing and investigating complaints related to mental health concerns, discrimination, harassment, or any violations of the policy.",
+          "Compliance Monitoring": "MoreYeahs will implement monitoring mechanisms to assess compliance with the mental health policy.",
+          "Information protection": "MoreYeahs IT Technologies Pvt. Ltd. acknowledges the importance of safeguarding the privacy and confidentiality of employees' mental health information.",
+          "Need-to-know basis": "Access to an employee's mental health information will be limited to those individuals who have a legitimate need to know in order to fulfill their job responsibilities or provide necessary support, such as HR personnel, managers, and medical professionals involved in the accommodation process.",
+          "Consent and disclosure": "MoreYeahs will obtain explicit written consent from employees before disclosing any mental health information to third parties, except where required by law or to ensure employee safety.",
+          "Stigma-free environment": "MoreYeahs will foster a work environment that is free from discrimination, prejudice, and stigma related to mental health conditions.",
+          "Education and awareness": "The company will provide education and awareness programs to employees regarding mental health conditions, their impact, and the importance of respecting confidentiality.",
+          "Secure data storage": "MoreYeahs will implement robust data protection measures to ensure the secure storage of mental health-related information.",
+          "Data retention policy": "The company will establish a data retention policy that specifies the duration for which mental health information will be retained.",
+          "company_name": "MoreYeahs IT Technologies Pvt. Ltd.",
+          "policy_name": "mental health policy\nMental Health Policy",
+          "evaluation_criteria": "increased employee satisfaction, reduced absenteeism, improved performance, increased utilization of mental health resources, and positive feedback from employees",
+          "feedback_mechanisms": "surveys, focus groups, suggestion boxes, or designated individuals",
+          "employee_involvement": "employee committees, task forces, or other forms of employee representation",
+          "policy_accessibility": "easily accessible to all employees",
+          "policy_formats": "company's intranet portal, employee handbooks, and printed copies posted in common areas",
+          "language_considerations": "provide the mental health policy in multiple languages as necessary",
+          "cultural_considerations": "consider cultural sensitivities and provide relevant examples and case studies",
+          "communication_plan": "periodic email reminders, posters, newsletters, or inclusion of policy-related topics in company-wide meetings",
+          "mandatory_training": "all employees, including managers and supervisors, will be required to complete the training",
+          "training_content": "recognizing signs of mental health issues, addressing stigma and biases, promoting respectful communication, fostering psychological safety, and understanding the rights and responsibilities of employees and the organization",
+          "training_delivery": "in-person workshops, online modules, webinars, or a combination of these approaches",
+          "REPORTING_AND_SUPPORT_MECHANISMS": "REPORTING AND SUPPORT MECHANISMS",
+          "REPORTING_PROCEDURES": "REPORTING PROCEDURES",
+          "Encouraging_reporting": "MoreYeahs IT Technologies Pvt. Ltd. is committed to providing a safe and supportive environment for employees to report any concerns related to mental health or well-being.",
+          "Multiple_reporting_channels": "The company will establish multiple reporting channels to ensure that employees have options for reporting incidents.",
+          "Whistleblower_protection": "MoreYeahs guarantees protection against retaliation for employees who report in good faith.",
+          "INVESTIGATION_AND_RESOLUTION_PROCESS": "INVESTIGATION AND RESOLUTION PROCESS",
+          "Prompt_investigation": "Upon receipt of a report, MoreYeahs will initiate a prompt and impartial investigation.",
+          "Confidentiality_during_investigation": "The company will maintain confidentiality to the greatest extent possible during the investigation, while ensuring that necessary information is shared with relevant parties involved in the resolution process.",
+          "Support_for_involved_parties": "MoreYeahs acknowledges the potential impact on the mental health and well-being of the parties involved in the investigation.",
+          "Timely_resolution": "The company is committed to achieving a timely resolution of reported incidents.",
+          "Employee Responsibility": "All employees of MoreYeahs IT Technologies Pvt. Ltd. are expected to familiarize themselves with the mental health policy and comply with its provisions.",
+          "Manager and Supervisor Accountability": "Managers and supervisors play a crucial role in ensuring policy compliance within their teams.",
+          "Training on Policy Compliance": "The company will provide training to all employees, including managers and supervisors, on their obligations and responsibilities under the mental health policy.",
+          "Violations of the Policy": "Any violations of the mental health policy, including discrimination, harassment, or failure to adhere to the established procedures, will be taken seriously by MoreYeahs.",
+          "Investigation of Policy Violations": "Reported incidents will be thoroughly investigated, and if substantiated, appropriate disciplinary measures will be taken.",
+          "Confidentiality of Disciplinary Process": "The company will handle all disciplinary processes with utmost confidentiality, respecting the privacy and rights of all parties involved.",
+          "Non-Retaliation Commitment": "MoreYeahs prohibits any form of retaliation against individuals who raise concerns, report incidents, or participate in investigations related to the mental health policy.",
+          "Review Committee Composition": "representatives from HR, legal, management, and employee representatives",
+          "Stakeholder Input": "employees, management, internal experts, and external consultants",
+          "Amendment Evaluation": "thorough evaluation by the review committee",
+          "Approval and Implementation": "approved amendments will be communicated to all employees through various channels",
+          "Training and Education": "appropriate training and educational resources will be provided for significant amendments"
+        },
+        "discovered_insights": [],
+        "entity_memory": [],
+        "conflicts": [],
+        "raw_tables": [],
+        "anomalies": [],
+        "document_summary": "MoreYeahs IT Technologies Pvt. Ltd. issued a Mental Health",
+        "processing_steps": [
+          "structure] 4.12s | 0 tokens",
+          "routing] 0.02s | 0 tokens",
+          "tables] 0.00s | 0 tokens",
+          "financial_resolver] 0.00s | 0 tokens",
+          "budget] 0.00s | 0 tokens",
+          "extract] 18.50s | 31195 tokens",
+          "merge] 0.00s | 0 tokens",
+          "validate] 0.00s | 0 tokens",
+          "summarize] 1.49s | 1633 tokens",
+          "Total Runtime: 24.14s | Total Tokens: 32828"
+        ],
+        "metrics": {
+          "steps": [
+            {
+              "step": "structure",
+              "runtime": 4.118019699992146,
+              "tokens": {}
+            },
+            {
+              "step": "routing",
+              "runtime": 0.021759799972642213,
+              "tokens": {}
+            },
+            {
+              "step": "tables",
+              "runtime": 0.00024530000519007444,
+              "tokens": {}
+            },
+            {
+              "step": "financial_resolver",
+              "runtime": 0.0002612000098451972,
+              "tokens": {}
+            },
+            {
+              "step": "budget",
+              "runtime": 0.0003796000382862985,
+              "tokens": {}
+            },
+            {
+              "step": "extract",
+              "runtime": 18.500257200037595,
+              "tokens": {
+                "prompt_tokens": 26302,
+                "completion_tokens": 4893,
+                "total_tokens": 31195
+              }
+            },
+            {
+              "step": "merge",
+              "runtime": 0.0020637999987229705,
+              "tokens": {}
+            },
+            {
+              "step": "validate",
+              "runtime": 0.0008578000124543905,
+              "tokens": {}
+            },
+            {
+              "step": "summarize",
+              "runtime": 1.4917095999699086,
+              "tokens": {
+                "prompt_tokens": 1121,
+                "completion_tokens": 512,
+                "total_tokens": 1633
+              }
+            }
+          ],
+          "total_runtime": 24.13555400003679,
+          "total_tokens": {
+            "prompt_tokens": 27423,
+            "completion_tokens": 5405,
+            "total_tokens": 32828
+          },
+          "llm_traces": [
+            {
+              "prompt_tokens": 1234,
+              "completion_tokens": 110,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "Introduction"
+            },
+            {
+              "prompt_tokens": 1703,
+              "completion_tokens": 351,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "INTRODUCTION"
+            },
+            {
+              "prompt_tokens": 1685,
+              "completion_tokens": 352,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "POLICY STATEMENT"
+            },
+            {
+              "prompt_tokens": 1700,
+              "completion_tokens": 243,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "PROMOTION OF MENTAL HEALTH"
+            },
+            {
+              "prompt_tokens": 1691,
+              "completion_tokens": 276,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "ANTI-DISCRIMINATION AND HARASSMENT"
+            },
+            {
+              "prompt_tokens": 1677,
+              "completion_tokens": 282,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "REASONABLE ACCOMMODATIONS"
+            },
+            {
+              "prompt_tokens": 1670,
+              "completion_tokens": 386,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "PRIVACY AND CONFIDENTIALITY"
+            },
+            {
+              "prompt_tokens": 1676,
+              "completion_tokens": 380,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "EMPLOYEE WELL-BEING AND SUPPORT"
+            },
+            {
+              "prompt_tokens": 1650,
+              "completion_tokens": 170,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "TRAINING AND EDUCATION"
+            },
+            {
+              "prompt_tokens": 1663,
+              "completion_tokens": 362,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "POLICY IMPLEMENTATION AND COMPLIANCE"
+            },
+            {
+              "prompt_tokens": 1665,
+              "completion_tokens": 399,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "CONFIDENTIALITY AND PRIVACY"
+            },
+            {
+              "prompt_tokens": 1662,
+              "completion_tokens": 211,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "EVALUATION AND CONTINUOUS IMPROVEMENT"
+            },
+            {
+              "prompt_tokens": 1653,
+              "completion_tokens": 357,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "POLICY COMMUNICATION AND TRAINING"
+            },
+            {
+              "prompt_tokens": 1652,
+              "completion_tokens": 400,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "REPORTING AND SUPPORT MECHANISMS"
+            },
+            {
+              "prompt_tokens": 1667,
+              "completion_tokens": 367,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "POLICY COMPLIANCE AND ENFORCEMENT"
+            },
+            {
+              "prompt_tokens": 1654,
+              "completion_tokens": 247,
+              "extraction_purpose": "ClauseExtraction",
+              "section_name": "POLICY REVIEW AND AMENDMENTS"
+            }
+          ],
+          "extraction_traces": {
+            "Purpose of the Policy": {
+              "field_name": "Purpose of the Policy",
+              "value": "to establish a framework that promotes a supportive and mentally healthy work environment at MoreYeahs IT Technologies Pvt. Ltd.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "INTRODUCTION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Applicability and Scope": {
+              "field_name": "Applicability and Scope",
+              "value": "all employees, contractors, consultants, temporary staff, interns, and any other individuals engaged in work-related activities at MoreYeahs IT Technologies Pvt. Ltd.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "INTRODUCTION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Definition of Mental Health": {
+              "field_name": "Definition of Mental Health",
+              "value": "a state of well-being in which individuals can cope with the normal stresses of work, engage in productive activities, and contribute effectively to the workplace",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "INTRODUCTION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Definition of Mental Health Conditions": {
+              "field_name": "Definition of Mental Health Conditions",
+              "value": "a broad range of disorders, illnesses, or conditions that affect an individual's mental well-being and functioning",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "INTRODUCTION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Definition of Discrimination": {
+              "field_name": "Definition of Discrimination",
+              "value": "any unfair or unequal treatment of individuals based on their mental health conditions, actual or perceived",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "INTRODUCTION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Definition of Harassment": {
+              "field_name": "Definition of Harassment",
+              "value": "any unwelcome behaviour, action, or comment directed towards individuals based on their mental health conditions, which creates an intimidating, hostile, or offensive work environment",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "INTRODUCTION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Definition of Reasonable Accommodations": {
+              "field_name": "Definition of Reasonable Accommodations",
+              "value": "modifications or adjustments made to enable employees with mental health conditions to perform their job duties effectively",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "INTRODUCTION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Policy Statement": {
+              "field_name": "Policy Statement",
+              "value": "POLICY STATEMENT",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY STATEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Commitment to Mental Health": {
+              "field_name": "Commitment to Mental Health",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. is committed to fostering a work environment that promotes and prioritizes the mental health and well-being of its employees.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY STATEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Integration of Mental Health in Corporate Culture": {
+              "field_name": "Integration of Mental Health in Corporate Culture",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. believes that a mentally healthy work environment contributes to increased employee satisfaction, engagement, productivity, and retention.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY STATEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Legal Compliance and Risk Mitigation": {
+              "field_name": "Legal Compliance and Risk Mitigation",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. is committed to complying with all applicable laws and regulations related to mental health and well-being in the workplace.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY STATEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Employee Engagement and Involvement": {
+              "field_name": "Employee Engagement and Involvement",
+              "value": "MoreYeahs recognizes that the success of this policy relies on the active participation and engagement of all employees.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY STATEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Leadership Responsibility": {
+              "field_name": "Leadership Responsibility",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. emphasizes that promoting mental health is a shared responsibility among all levels of management.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY STATEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Awareness Campaigns": {
+              "field_name": "Awareness Campaigns",
+              "value": "Training sessions and workshops, Education on mental health and its impact",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PROMOTION OF MENTAL HEALTH",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Communication Channels for Support": {
+              "field_name": "Communication Channels for Support",
+              "value": "Confidential reporting mechanisms, Channels for seeking guidance and support",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PROMOTION OF MENTAL HEALTH",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Employee Assistance Program (EAP)": {
+              "field_name": "Employee Assistance Program (EAP)",
+              "value": "Access to confidential counselling services, Referral networks and resources for mental health support",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PROMOTION OF MENTAL HEALTH",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Mental Health and Well-being Initiatives": {
+              "field_name": "Mental Health and Well-being Initiatives",
+              "value": "Not explicitly defined in the document",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PROMOTION OF MENTAL HEALTH",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Company Name": {
+              "field_name": "Company Name",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd.",
+              "source_method": "llm_targeted_extraction_conflict",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.8,
+              "merge_action": "concatenated"
+            },
+            "Prohibition of Discrimination": {
+              "field_name": "Prohibition of Discrimination",
+              "value": "The company strictly prohibits any form of discrimination or adverse treatment of employees based on their mental health status, history, or perceived mental health status.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Prevention of Harassment": {
+              "field_name": "Prevention of Harassment",
+              "value": "Harassment based on mental health, including verbal, written, or physical conduct that creates an intimidating, hostile, or offensive environment, is strictly prohibited.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Reporting Mechanism": {
+              "field_name": "Reporting Mechanism",
+              "value": "MoreYeahs will establish clear and accessible channels for reporting discrimination or harassment related to mental health.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Investigation Process": {
+              "field_name": "Investigation Process",
+              "value": "The investigation will be conducted by trained individuals who will gather evidence, interview relevant parties, and take appropriate actions to address the complaint.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Accommodation Policy": {
+              "field_name": "Accommodation Policy",
+              "value": "MoreYeahs will make reasonable accommodations that enable employees to perform the essential functions of their job, as long as these accommodations do not impose undue hardship on the company.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REASONABLE ACCOMMODATIONS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Types of Accommodations": {
+              "field_name": "Types of Accommodations",
+              "value": [
+                "Flexible work arrangements",
+                "Modification of duties",
+                "Workspace modifications",
+                "Leave of absence",
+                "Assistance animals",
+                "Workplace support"
+              ],
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REASONABLE ACCOMMODATIONS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Accommodation Request Procedure": {
+              "field_name": "Accommodation Request Procedure",
+              "value": "Employees seeking accommodations for mental health conditions should submit a written request to the HR department or any designated",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REASONABLE ACCOMMODATIONS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Confidentiality commitment": {
+              "field_name": "Confidentiality commitment",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. recognizes the sensitive nature of mental health information and is committed to maintaining the highest level of confidentiality.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PRIVACY AND CONFIDENTIALITY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Limited access": {
+              "field_name": "Limited access",
+              "value": "Access to mental health information will be restricted to authorized personnel who have a legitimate need to know, such as supervisors, HR personnel, and individuals involved in the accommodation process.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PRIVACY AND CONFIDENTIALITY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Security measures": {
+              "field_name": "Security measures",
+              "value": "MoreYeahs will implement appropriate security measures to protect the confidentiality and integrity of mental health information.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PRIVACY AND CONFIDENTIALITY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Consent for disclosure": {
+              "field_name": "Consent for disclosure",
+              "value": "The company will obtain explicit consent from employees before disclosing any mental health-related information to third parties, except where required by law or in cases where there is a significant risk to the individual or others.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PRIVACY AND CONFIDENTIALITY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Necessity and proportionality": {
+              "field_name": "Necessity and proportionality",
+              "value": "MoreYeahs will exercise discretion and make disclosures of mental health information only when necessary and proportionate to the circumstances.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PRIVACY AND CONFIDENTIALITY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Reporting obligations": {
+              "field_name": "Reporting obligations",
+              "value": "In certain situations where there is a legal or ethical duty to report, such as instances of self-harm, harm to others, or abuse, MoreYeahs may be obligated to disclose mental health information without the employee's consent.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PRIVACY AND CONFIDENTIALITY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Retention period": {
+              "field_name": "Retention period",
+              "value": "Not specified in the provided document text.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "PRIVACY AND CONFIDENTIALITY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Wellness Initiatives": {
+              "field_name": "Wellness Initiatives",
+              "value": "educational programs, workshops, seminars, and awareness campaigns",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Work Environment Goals": {
+              "field_name": "Work Environment Goals",
+              "value": "open communication, collaboration, and mutual respect among employees",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Workload Management Strategy": {
+              "field_name": "Workload Management Strategy",
+              "value": "monitoring work distribution, providing resources or tools to enhance productivity, and encouraging employees to take breaks and utilize their allocated vacation time",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Employee Assistance Programs": {
+              "field_name": "Employee Assistance Programs",
+              "value": "confidential counseling, mental health consultations, referrals to mental health professionals",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Communication and Promotion of EAPs": {
+              "field_name": "Communication and Promotion of EAPs",
+              "value": "through various channels, such as employee handbooks, intranet portals, and periodic reminders",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Mental Health Awareness Programs": {
+              "field_name": "Mental Health Awareness Programs",
+              "value": "workshops, seminars, or online resources that educate employees about common mental health conditions, signs of distress, destigmatization, and the importance of seeking help when needed",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Manager Training": {
+              "field_name": "Manager Training",
+              "value": "specialized training for managers and supervisors to equip them with the skills to identify signs of mental health issues, initiate supportive conversations, and appropriately refer employees to available resources",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "MANAGER_AND_SUPERVISOR_TRAINING": {
+              "field_name": "MANAGER_AND_SUPERVISOR_TRAINING",
+              "value": "Mental health awareness, recognition and support, accommodation process, confidentiality and privacy",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "TRAINING AND EDUCATION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "EMPLOYEE_TRAINING": {
+              "field_name": "EMPLOYEE_TRAINING",
+              "value": "Mental health awareness, recognizing signs of distress, accessing resources",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "TRAINING AND EDUCATION",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Policy Awareness": {
+              "field_name": "Policy Awareness",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. will ensure that all employees are aware of the mental health policy and their rights and responsibilities outlined within it.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "New Employee Onboarding": {
+              "field_name": "New Employee Onboarding",
+              "value": "New employees will receive a comprehensive orientation that includes an overview of the mental health policy.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Updates and Reminders": {
+              "field_name": "Updates and Reminders",
+              "value": "The company will periodically communicate updates or revisions to the mental health policy to all employees.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Non-Retaliation": {
+              "field_name": "Non-Retaliation",
+              "value": "MoreYeahs strictly prohibits retaliation against employees who report concerns, violations, or instances of non-compliance related to the mental health policy.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Reporting Channels": {
+              "field_name": "Reporting Channels",
+              "value": "The policy will provide clear guidance on the reporting channels available to employees.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Complaint Resolution": {
+              "field_name": "Complaint Resolution",
+              "value": "MoreYeahs will establish procedures for promptly addressing and investigating complaints related to mental health concerns, discrimination, harassment, or any violations of the policy.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Compliance Monitoring": {
+              "field_name": "Compliance Monitoring",
+              "value": "MoreYeahs will implement monitoring mechanisms to assess compliance with the mental health policy.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Information protection": {
+              "field_name": "Information protection",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. acknowledges the importance of safeguarding the privacy and confidentiality of employees' mental health information.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "CONFIDENTIALITY AND PRIVACY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Need-to-know basis": {
+              "field_name": "Need-to-know basis",
+              "value": "Access to an employee's mental health information will be limited to those individuals who have a legitimate need to know in order to fulfill their job responsibilities or provide necessary support, such as HR personnel, managers, and medical professionals involved in the accommodation process.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "CONFIDENTIALITY AND PRIVACY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Consent and disclosure": {
+              "field_name": "Consent and disclosure",
+              "value": "MoreYeahs will obtain explicit written consent from employees before disclosing any mental health information to third parties, except where required by law or to ensure employee safety.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "CONFIDENTIALITY AND PRIVACY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Stigma-free environment": {
+              "field_name": "Stigma-free environment",
+              "value": "MoreYeahs will foster a work environment that is free from discrimination, prejudice, and stigma related to mental health conditions.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "CONFIDENTIALITY AND PRIVACY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Education and awareness": {
+              "field_name": "Education and awareness",
+              "value": "The company will provide education and awareness programs to employees regarding mental health conditions, their impact, and the importance of respecting confidentiality.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "CONFIDENTIALITY AND PRIVACY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Secure data storage": {
+              "field_name": "Secure data storage",
+              "value": "MoreYeahs will implement robust data protection measures to ensure the secure storage of mental health-related information.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "CONFIDENTIALITY AND PRIVACY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Data retention policy": {
+              "field_name": "Data retention policy",
+              "value": "The company will establish a data retention policy that specifies the duration for which mental health information will be retained.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "CONFIDENTIALITY AND PRIVACY",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "company_name": {
+              "field_name": "company_name",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "policy_name": {
+              "field_name": "policy_name",
+              "value": "mental health policy\nMental Health Policy",
+              "source_method": "llm_targeted_extraction_conflict",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.8,
+              "merge_action": "concatenated"
+            },
+            "evaluation_criteria": {
+              "field_name": "evaluation_criteria",
+              "value": "increased employee satisfaction, reduced absenteeism, improved performance, increased utilization of mental health resources, and positive feedback from employees",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "feedback_mechanisms": {
+              "field_name": "feedback_mechanisms",
+              "value": "surveys, focus groups, suggestion boxes, or designated individuals",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "employee_involvement": {
+              "field_name": "employee_involvement",
+              "value": "employee committees, task forces, or other forms of employee representation",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "policy_accessibility": {
+              "field_name": "policy_accessibility",
+              "value": "easily accessible to all employees",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "policy_formats": {
+              "field_name": "policy_formats",
+              "value": "company's intranet portal, employee handbooks, and printed copies posted in common areas",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "language_considerations": {
+              "field_name": "language_considerations",
+              "value": "provide the mental health policy in multiple languages as necessary",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "cultural_considerations": {
+              "field_name": "cultural_considerations",
+              "value": "consider cultural sensitivities and provide relevant examples and case studies",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "communication_plan": {
+              "field_name": "communication_plan",
+              "value": "periodic email reminders, posters, newsletters, or inclusion of policy-related topics in company-wide meetings",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "mandatory_training": {
+              "field_name": "mandatory_training",
+              "value": "all employees, including managers and supervisors, will be required to complete the training",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "training_content": {
+              "field_name": "training_content",
+              "value": "recognizing signs of mental health issues, addressing stigma and biases, promoting respectful communication, fostering psychological safety, and understanding the rights and responsibilities of employees and the organization",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "training_delivery": {
+              "field_name": "training_delivery",
+              "value": "in-person workshops, online modules, webinars, or a combination of these approaches",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMMUNICATION AND TRAINING",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "REPORTING_AND_SUPPORT_MECHANISMS": {
+              "field_name": "REPORTING_AND_SUPPORT_MECHANISMS",
+              "value": "REPORTING AND SUPPORT MECHANISMS",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "REPORTING_PROCEDURES": {
+              "field_name": "REPORTING_PROCEDURES",
+              "value": "REPORTING PROCEDURES",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Encouraging_reporting": {
+              "field_name": "Encouraging_reporting",
+              "value": "MoreYeahs IT Technologies Pvt. Ltd. is committed to providing a safe and supportive environment for employees to report any concerns related to mental health or well-being.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Multiple_reporting_channels": {
+              "field_name": "Multiple_reporting_channels",
+              "value": "The company will establish multiple reporting channels to ensure that employees have options for reporting incidents.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Whistleblower_protection": {
+              "field_name": "Whistleblower_protection",
+              "value": "MoreYeahs guarantees protection against retaliation for employees who report in good faith.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "INVESTIGATION_AND_RESOLUTION_PROCESS": {
+              "field_name": "INVESTIGATION_AND_RESOLUTION_PROCESS",
+              "value": "INVESTIGATION AND RESOLUTION PROCESS",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Prompt_investigation": {
+              "field_name": "Prompt_investigation",
+              "value": "Upon receipt of a report, MoreYeahs will initiate a prompt and impartial investigation.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Confidentiality_during_investigation": {
+              "field_name": "Confidentiality_during_investigation",
+              "value": "The company will maintain confidentiality to the greatest extent possible during the investigation, while ensuring that necessary information is shared with relevant parties involved in the resolution process.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Support_for_involved_parties": {
+              "field_name": "Support_for_involved_parties",
+              "value": "MoreYeahs acknowledges the potential impact on the mental health and well-being of the parties involved in the investigation.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Timely_resolution": {
+              "field_name": "Timely_resolution",
+              "value": "The company is committed to achieving a timely resolution of reported incidents.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "REPORTING AND SUPPORT MECHANISMS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Employee Responsibility": {
+              "field_name": "Employee Responsibility",
+              "value": "All employees of MoreYeahs IT Technologies Pvt. Ltd. are expected to familiarize themselves with the mental health policy and comply with its provisions.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Manager and Supervisor Accountability": {
+              "field_name": "Manager and Supervisor Accountability",
+              "value": "Managers and supervisors play a crucial role in ensuring policy compliance within their teams.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Training on Policy Compliance": {
+              "field_name": "Training on Policy Compliance",
+              "value": "The company will provide training to all employees, including managers and supervisors, on their obligations and responsibilities under the mental health policy.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Violations of the Policy": {
+              "field_name": "Violations of the Policy",
+              "value": "Any violations of the mental health policy, including discrimination, harassment, or failure to adhere to the established procedures, will be taken seriously by MoreYeahs.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Investigation of Policy Violations": {
+              "field_name": "Investigation of Policy Violations",
+              "value": "Reported incidents will be thoroughly investigated, and if substantiated, appropriate disciplinary measures will be taken.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Confidentiality of Disciplinary Process": {
+              "field_name": "Confidentiality of Disciplinary Process",
+              "value": "The company will handle all disciplinary processes with utmost confidentiality, respecting the privacy and rights of all parties involved.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Non-Retaliation Commitment": {
+              "field_name": "Non-Retaliation Commitment",
+              "value": "MoreYeahs prohibits any form of retaliation against individuals who raise concerns, report incidents, or participate in investigations related to the mental health policy.",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Review Committee Composition": {
+              "field_name": "Review Committee Composition",
+              "value": "representatives from HR, legal, management, and employee representatives",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY REVIEW AND AMENDMENTS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Stakeholder Input": {
+              "field_name": "Stakeholder Input",
+              "value": "employees, management, internal experts, and external consultants",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY REVIEW AND AMENDMENTS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Amendment Evaluation": {
+              "field_name": "Amendment Evaluation",
+              "value": "thorough evaluation by the review committee",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY REVIEW AND AMENDMENTS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Approval and Implementation": {
+              "field_name": "Approval and Implementation",
+              "value": "approved amendments will be communicated to all employees through various channels",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY REVIEW AND AMENDMENTS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            },
+            "Training and Education": {
+              "field_name": "Training and Education",
+              "value": "appropriate training and educational resources will be provided for significant amendments",
+              "source_method": "llm_targeted_extraction",
+              "source_location": "POLICY REVIEW AND AMENDMENTS",
+              "confidence": 0.95,
+              "merge_action": "insert"
+            }
+          }
+        }
+      },
+      "error": null,
+      "source_material": {
+        "status": "success",
+        "agent": "document_intelligence",
+        "request_id": "req-1782733232055",
+        "execution_time": 25.624062299728394,
+        "payload": {
+          "document_category": "Legal",
+          "document_type": "policy",
+          "extraction_strategy": "ClauseExtraction",
+          "metadata": {
+            "format": "PDF 1.5",
+            "title": "",
+            "author": "Sanket Shah",
+            "subject": "",
+            "keywords": "",
+            "creator": "Microsoft® Word 2016",
+            "producer": "www.ilovepdf.com",
+            "creationDate": "D:20230720054356+00'00'",
+            "modDate": "D:20230720054358Z",
+            "trapped": "",
+            "encryption": null,
+            "pdf_toc": [
+              [
+                1,
+                "TABLE OF CONTENTS",
+                2
+              ],
+              [
+                1,
+                "INTRODUCTION",
+                5
+              ],
+              [
+                2,
+                "A. PURPOSE OF THE POLICY",
+                5
+              ],
+              [
+                2,
+                "B. APPLICABILITY AND SCOPE",
+                5
+              ],
+              [
+                2,
+                "C. DEFINITIONS OF KEY TERMS",
+                5
+              ],
+              [
+                1,
+                "POLICY STATEMENT",
+                6
+              ],
+              [
+                2,
+                "A. COMMITMENT TO MENTAL HEALTH AT THE WORKPLACE",
+                6
+              ],
+              [
+                2,
+                "B. INTEGRATION OF MENTAL HEALTH IN THE CORPORATE CULTURE",
+                6
+              ],
+              [
+                2,
+                "C. LEGAL COMPLIANCE AND RISK MITIGATION",
+                6
+              ],
+              [
+                2,
+                "D. EMPLOYEE ENGAGEMENT AND INVOLVEMENT",
+                6
+              ],
+              [
+                2,
+                "E. LEADERSHIP RESPONSIBILITY",
+                6
+              ],
+              [
+                2,
+                "F. CONTINUAL IMPROVEMENT AND EVALUATION",
+                7
+              ],
+              [
+                1,
+                "PROMOTION OF MENTAL HEALTH",
+                8
+              ],
+              [
+                2,
+                "A. AWARENESS CAMPAIGNS",
+                8
+              ],
+              [
+                2,
+                "B. COMMUNICATION CHANNELS FOR SUPPORT",
+                8
+              ],
+              [
+                2,
+                "C. EMPLOYEE ASSISTANCE PROGRAM (EAP)",
+                8
+              ],
+              [
+                2,
+                "D. MENTAL HEALTH AND WELL-BEING INITIATIVES",
+                8
+              ],
+              [
+                1,
+                "ANTI-DISCRIMINATION AND HARASSMENT",
+                10
+              ],
+              [
+                2,
+                "A. PROHIBITION OF DISCRIMINATION BASED ON MENTAL HEALTH",
+                10
+              ],
+              [
+                2,
+                "B. PREVENTION OF HARASSMENT RELATED TO MENTAL HEALTH",
+                10
+              ],
+              [
+                2,
+                "C. REPORTING AND INVESTIGATION PROCEDURES",
+                10
+              ],
+              [
+                2,
+                "D. REMEDIAL MEASURES AND DISCIPLINARY ACTION",
+                10
+              ],
+              [
+                2,
+                "E. RETALIATION PROTECTION",
+                11
+              ],
+              [
+                2,
+                "F. TRAINING AND EDUCATION",
+                11
+              ],
+              [
+                2,
+                "G. REVIEW AND IMPROVEMENT",
+                11
+              ],
+              [
+                1,
+                "REASONABLE ACCOMMODATIONS",
+                12
+              ],
+              [
+                2,
+                "A. INDIVIDUALIZED ACCOMMODATIONS",
+                12
+              ],
+              [
+                2,
+                "B. ACCOMMODATION REQUEST PROCESS",
+                12
+              ],
+              [
+                2,
+                "C. REVIEW AND REASSESSMENT",
+                13
+              ],
+              [
+                2,
+                "D. TRAINING AND AWARENESS",
+                13
+              ],
+              [
+                2,
+                "E. NON-RETALIATION",
+                13
+              ],
+              [
+                1,
+                "PRIVACY AND CONFIDENTIALITY",
+                14
+              ],
+              [
+                2,
+                "A. HANDLING OF MENTAL HEALTH INFORMATION",
+                14
+              ],
+              [
+                2,
+                "B. CONSENT AND DISCLOSURE",
+                14
+              ],
+              [
+                2,
+                "C. DATA RETENTION AND DISPOSAL",
+                14
+              ],
+              [
+                2,
+                "D. LEGAL COMPLIANCE",
+                15
+              ],
+              [
+                2,
+                "E. NON-DISCRIMINATION IN PRIVACY PROTECTION",
+                15
+              ],
+              [
+                2,
+                "F. CONTINUOUS IMPROVEMENT",
+                15
+              ],
+              [
+                1,
+                "EMPLOYEE WELL-BEING AND SUPPORT",
+                16
+              ],
+              [
+                2,
+                "A. PROMOTING A CULTURE OF WELL-BEING",
+                16
+              ],
+              [
+                2,
+                "B. EMPLOYEE ASSISTANCE PROGRAMS",
+                16
+              ],
+              [
+                2,
+                "C. TRAINING AND AWARENESS",
+                16
+              ],
+              [
+                2,
+                "D. RETURN-TO-WORK PROGRAMS",
+                16
+              ],
+              [
+                2,
+                "E. PERFORMANCE MANAGEMENT AND FEEDBACK",
+                17
+              ],
+              [
+                2,
+                "F. CONTINUOUS IMPROVEMENT AND REVIEW",
+                17
+              ],
+              [
+                1,
+                "TRAINING AND EDUCATION",
+                18
+              ],
+              [
+                2,
+                "A. MANAGER AND SUPERVISOR TRAINING",
+                18
+              ],
+              [
+                2,
+                "B. EMPLOYEE TRAINING",
+                18
+              ],
+              [
+                2,
+                "C. ONGOING EDUCATION AND AWARENESS",
+                19
+              ],
+              [
+                2,
+                "D. EVALUATION AND FEEDBACK",
+                19
+              ],
+              [
+                1,
+                "POLICY IMPLEMENTATION AND COMPLIANCE",
+                20
+              ],
+              [
+                2,
+                "A. COMMUNICATION AND DISSEMINATION",
+                20
+              ],
+              [
+                2,
+                "B. REPORTING AND COMPLAINT MECHANISMS",
+                20
+              ],
+              [
+                2,
+                "C. MONITORING AND REVIEW",
+                20
+              ],
+              [
+                2,
+                "D. CONSEQUENCES OF NON-COMPLIANCE",
+                21
+              ],
+              [
+                2,
+                "E. POLICY REVIEW",
+                21
+              ],
+              [
+                1,
+                "CONFIDENTIALITY AND PRIVACY",
+                22
+              ],
+              [
+                2,
+                "A. CONFIDENTIALITY OF MENTAL HEALTH INFORMATION",
+                22
+              ],
+              [
+                2,
+                "B. NON-DISCRIMINATION AND STIGMA REDUCTION",
+                22
+              ],
+              [
+                2,
+                "C. DATA PROTECTION AND RETENTION",
+                22
+              ],
+              [
+                2,
+                "D. LEGAL AND ETHICAL COMPLIANCE",
+                23
+              ],
+              [
+                2,
+                "E. REPORTING BREACHES OR CONCERNS",
+                23
+              ],
+              [
+                1,
+                "EVALUATION AND CONTINUOUS IMPROVEMENT",
+                24
+              ],
+              [
+                2,
+                "A. MONITORING AND EVALUATION",
+                24
+              ],
+              [
+                2,
+                "B. FEEDBACK AND EMPLOYEE INVOLVEMENT",
+                24
+              ],
+              [
+                2,
+                "C. BEST PRACTICES AND INDUSTRY STANDARDS",
+                24
+              ],
+              [
+                2,
+                "D. POLICY REVIEW AND REVISION",
+                25
+              ],
+              [
+                1,
+                "POLICY COMMUNICATION AND TRAINING",
+                26
+              ],
+              [
+                2,
+                "A. POLICY COMMUNICATION",
+                26
+              ],
+              [
+                2,
+                "B. TRAINING AND EDUCATION",
+                26
+              ],
+              [
+                2,
+                "C. TRACKING AND DOCUMENTATION",
+                26
+              ],
+              [
+                2,
+                "D. POLICY ACKNOWLEDGMENT",
+                27
+              ],
+              [
+                1,
+                "REPORTING AND SUPPORT MECHANISMS",
+                28
+              ],
+              [
+                2,
+                "A. REPORTING PROCEDURES",
+                28
+              ],
+              [
+                2,
+                "B. INVESTIGATION AND RESOLUTION PROCESS",
+                28
+              ],
+              [
+                2,
+                "C. SUPPORTIVE RESOURCES AND ACCOMMODATIONS",
+                28
+              ],
+              [
+                2,
+                "D. FOLLOW-UP AND CONTINUOUS SUPPORT",
+                29
+              ],
+              [
+                1,
+                "POLICY COMPLIANCE AND ENFORCEMENT",
+                30
+              ],
+              [
+                2,
+                "A. COMPLIANCE WITH THE POLICY",
+                30
+              ],
+              [
+                2,
+                "B. DISCIPLINARY MEASURES",
+                30
+              ],
+              [
+                2,
+                "C. NON-RETALIATION",
+                30
+              ],
+              [
+                2,
+                "D. REVIEW AND ENFORCEMENT",
+                31
+              ],
+              [
+                1,
+                "POLICY REVIEW AND AMENDMENTS",
+                32
+              ],
+              [
+                2,
+                "A. PERIODIC POLICY REVIEW",
+                32
+              ],
+              [
+                2,
+                "B. AMENDMENTS AND COMMUNICATION",
+                32
+              ],
+              [
+                2,
+                "C. POLICY DISSEMINATION",
+                32
+              ],
+              [
+                2,
+                "D. CONTINUOUS IMPROVEMENT",
+                33
+              ]
+            ]
+          },
+          "completeness": {
+            "average_score": 0.0
+          },
+          "confidence": {
+            "overall": 0.3
+          },
+          "low_confidence_sections": [],
+          "structured_data": {
+            "Purpose of the Policy": "to establish a framework that promotes a supportive and mentally healthy work environment at MoreYeahs IT Technologies Pvt. Ltd.",
+            "Applicability and Scope": "all employees, contractors, consultants, temporary staff, interns, and any other individuals engaged in work-related activities at MoreYeahs IT Technologies Pvt. Ltd.",
+            "Definition of Mental Health": "a state of well-being in which individuals can cope with the normal stresses of work, engage in productive activities, and contribute effectively to the workplace",
+            "Definition of Mental Health Conditions": "a broad range of disorders, illnesses, or conditions that affect an individual's mental well-being and functioning",
+            "Definition of Discrimination": "any unfair or unequal treatment of individuals based on their mental health conditions, actual or perceived",
+            "Definition of Harassment": "any unwelcome behaviour, action, or comment directed towards individuals based on their mental health conditions, which creates an intimidating, hostile, or offensive work environment",
+            "Definition of Reasonable Accommodations": "modifications or adjustments made to enable employees with mental health conditions to perform their job duties effectively",
+            "Policy Statement": "POLICY STATEMENT",
+            "Commitment to Mental Health": "MoreYeahs IT Technologies Pvt. Ltd. is committed to fostering a work environment that promotes and prioritizes the mental health and well-being of its employees.",
+            "Integration of Mental Health in Corporate Culture": "MoreYeahs IT Technologies Pvt. Ltd. believes that a mentally healthy work environment contributes to increased employee satisfaction, engagement, productivity, and retention.",
+            "Legal Compliance and Risk Mitigation": "MoreYeahs IT Technologies Pvt. Ltd. is committed to complying with all applicable laws and regulations related to mental health and well-being in the workplace.",
+            "Employee Engagement and Involvement": "MoreYeahs recognizes that the success of this policy relies on the active participation and engagement of all employees.",
+            "Leadership Responsibility": "MoreYeahs IT Technologies Pvt. Ltd. emphasizes that promoting mental health is a shared responsibility among all levels of management.",
+            "Awareness Campaigns": "Training sessions and workshops, Education on mental health and its impact",
+            "Communication Channels for Support": "Confidential reporting mechanisms, Channels for seeking guidance and support",
+            "Employee Assistance Program (EAP)": "Access to confidential counselling services, Referral networks and resources for mental health support",
+            "Mental Health and Well-being Initiatives": "Not explicitly defined in the document",
+            "Company Name": "MoreYeahs IT Technologies Pvt. Ltd.",
+            "Prohibition of Discrimination": "The company strictly prohibits any form of discrimination or adverse treatment of employees based on their mental health status, history, or perceived mental health status.",
+            "Prevention of Harassment": "Harassment based on mental health, including verbal, written, or physical conduct that creates an intimidating, hostile, or offensive environment, is strictly prohibited.",
+            "Reporting Mechanism": "MoreYeahs will establish clear and accessible channels for reporting discrimination or harassment related to mental health.",
+            "Investigation Process": "The investigation will be conducted by trained individuals who will gather evidence, interview relevant parties, and take appropriate actions to address the complaint.",
+            "Accommodation Policy": "MoreYeahs will make reasonable accommodations that enable employees to perform the essential functions of their job, as long as these accommodations do not impose undue hardship on the company.",
+            "Types of Accommodations": [
+              "Flexible work arrangements",
+              "Modification of duties",
+              "Workspace modifications",
+              "Leave of absence",
+              "Assistance animals",
+              "Workplace support"
+            ],
+            "Accommodation Request Procedure": "Employees seeking accommodations for mental health conditions should submit a written request to the HR department or any designated",
+            "Confidentiality commitment": "MoreYeahs IT Technologies Pvt. Ltd. recognizes the sensitive nature of mental health information and is committed to maintaining the highest level of confidentiality.",
+            "Limited access": "Access to mental health information will be restricted to authorized personnel who have a legitimate need to know, such as supervisors, HR personnel, and individuals involved in the accommodation process.",
+            "Security measures": "MoreYeahs will implement appropriate security measures to protect the confidentiality and integrity of mental health information.",
+            "Consent for disclosure": "The company will obtain explicit consent from employees before disclosing any mental health-related information to third parties, except where required by law or in cases where there is a significant risk to the individual or others.",
+            "Necessity and proportionality": "MoreYeahs will exercise discretion and make disclosures of mental health information only when necessary and proportionate to the circumstances.",
+            "Reporting obligations": "In certain situations where there is a legal or ethical duty to report, such as instances of self-harm, harm to others, or abuse, MoreYeahs may be obligated to disclose mental health information without the employee's consent.",
+            "Retention period": "Not specified in the provided document text.",
+            "Wellness Initiatives": "educational programs, workshops, seminars, and awareness campaigns",
+            "Work Environment Goals": "open communication, collaboration, and mutual respect among employees",
+            "Workload Management Strategy": "monitoring work distribution, providing resources or tools to enhance productivity, and encouraging employees to take breaks and utilize their allocated vacation time",
+            "Employee Assistance Programs": "confidential counseling, mental health consultations, referrals to mental health professionals",
+            "Communication and Promotion of EAPs": "through various channels, such as employee handbooks, intranet portals, and periodic reminders",
+            "Mental Health Awareness Programs": "workshops, seminars, or online resources that educate employees about common mental health conditions, signs of distress, destigmatization, and the importance of seeking help when needed",
+            "Manager Training": "specialized training for managers and supervisors to equip them with the skills to identify signs of mental health issues, initiate supportive conversations, and appropriately refer employees to available resources",
+            "MANAGER_AND_SUPERVISOR_TRAINING": "Mental health awareness, recognition and support, accommodation process, confidentiality and privacy",
+            "EMPLOYEE_TRAINING": "Mental health awareness, recognizing signs of distress, accessing resources",
+            "Policy Awareness": "MoreYeahs IT Technologies Pvt. Ltd. will ensure that all employees are aware of the mental health policy and their rights and responsibilities outlined within it.",
+            "New Employee Onboarding": "New employees will receive a comprehensive orientation that includes an overview of the mental health policy.",
+            "Updates and Reminders": "The company will periodically communicate updates or revisions to the mental health policy to all employees.",
+            "Non-Retaliation": "MoreYeahs strictly prohibits retaliation against employees who report concerns, violations, or instances of non-compliance related to the mental health policy.",
+            "Reporting Channels": "The policy will provide clear guidance on the reporting channels available to employees.",
+            "Complaint Resolution": "MoreYeahs will establish procedures for promptly addressing and investigating complaints related to mental health concerns, discrimination, harassment, or any violations of the policy.",
+            "Compliance Monitoring": "MoreYeahs will implement monitoring mechanisms to assess compliance with the mental health policy.",
+            "Information protection": "MoreYeahs IT Technologies Pvt. Ltd. acknowledges the importance of safeguarding the privacy and confidentiality of employees' mental health information.",
+            "Need-to-know basis": "Access to an employee's mental health information will be limited to those individuals who have a legitimate need to know in order to fulfill their job responsibilities or provide necessary support, such as HR personnel, managers, and medical professionals involved in the accommodation process.",
+            "Consent and disclosure": "MoreYeahs will obtain explicit written consent from employees before disclosing any mental health information to third parties, except where required by law or to ensure employee safety.",
+            "Stigma-free environment": "MoreYeahs will foster a work environment that is free from discrimination, prejudice, and stigma related to mental health conditions.",
+            "Education and awareness": "The company will provide education and awareness programs to employees regarding mental health conditions, their impact, and the importance of respecting confidentiality.",
+            "Secure data storage": "MoreYeahs will implement robust data protection measures to ensure the secure storage of mental health-related information.",
+            "Data retention policy": "The company will establish a data retention policy that specifies the duration for which mental health information will be retained.",
+            "company_name": "MoreYeahs IT Technologies Pvt. Ltd.",
+            "policy_name": "mental health policy\nMental Health Policy",
+            "evaluation_criteria": "increased employee satisfaction, reduced absenteeism, improved performance, increased utilization of mental health resources, and positive feedback from employees",
+            "feedback_mechanisms": "surveys, focus groups, suggestion boxes, or designated individuals",
+            "employee_involvement": "employee committees, task forces, or other forms of employee representation",
+            "policy_accessibility": "easily accessible to all employees",
+            "policy_formats": "company's intranet portal, employee handbooks, and printed copies posted in common areas",
+            "language_considerations": "provide the mental health policy in multiple languages as necessary",
+            "cultural_considerations": "consider cultural sensitivities and provide relevant examples and case studies",
+            "communication_plan": "periodic email reminders, posters, newsletters, or inclusion of policy-related topics in company-wide meetings",
+            "mandatory_training": "all employees, including managers and supervisors, will be required to complete the training",
+            "training_content": "recognizing signs of mental health issues, addressing stigma and biases, promoting respectful communication, fostering psychological safety, and understanding the rights and responsibilities of employees and the organization",
+            "training_delivery": "in-person workshops, online modules, webinars, or a combination of these approaches",
+            "REPORTING_AND_SUPPORT_MECHANISMS": "REPORTING AND SUPPORT MECHANISMS",
+            "REPORTING_PROCEDURES": "REPORTING PROCEDURES",
+            "Encouraging_reporting": "MoreYeahs IT Technologies Pvt. Ltd. is committed to providing a safe and supportive environment for employees to report any concerns related to mental health or well-being.",
+            "Multiple_reporting_channels": "The company will establish multiple reporting channels to ensure that employees have options for reporting incidents.",
+            "Whistleblower_protection": "MoreYeahs guarantees protection against retaliation for employees who report in good faith.",
+            "INVESTIGATION_AND_RESOLUTION_PROCESS": "INVESTIGATION AND RESOLUTION PROCESS",
+            "Prompt_investigation": "Upon receipt of a report, MoreYeahs will initiate a prompt and impartial investigation.",
+            "Confidentiality_during_investigation": "The company will maintain confidentiality to the greatest extent possible during the investigation, while ensuring that necessary information is shared with relevant parties involved in the resolution process.",
+            "Support_for_involved_parties": "MoreYeahs acknowledges the potential impact on the mental health and well-being of the parties involved in the investigation.",
+            "Timely_resolution": "The company is committed to achieving a timely resolution of reported incidents.",
+            "Employee Responsibility": "All employees of MoreYeahs IT Technologies Pvt. Ltd. are expected to familiarize themselves with the mental health policy and comply with its provisions.",
+            "Manager and Supervisor Accountability": "Managers and supervisors play a crucial role in ensuring policy compliance within their teams.",
+            "Training on Policy Compliance": "The company will provide training to all employees, including managers and supervisors, on their obligations and responsibilities under the mental health policy.",
+            "Violations of the Policy": "Any violations of the mental health policy, including discrimination, harassment, or failure to adhere to the established procedures, will be taken seriously by MoreYeahs.",
+            "Investigation of Policy Violations": "Reported incidents will be thoroughly investigated, and if substantiated, appropriate disciplinary measures will be taken.",
+            "Confidentiality of Disciplinary Process": "The company will handle all disciplinary processes with utmost confidentiality, respecting the privacy and rights of all parties involved.",
+            "Non-Retaliation Commitment": "MoreYeahs prohibits any form of retaliation against individuals who raise concerns, report incidents, or participate in investigations related to the mental health policy.",
+            "Review Committee Composition": "representatives from HR, legal, management, and employee representatives",
+            "Stakeholder Input": "employees, management, internal experts, and external consultants",
+            "Amendment Evaluation": "thorough evaluation by the review committee",
+            "Approval and Implementation": "approved amendments will be communicated to all employees through various channels",
+            "Training and Education": "appropriate training and educational resources will be provided for significant amendments"
+          },
+          "discovered_insights": [],
+          "entity_memory": [],
+          "conflicts": [],
+          "raw_tables": [],
+          "anomalies": [],
+          "document_summary": "MoreYeahs IT Technologies Pvt. Ltd. issued a Mental Health",
+          "processing_steps": [
+            "structure] 4.12s | 0 tokens",
+            "routing] 0.02s | 0 tokens",
+            "tables] 0.00s | 0 tokens",
+            "financial_resolver] 0.00s | 0 tokens",
+            "budget] 0.00s | 0 tokens",
+            "extract] 18.50s | 31195 tokens",
+            "merge] 0.00s | 0 tokens",
+            "validate] 0.00s | 0 tokens",
+            "summarize] 1.49s | 1633 tokens",
+            "Total Runtime: 24.14s | Total Tokens: 32828"
+          ],
+          "metrics": {
+            "steps": [
+              {
+                "step": "structure",
+                "runtime": 4.118019699992146,
+                "tokens": {}
+              },
+              {
+                "step": "routing",
+                "runtime": 0.021759799972642213,
+                "tokens": {}
+              },
+              {
+                "step": "tables",
+                "runtime": 0.00024530000519007444,
+                "tokens": {}
+              },
+              {
+                "step": "financial_resolver",
+                "runtime": 0.0002612000098451972,
+                "tokens": {}
+              },
+              {
+                "step": "budget",
+                "runtime": 0.0003796000382862985,
+                "tokens": {}
+              },
+              {
+                "step": "extract",
+                "runtime": 18.500257200037595,
+                "tokens": {
+                  "prompt_tokens": 26302,
+                  "completion_tokens": 4893,
+                  "total_tokens": 31195
+                }
+              },
+              {
+                "step": "merge",
+                "runtime": 0.0020637999987229705,
+                "tokens": {}
+              },
+              {
+                "step": "validate",
+                "runtime": 0.0008578000124543905,
+                "tokens": {}
+              },
+              {
+                "step": "summarize",
+                "runtime": 1.4917095999699086,
+                "tokens": {
+                  "prompt_tokens": 1121,
+                  "completion_tokens": 512,
+                  "total_tokens": 1633
+                }
+              }
+            ],
+            "total_runtime": 24.13555400003679,
+            "total_tokens": {
+              "prompt_tokens": 27423,
+              "completion_tokens": 5405,
+              "total_tokens": 32828
+            },
+            "llm_traces": [
+              {
+                "prompt_tokens": 1234,
+                "completion_tokens": 110,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "Introduction"
+              },
+              {
+                "prompt_tokens": 1703,
+                "completion_tokens": 351,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "INTRODUCTION"
+              },
+              {
+                "prompt_tokens": 1685,
+                "completion_tokens": 352,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "POLICY STATEMENT"
+              },
+              {
+                "prompt_tokens": 1700,
+                "completion_tokens": 243,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "PROMOTION OF MENTAL HEALTH"
+              },
+              {
+                "prompt_tokens": 1691,
+                "completion_tokens": 276,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "ANTI-DISCRIMINATION AND HARASSMENT"
+              },
+              {
+                "prompt_tokens": 1677,
+                "completion_tokens": 282,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "REASONABLE ACCOMMODATIONS"
+              },
+              {
+                "prompt_tokens": 1670,
+                "completion_tokens": 386,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "PRIVACY AND CONFIDENTIALITY"
+              },
+              {
+                "prompt_tokens": 1676,
+                "completion_tokens": 380,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "EMPLOYEE WELL-BEING AND SUPPORT"
+              },
+              {
+                "prompt_tokens": 1650,
+                "completion_tokens": 170,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "TRAINING AND EDUCATION"
+              },
+              {
+                "prompt_tokens": 1663,
+                "completion_tokens": 362,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "POLICY IMPLEMENTATION AND COMPLIANCE"
+              },
+              {
+                "prompt_tokens": 1665,
+                "completion_tokens": 399,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "CONFIDENTIALITY AND PRIVACY"
+              },
+              {
+                "prompt_tokens": 1662,
+                "completion_tokens": 211,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "EVALUATION AND CONTINUOUS IMPROVEMENT"
+              },
+              {
+                "prompt_tokens": 1653,
+                "completion_tokens": 357,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "POLICY COMMUNICATION AND TRAINING"
+              },
+              {
+                "prompt_tokens": 1652,
+                "completion_tokens": 400,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "REPORTING AND SUPPORT MECHANISMS"
+              },
+              {
+                "prompt_tokens": 1667,
+                "completion_tokens": 367,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "POLICY COMPLIANCE AND ENFORCEMENT"
+              },
+              {
+                "prompt_tokens": 1654,
+                "completion_tokens": 247,
+                "extraction_purpose": "ClauseExtraction",
+                "section_name": "POLICY REVIEW AND AMENDMENTS"
+              }
+            ],
+            "extraction_traces": {
+              "Purpose of the Policy": {
+                "field_name": "Purpose of the Policy",
+                "value": "to establish a framework that promotes a supportive and mentally healthy work environment at MoreYeahs IT Technologies Pvt. Ltd.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "INTRODUCTION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Applicability and Scope": {
+                "field_name": "Applicability and Scope",
+                "value": "all employees, contractors, consultants, temporary staff, interns, and any other individuals engaged in work-related activities at MoreYeahs IT Technologies Pvt. Ltd.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "INTRODUCTION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Definition of Mental Health": {
+                "field_name": "Definition of Mental Health",
+                "value": "a state of well-being in which individuals can cope with the normal stresses of work, engage in productive activities, and contribute effectively to the workplace",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "INTRODUCTION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Definition of Mental Health Conditions": {
+                "field_name": "Definition of Mental Health Conditions",
+                "value": "a broad range of disorders, illnesses, or conditions that affect an individual's mental well-being and functioning",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "INTRODUCTION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Definition of Discrimination": {
+                "field_name": "Definition of Discrimination",
+                "value": "any unfair or unequal treatment of individuals based on their mental health conditions, actual or perceived",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "INTRODUCTION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Definition of Harassment": {
+                "field_name": "Definition of Harassment",
+                "value": "any unwelcome behaviour, action, or comment directed towards individuals based on their mental health conditions, which creates an intimidating, hostile, or offensive work environment",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "INTRODUCTION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Definition of Reasonable Accommodations": {
+                "field_name": "Definition of Reasonable Accommodations",
+                "value": "modifications or adjustments made to enable employees with mental health conditions to perform their job duties effectively",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "INTRODUCTION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Policy Statement": {
+                "field_name": "Policy Statement",
+                "value": "POLICY STATEMENT",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY STATEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Commitment to Mental Health": {
+                "field_name": "Commitment to Mental Health",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. is committed to fostering a work environment that promotes and prioritizes the mental health and well-being of its employees.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY STATEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Integration of Mental Health in Corporate Culture": {
+                "field_name": "Integration of Mental Health in Corporate Culture",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. believes that a mentally healthy work environment contributes to increased employee satisfaction, engagement, productivity, and retention.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY STATEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Legal Compliance and Risk Mitigation": {
+                "field_name": "Legal Compliance and Risk Mitigation",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. is committed to complying with all applicable laws and regulations related to mental health and well-being in the workplace.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY STATEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Employee Engagement and Involvement": {
+                "field_name": "Employee Engagement and Involvement",
+                "value": "MoreYeahs recognizes that the success of this policy relies on the active participation and engagement of all employees.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY STATEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Leadership Responsibility": {
+                "field_name": "Leadership Responsibility",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. emphasizes that promoting mental health is a shared responsibility among all levels of management.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY STATEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Awareness Campaigns": {
+                "field_name": "Awareness Campaigns",
+                "value": "Training sessions and workshops, Education on mental health and its impact",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PROMOTION OF MENTAL HEALTH",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Communication Channels for Support": {
+                "field_name": "Communication Channels for Support",
+                "value": "Confidential reporting mechanisms, Channels for seeking guidance and support",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PROMOTION OF MENTAL HEALTH",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Employee Assistance Program (EAP)": {
+                "field_name": "Employee Assistance Program (EAP)",
+                "value": "Access to confidential counselling services, Referral networks and resources for mental health support",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PROMOTION OF MENTAL HEALTH",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Mental Health and Well-being Initiatives": {
+                "field_name": "Mental Health and Well-being Initiatives",
+                "value": "Not explicitly defined in the document",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PROMOTION OF MENTAL HEALTH",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Company Name": {
+                "field_name": "Company Name",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd.",
+                "source_method": "llm_targeted_extraction_conflict",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.8,
+                "merge_action": "concatenated"
+              },
+              "Prohibition of Discrimination": {
+                "field_name": "Prohibition of Discrimination",
+                "value": "The company strictly prohibits any form of discrimination or adverse treatment of employees based on their mental health status, history, or perceived mental health status.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Prevention of Harassment": {
+                "field_name": "Prevention of Harassment",
+                "value": "Harassment based on mental health, including verbal, written, or physical conduct that creates an intimidating, hostile, or offensive environment, is strictly prohibited.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Reporting Mechanism": {
+                "field_name": "Reporting Mechanism",
+                "value": "MoreYeahs will establish clear and accessible channels for reporting discrimination or harassment related to mental health.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Investigation Process": {
+                "field_name": "Investigation Process",
+                "value": "The investigation will be conducted by trained individuals who will gather evidence, interview relevant parties, and take appropriate actions to address the complaint.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "ANTI-DISCRIMINATION AND HARASSMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Accommodation Policy": {
+                "field_name": "Accommodation Policy",
+                "value": "MoreYeahs will make reasonable accommodations that enable employees to perform the essential functions of their job, as long as these accommodations do not impose undue hardship on the company.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REASONABLE ACCOMMODATIONS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Types of Accommodations": {
+                "field_name": "Types of Accommodations",
+                "value": [
+                  "Flexible work arrangements",
+                  "Modification of duties",
+                  "Workspace modifications",
+                  "Leave of absence",
+                  "Assistance animals",
+                  "Workplace support"
+                ],
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REASONABLE ACCOMMODATIONS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Accommodation Request Procedure": {
+                "field_name": "Accommodation Request Procedure",
+                "value": "Employees seeking accommodations for mental health conditions should submit a written request to the HR department or any designated",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REASONABLE ACCOMMODATIONS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Confidentiality commitment": {
+                "field_name": "Confidentiality commitment",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. recognizes the sensitive nature of mental health information and is committed to maintaining the highest level of confidentiality.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PRIVACY AND CONFIDENTIALITY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Limited access": {
+                "field_name": "Limited access",
+                "value": "Access to mental health information will be restricted to authorized personnel who have a legitimate need to know, such as supervisors, HR personnel, and individuals involved in the accommodation process.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PRIVACY AND CONFIDENTIALITY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Security measures": {
+                "field_name": "Security measures",
+                "value": "MoreYeahs will implement appropriate security measures to protect the confidentiality and integrity of mental health information.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PRIVACY AND CONFIDENTIALITY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Consent for disclosure": {
+                "field_name": "Consent for disclosure",
+                "value": "The company will obtain explicit consent from employees before disclosing any mental health-related information to third parties, except where required by law or in cases where there is a significant risk to the individual or others.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PRIVACY AND CONFIDENTIALITY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Necessity and proportionality": {
+                "field_name": "Necessity and proportionality",
+                "value": "MoreYeahs will exercise discretion and make disclosures of mental health information only when necessary and proportionate to the circumstances.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PRIVACY AND CONFIDENTIALITY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Reporting obligations": {
+                "field_name": "Reporting obligations",
+                "value": "In certain situations where there is a legal or ethical duty to report, such as instances of self-harm, harm to others, or abuse, MoreYeahs may be obligated to disclose mental health information without the employee's consent.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PRIVACY AND CONFIDENTIALITY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Retention period": {
+                "field_name": "Retention period",
+                "value": "Not specified in the provided document text.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "PRIVACY AND CONFIDENTIALITY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Wellness Initiatives": {
+                "field_name": "Wellness Initiatives",
+                "value": "educational programs, workshops, seminars, and awareness campaigns",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Work Environment Goals": {
+                "field_name": "Work Environment Goals",
+                "value": "open communication, collaboration, and mutual respect among employees",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Workload Management Strategy": {
+                "field_name": "Workload Management Strategy",
+                "value": "monitoring work distribution, providing resources or tools to enhance productivity, and encouraging employees to take breaks and utilize their allocated vacation time",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Employee Assistance Programs": {
+                "field_name": "Employee Assistance Programs",
+                "value": "confidential counseling, mental health consultations, referrals to mental health professionals",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Communication and Promotion of EAPs": {
+                "field_name": "Communication and Promotion of EAPs",
+                "value": "through various channels, such as employee handbooks, intranet portals, and periodic reminders",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Mental Health Awareness Programs": {
+                "field_name": "Mental Health Awareness Programs",
+                "value": "workshops, seminars, or online resources that educate employees about common mental health conditions, signs of distress, destigmatization, and the importance of seeking help when needed",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Manager Training": {
+                "field_name": "Manager Training",
+                "value": "specialized training for managers and supervisors to equip them with the skills to identify signs of mental health issues, initiate supportive conversations, and appropriately refer employees to available resources",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EMPLOYEE WELL-BEING AND SUPPORT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "MANAGER_AND_SUPERVISOR_TRAINING": {
+                "field_name": "MANAGER_AND_SUPERVISOR_TRAINING",
+                "value": "Mental health awareness, recognition and support, accommodation process, confidentiality and privacy",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "TRAINING AND EDUCATION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "EMPLOYEE_TRAINING": {
+                "field_name": "EMPLOYEE_TRAINING",
+                "value": "Mental health awareness, recognizing signs of distress, accessing resources",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "TRAINING AND EDUCATION",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Policy Awareness": {
+                "field_name": "Policy Awareness",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. will ensure that all employees are aware of the mental health policy and their rights and responsibilities outlined within it.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "New Employee Onboarding": {
+                "field_name": "New Employee Onboarding",
+                "value": "New employees will receive a comprehensive orientation that includes an overview of the mental health policy.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Updates and Reminders": {
+                "field_name": "Updates and Reminders",
+                "value": "The company will periodically communicate updates or revisions to the mental health policy to all employees.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Non-Retaliation": {
+                "field_name": "Non-Retaliation",
+                "value": "MoreYeahs strictly prohibits retaliation against employees who report concerns, violations, or instances of non-compliance related to the mental health policy.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Reporting Channels": {
+                "field_name": "Reporting Channels",
+                "value": "The policy will provide clear guidance on the reporting channels available to employees.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Complaint Resolution": {
+                "field_name": "Complaint Resolution",
+                "value": "MoreYeahs will establish procedures for promptly addressing and investigating complaints related to mental health concerns, discrimination, harassment, or any violations of the policy.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Compliance Monitoring": {
+                "field_name": "Compliance Monitoring",
+                "value": "MoreYeahs will implement monitoring mechanisms to assess compliance with the mental health policy.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY IMPLEMENTATION AND COMPLIANCE",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Information protection": {
+                "field_name": "Information protection",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. acknowledges the importance of safeguarding the privacy and confidentiality of employees' mental health information.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "CONFIDENTIALITY AND PRIVACY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Need-to-know basis": {
+                "field_name": "Need-to-know basis",
+                "value": "Access to an employee's mental health information will be limited to those individuals who have a legitimate need to know in order to fulfill their job responsibilities or provide necessary support, such as HR personnel, managers, and medical professionals involved in the accommodation process.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "CONFIDENTIALITY AND PRIVACY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Consent and disclosure": {
+                "field_name": "Consent and disclosure",
+                "value": "MoreYeahs will obtain explicit written consent from employees before disclosing any mental health information to third parties, except where required by law or to ensure employee safety.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "CONFIDENTIALITY AND PRIVACY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Stigma-free environment": {
+                "field_name": "Stigma-free environment",
+                "value": "MoreYeahs will foster a work environment that is free from discrimination, prejudice, and stigma related to mental health conditions.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "CONFIDENTIALITY AND PRIVACY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Education and awareness": {
+                "field_name": "Education and awareness",
+                "value": "The company will provide education and awareness programs to employees regarding mental health conditions, their impact, and the importance of respecting confidentiality.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "CONFIDENTIALITY AND PRIVACY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Secure data storage": {
+                "field_name": "Secure data storage",
+                "value": "MoreYeahs will implement robust data protection measures to ensure the secure storage of mental health-related information.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "CONFIDENTIALITY AND PRIVACY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Data retention policy": {
+                "field_name": "Data retention policy",
+                "value": "The company will establish a data retention policy that specifies the duration for which mental health information will be retained.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "CONFIDENTIALITY AND PRIVACY",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "company_name": {
+                "field_name": "company_name",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "policy_name": {
+                "field_name": "policy_name",
+                "value": "mental health policy\nMental Health Policy",
+                "source_method": "llm_targeted_extraction_conflict",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.8,
+                "merge_action": "concatenated"
+              },
+              "evaluation_criteria": {
+                "field_name": "evaluation_criteria",
+                "value": "increased employee satisfaction, reduced absenteeism, improved performance, increased utilization of mental health resources, and positive feedback from employees",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "feedback_mechanisms": {
+                "field_name": "feedback_mechanisms",
+                "value": "surveys, focus groups, suggestion boxes, or designated individuals",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "employee_involvement": {
+                "field_name": "employee_involvement",
+                "value": "employee committees, task forces, or other forms of employee representation",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "EVALUATION AND CONTINUOUS IMPROVEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "policy_accessibility": {
+                "field_name": "policy_accessibility",
+                "value": "easily accessible to all employees",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "policy_formats": {
+                "field_name": "policy_formats",
+                "value": "company's intranet portal, employee handbooks, and printed copies posted in common areas",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "language_considerations": {
+                "field_name": "language_considerations",
+                "value": "provide the mental health policy in multiple languages as necessary",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "cultural_considerations": {
+                "field_name": "cultural_considerations",
+                "value": "consider cultural sensitivities and provide relevant examples and case studies",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "communication_plan": {
+                "field_name": "communication_plan",
+                "value": "periodic email reminders, posters, newsletters, or inclusion of policy-related topics in company-wide meetings",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "mandatory_training": {
+                "field_name": "mandatory_training",
+                "value": "all employees, including managers and supervisors, will be required to complete the training",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "training_content": {
+                "field_name": "training_content",
+                "value": "recognizing signs of mental health issues, addressing stigma and biases, promoting respectful communication, fostering psychological safety, and understanding the rights and responsibilities of employees and the organization",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "training_delivery": {
+                "field_name": "training_delivery",
+                "value": "in-person workshops, online modules, webinars, or a combination of these approaches",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMMUNICATION AND TRAINING",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "REPORTING_AND_SUPPORT_MECHANISMS": {
+                "field_name": "REPORTING_AND_SUPPORT_MECHANISMS",
+                "value": "REPORTING AND SUPPORT MECHANISMS",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "REPORTING_PROCEDURES": {
+                "field_name": "REPORTING_PROCEDURES",
+                "value": "REPORTING PROCEDURES",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Encouraging_reporting": {
+                "field_name": "Encouraging_reporting",
+                "value": "MoreYeahs IT Technologies Pvt. Ltd. is committed to providing a safe and supportive environment for employees to report any concerns related to mental health or well-being.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Multiple_reporting_channels": {
+                "field_name": "Multiple_reporting_channels",
+                "value": "The company will establish multiple reporting channels to ensure that employees have options for reporting incidents.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Whistleblower_protection": {
+                "field_name": "Whistleblower_protection",
+                "value": "MoreYeahs guarantees protection against retaliation for employees who report in good faith.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "INVESTIGATION_AND_RESOLUTION_PROCESS": {
+                "field_name": "INVESTIGATION_AND_RESOLUTION_PROCESS",
+                "value": "INVESTIGATION AND RESOLUTION PROCESS",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Prompt_investigation": {
+                "field_name": "Prompt_investigation",
+                "value": "Upon receipt of a report, MoreYeahs will initiate a prompt and impartial investigation.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Confidentiality_during_investigation": {
+                "field_name": "Confidentiality_during_investigation",
+                "value": "The company will maintain confidentiality to the greatest extent possible during the investigation, while ensuring that necessary information is shared with relevant parties involved in the resolution process.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Support_for_involved_parties": {
+                "field_name": "Support_for_involved_parties",
+                "value": "MoreYeahs acknowledges the potential impact on the mental health and well-being of the parties involved in the investigation.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Timely_resolution": {
+                "field_name": "Timely_resolution",
+                "value": "The company is committed to achieving a timely resolution of reported incidents.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "REPORTING AND SUPPORT MECHANISMS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Employee Responsibility": {
+                "field_name": "Employee Responsibility",
+                "value": "All employees of MoreYeahs IT Technologies Pvt. Ltd. are expected to familiarize themselves with the mental health policy and comply with its provisions.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Manager and Supervisor Accountability": {
+                "field_name": "Manager and Supervisor Accountability",
+                "value": "Managers and supervisors play a crucial role in ensuring policy compliance within their teams.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Training on Policy Compliance": {
+                "field_name": "Training on Policy Compliance",
+                "value": "The company will provide training to all employees, including managers and supervisors, on their obligations and responsibilities under the mental health policy.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Violations of the Policy": {
+                "field_name": "Violations of the Policy",
+                "value": "Any violations of the mental health policy, including discrimination, harassment, or failure to adhere to the established procedures, will be taken seriously by MoreYeahs.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Investigation of Policy Violations": {
+                "field_name": "Investigation of Policy Violations",
+                "value": "Reported incidents will be thoroughly investigated, and if substantiated, appropriate disciplinary measures will be taken.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Confidentiality of Disciplinary Process": {
+                "field_name": "Confidentiality of Disciplinary Process",
+                "value": "The company will handle all disciplinary processes with utmost confidentiality, respecting the privacy and rights of all parties involved.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Non-Retaliation Commitment": {
+                "field_name": "Non-Retaliation Commitment",
+                "value": "MoreYeahs prohibits any form of retaliation against individuals who raise concerns, report incidents, or participate in investigations related to the mental health policy.",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY COMPLIANCE AND ENFORCEMENT",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Review Committee Composition": {
+                "field_name": "Review Committee Composition",
+                "value": "representatives from HR, legal, management, and employee representatives",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY REVIEW AND AMENDMENTS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Stakeholder Input": {
+                "field_name": "Stakeholder Input",
+                "value": "employees, management, internal experts, and external consultants",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY REVIEW AND AMENDMENTS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Amendment Evaluation": {
+                "field_name": "Amendment Evaluation",
+                "value": "thorough evaluation by the review committee",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY REVIEW AND AMENDMENTS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Approval and Implementation": {
+                "field_name": "Approval and Implementation",
+                "value": "approved amendments will be communicated to all employees through various channels",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY REVIEW AND AMENDMENTS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              },
+              "Training and Education": {
+                "field_name": "Training and Education",
+                "value": "appropriate training and educational resources will be provided for significant amendments",
+                "source_method": "llm_targeted_extraction",
+                "source_location": "POLICY REVIEW AND AMENDMENTS",
+                "confidence": 0.95,
+                "merge_action": "insert"
+              }
+            }
+          }
+        },
+        "error": null
+      },
+      "knowledge_package": {
+        "summary": "",
+        "facts": [],
+        "metrics": [],
+        "references": [],
+        "action_items": [],
+        "tables": [],
+        "visual_candidates": [],
+        "derived_metrics": {},
+        "business_segments": {},
+        "risks": [],
+        "market_conditions": [],
+        "recommendations": [],
+        "named_entities": [],
+        "validation_warnings": [],
+        "metadata": {
+          "source_type": "json"
+        }
+      }
+    }
+  },
+  "outline": {
+    "title": "Doc Analysis Document",
+    "document_type": "doc_analysis",
+    "sections": [
+      {
+        "title": "Completeness",
+        "instructions": "RAW_PAYLOAD_CONTENT:\n\n- **Average Score**: 0.0\n",
+        "estimated_word_count": 5,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Confidence",
+        "instructions": "RAW_PAYLOAD_CONTENT:\n\n- **Overall**: 0.3\n",
+        "estimated_word_count": 4,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Structured Data",
+        "instructions": "RAW_PAYLOAD_CONTENT:\n\n- **Purpose Of The Policy**: to establish a framework that promotes a supportive and mentally healthy work environment at MoreYeahs IT Technologies Pvt. Ltd.\n- **Applicability And Scope**: all employees, contractors, consultants, temporary staff, interns, and any other individuals engaged in work-related activities at MoreYeahs IT Technologies Pvt. Ltd.\n- **Definition Of Mental Health**: a state of well-being in which individuals can cope with the normal stresses of work, engage in productive activities, and contribute effectively to the workplace\n- **Definition Of Mental Health Conditions**: a broad range of disorders, illnesses, or conditions that affect an individual's mental well-being and functioning\n- **Definition Of Discrimination**: any unfair or unequal treatment of individuals based on their mental health conditions, actual or perceived\n- **Definition Of Harassment**: any unwelcome behaviour, action, or comment directed towards individuals based on their mental health conditions, which creates an intimidating, hostile, or offensive work environment\n- **Definition Of Reasonable Accommodations**: modifications or adjustments made to enable employees with mental health conditions to perform their job duties effectively\n- **Policy Statement**: POLICY STATEMENT\n- **Commitment To Mental Health**: MoreYeahs IT Technologies Pvt. Ltd. is committed to fostering a work environment that promotes and prioritizes the mental health and well-being of its employees.\n- **Integration Of Mental Health In Corporate Culture**: MoreYeahs IT Technologies Pvt. Ltd. believes that a mentally healthy work environment contributes to increased employee satisfaction, engagement, productivity, and retention.\n- **Legal Compliance And Risk Mitigation**: MoreYeahs IT Technologies Pvt. Ltd. is committed to complying with all applicable laws and regulations related to mental health and well-being in the workplace.\n- **Employee Engagement And Involvement**: MoreYeahs recognizes that the success of this policy relies on the active participation and engagement of all employees.\n- **Leadership Responsibility**: MoreYeahs IT Technologies Pvt. Ltd. emphasizes that promoting mental health is a shared responsibility among all levels of management.\n- **Awareness Campaigns**: Training sessions and workshops, Education on mental health and its impact\n- **Communication Channels For Support**: Confidential reporting mechanisms, Channels for seeking guidance and support\n- **Employee Assistance Program (Eap)**: Access to confidential counselling services, Referral networks and resources for mental health support\n- **Mental Health And Well-Being Initiatives**: Not explicitly defined in the document\n- **Company Name**: MoreYeahs IT Technologies Pvt. Ltd.\n- **Prohibition Of Discrimination**: The company strictly prohibits any form of discrimination or adverse treatment of employees based on their mental health status, history, or perceived mental health status.\n- **Prevention Of Harassment**: Harassment based on mental health, including verbal, written, or physical conduct that creates an intimidating, hostile, or offensive environment, is strictly prohibited.\n- **Reporting Mechanism**: MoreYeahs will establish clear and accessible channels for reporting discrimination or harassment related to mental health.\n- **Investigation Process**: The investigation will be conducted by trained individuals who will gather evidence, interview relevant parties, and take appropriate actions to address the complaint.\n- **Accommodation Policy**: MoreYeahs will make reasonable accommodations that enable employees to perform the essential functions of their job, as long as these accommodations do not impose undue hardship on the company.\n- **Types Of Accommodations**:\n  - Flexible work arrangements\n  - Modification of duties\n  - Workspace modifications\n  - Leave of absence\n  - Assistance animals\n  - Workplace support\n- **Accommodation Request Procedure**: Employees seeking accommodations for mental health conditions should submit a written request to the HR department or any designated\n- **Confidentiality Commitment**: MoreYeahs IT Technologies Pvt. Ltd. recognizes the sensitive nature of mental health information and is committed to maintaining the highest level of confidentiality.\n- **Limited Access**: Access to mental health information will be restricted to authorized personnel who have a legitimate need to know, such as supervisors, HR personnel, and individuals involved in the accommodation process.\n- **Security Measures**: MoreYeahs will implement appropriate security measures to protect the confidentiality and integrity of mental health information.\n- **Consent For Disclosure**: The company will obtain explicit consent from employees before disclosing any mental health-related information to third parties, except where required by law or in cases where there is a significant risk to the individual or others.\n- **Necessity And Proportionality**: MoreYeahs will exercise discretion and make disclosures of mental health information only when necessary and proportionate to the circumstances.\n- **Reporting Obligations**: In certain situations where there is a legal or ethical duty to report, such as instances of self-harm, harm to others, or abuse, MoreYeahs may be obligated to disclose mental health information without the employee's consent.\n- **Retention Period**: Not specified in the provided document text.\n- **Wellness Initiatives**: educational programs, workshops, seminars, and awareness campaigns\n- **Work Environment Goals**: open communication, collaboration, and mutual respect among employees\n- **Workload Management Strategy**: monitoring work distribution, providing resources or tools to enhance productivity, and encouraging employees to take breaks and utilize their allocated vacation time\n- **Employee Assistance Programs**: confidential counseling, mental health consultations, referrals to mental health professionals\n- **Communication And Promotion Of Eaps**: through various channels, such as employee handbooks, intranet portals, and periodic reminders\n- **Mental Health Awareness Programs**: workshops, seminars, or online resources that educate employees about common mental health conditions, signs of distress, destigmatization, and the importance of seeking help when needed\n- **Manager Training**: specialized training for managers and supervisors to equip them with the skills to identify signs of mental health issues, initiate supportive conversations, and appropriately refer employees to available resources\n- **Manager And Supervisor Training**: Mental health awareness, recognition and support, accommodation process, confidentiality and privacy\n- **Employee Training**: Mental health awareness, recognizing signs of distress, accessing resources\n- **Policy Awareness**: MoreYeahs IT Technologies Pvt. Ltd. will ensure that all employees are aware of the mental health policy and their rights and responsibilities outlined within it.\n- **New Employee Onboarding**: New employees will receive a comprehensive orientation that includes an overview of the mental health policy.\n- **Updates And Reminders**: The company will periodically communicate updates or revisions to the mental health policy to all employees.\n- **Non-Retaliation**: MoreYeahs strictly prohibits retaliation against employees who report concerns, violations, or instances of non-compliance related to the mental health policy.\n- **Reporting Channels**: The policy will provide clear guidance on the reporting channels available to employees.\n- **Complaint Resolution**: MoreYeahs will establish procedures for promptly addressing and investigating complaints related to mental health concerns, discrimination, harassment, or any violations of the policy.\n- **Compliance Monitoring**: MoreYeahs will implement monitoring mechanisms to assess compliance with the mental health policy.\n- **Information Protection**: MoreYeahs IT Technologies Pvt. Ltd. acknowledges the importance of safeguarding the privacy and confidentiality of employees' mental health information.\n- **Need-To-Know Basis**: Access to an employee's mental health information will be limited to those individuals who have a legitimate need to know in order to fulfill their job responsibilities or provide necessary support, such as HR personnel, managers, and medical professionals involved in the accommodation process.\n- **Consent And Disclosure**: MoreYeahs will obtain explicit written consent from employees before disclosing any mental health information to third parties, except where required by law or to ensure employee safety.\n- **Stigma-Free Environment**: MoreYeahs will foster a work environment that is free from discrimination, prejudice, and stigma related to mental health conditions.\n- **Education And Awareness**: The company will provide education and awareness programs to employees regarding mental health conditions, their impact, and the importance of respecting confidentiality.\n- **Secure Data Storage**: MoreYeahs will implement robust data protection measures to ensure the secure storage of mental health-related information.\n- **Data Retention Policy**: The company will establish a data retention policy that specifies the duration for which mental health information will be retained.\n- **Company Name**: MoreYeahs IT Technologies Pvt. Ltd.\n- **Policy Name**: mental health policy<br/>Mental Health Policy\n- **Evaluation Criteria**: increased employee satisfaction, reduced absenteeism, improved performance, increased utilization of mental health resources, and positive feedback from employees\n- **Feedback Mechanisms**: surveys, focus groups, suggestion boxes, or designated individuals\n- **Employee Involvement**: employee committees, task forces, or other forms of employee representation\n- **Policy Accessibility**: easily accessible to all employees\n- **Policy Formats**: company's intranet portal, employee handbooks, and printed copies posted in common areas\n- **Language Considerations**: provide the mental health policy in multiple languages as necessary\n- **Cultural Considerations**: consider cultural sensitivities and provide relevant examples and case studies\n- **Communication Plan**: periodic email reminders, posters, newsletters, or inclusion of policy-related topics in company-wide meetings\n- **Mandatory Training**: all employees, including managers and supervisors, will be required to complete the training\n- **Training Content**: recognizing signs of mental health issues, addressing stigma and biases, promoting respectful communication, fostering psychological safety, and understanding the rights and responsibilities of employees and the organization\n- **Training Delivery**: in-person workshops, online modules, webinars, or a combination of these approaches\n- **Reporting And Support Mechanisms**: REPORTING AND SUPPORT MECHANISMS\n- **Reporting Procedures**: REPORTING PROCEDURES\n- **Encouraging Reporting**: MoreYeahs IT Technologies Pvt. Ltd. is committed to providing a safe and supportive environment for employees to report any concerns related to mental health or well-being.\n- **Multiple Reporting Channels**: The company will establish multiple reporting channels to ensure that employees have options for reporting incidents.\n- **Whistleblower Protection**: MoreYeahs guarantees protection against retaliation for employees who report in good faith.\n- **Investigation And Resolution Process**: INVESTIGATION AND RESOLUTION PROCESS\n- **Prompt Investigation**: Upon receipt of a report, MoreYeahs will initiate a prompt and impartial investigation.\n- **Confidentiality During Investigation**: The company will maintain confidentiality to the greatest extent possible during the investigation, while ensuring that necessary information is shared with relevant parties involved in the resolution process.\n- **Support For Involved Parties**: MoreYeahs acknowledges the potential impact on the mental health and well-being of the parties involved in the investigation.\n- **Timely Resolution**: The company is committed to achieving a timely resolution of reported incidents.\n- **Employee Responsibility**: All employees of MoreYeahs IT Technologies Pvt. Ltd. are expected to familiarize themselves with the mental health policy and comply with its provisions.\n- **Manager And Supervisor Accountability**: Managers and supervisors play a crucial role in ensuring policy compliance within their teams.\n- **Training On Policy Compliance**: The company will provide training to all employees, including managers and supervisors, on their obligations and responsibilities under the mental health policy.\n- **Violations Of The Policy**: Any violations of the mental health policy, including discrimination, harassment, or failure to adhere to the established procedures, will be taken seriously by MoreYeahs.\n- **Investigation Of Policy Violations**: Reported incidents will be thoroughly investigated, and if substantiated, appropriate disciplinary measures will be taken.\n- **Confidentiality Of Disciplinary Process**: The company will handle all disciplinary processes with utmost confidentiality, respecting the privacy and rights of all parties involved.\n- **Non-Retaliation Commitment**: MoreYeahs prohibits any form of retaliation against individuals who raise concerns, report incidents, or participate in investigations related to the mental health policy.\n- **Review Committee Composition**: representatives from HR, legal, management, and employee representatives\n- **Stakeholder Input**: employees, management, internal experts, and external consultants\n- **Amendment Evaluation**: thorough evaluation by the review committee\n- **Approval And Implementation**: approved amendments will be communicated to all employees through various channels\n- **Training And Education**: appropriate training and educational resources will be provided for significant amendments\n",
+        "estimated_word_count": 1847,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Document Summary",
+        "instructions": "RAW_PAYLOAD_CONTENT:\n\nMoreYeahs IT Technologies Pvt. Ltd. issued a Mental Health\n",
+        "estimated_word_count": 10,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      }
+    ],
+    "planned_visuals": []
+  },
+  "sections": {
+    "Completeness": {
+      "title": "Completeness",
+      "markdown_content": "- **Average Score**: 0.0",
+      "word_count": 4,
+      "generated_at": "2026-06-29T12:10:23.048754",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "source_material",
+      "references": []
+    },
+    "Confidence": {
+      "title": "Confidence",
+      "markdown_content": "- **Overall**: 0.3",
+      "word_count": 3,
+      "generated_at": "2026-06-29T12:10:23.048754",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "source_material",
+      "references": []
+    },
+    "Structured Data": {
+      "title": "Structured Data",
+      "markdown_content": "- **Purpose Of The Policy**: to establish a framework that promotes a supportive and mentally healthy work environment at MoreYeahs IT Technologies Pvt. Ltd.\n- **Applicability And Scope**: all employees, contractors, consultants, temporary staff, interns, and any other individuals engaged in work-related activities at MoreYeahs IT Technologies Pvt. Ltd.\n- **Definition Of Mental Health**: a state of well-being in which individuals can cope with the normal stresses of work, engage in productive activities, and contribute effectively to the workplace\n- **Definition Of Mental Health Conditions**: a broad range of disorders, illnesses, or conditions that affect an individual's mental well-being and functioning\n- **Definition Of Discrimination**: any unfair or unequal treatment of individuals based on their mental health conditions, actual or perceived\n- **Definition Of Harassment**: any unwelcome behaviour, action, or comment directed towards individuals based on their mental health conditions, which creates an intimidating, hostile, or offensive work environment\n- **Definition Of Reasonable Accommodations**: modifications or adjustments made to enable employees with mental health conditions to perform their job duties effectively\n- **Policy Statement**: POLICY STATEMENT\n- **Commitment To Mental Health**: MoreYeahs IT Technologies Pvt. Ltd. is committed to fostering a work environment that promotes and prioritizes the mental health and well-being of its employees.\n- **Integration Of Mental Health In Corporate Culture**: MoreYeahs IT Technologies Pvt. Ltd. believes that a mentally healthy work environment contributes to increased employee satisfaction, engagement, productivity, and retention.\n- **Legal Compliance And Risk Mitigation**: MoreYeahs IT Technologies Pvt. Ltd. is committed to complying with all applicable laws and regulations related to mental health and well-being in the workplace.\n- **Employee Engagement And Involvement**: MoreYeahs recognizes that the success of this policy relies on the active participation and engagement of all employees.\n- **Leadership Responsibility**: MoreYeahs IT Technologies Pvt. Ltd. emphasizes that promoting mental health is a shared responsibility among all levels of management.\n- **Awareness Campaigns**: Training sessions and workshops, Education on mental health and its impact\n- **Communication Channels For Support**: Confidential reporting mechanisms, Channels for seeking guidance and support\n- **Employee Assistance Program (Eap)**: Access to confidential counselling services, Referral networks and resources for mental health support\n- **Mental Health And Well-Being Initiatives**: Not explicitly defined in the document\n- **Company Name**: MoreYeahs IT Technologies Pvt. Ltd.\n- **Prohibition Of Discrimination**: The company strictly prohibits any form of discrimination or adverse treatment of employees based on their mental health status, history, or perceived mental health status.\n- **Prevention Of Harassment**: Harassment based on mental health, including verbal, written, or physical conduct that creates an intimidating, hostile, or offensive environment, is strictly prohibited.\n- **Reporting Mechanism**: MoreYeahs will establish clear and accessible channels for reporting discrimination or harassment related to mental health.\n- **Investigation Process**: The investigation will be conducted by trained individuals who will gather evidence, interview relevant parties, and take appropriate actions to address the complaint.\n- **Accommodation Policy**: MoreYeahs will make reasonable accommodations that enable employees to perform the essential functions of their job, as long as these accommodations do not impose undue hardship on the company.\n- **Types Of Accommodations**:\n- Flexible work arrangements\n- Modification of duties\n- Workspace modifications\n- Leave of absence\n- Assistance animals\n- Workplace support\n- **Accommodation Request Procedure**: Employees seeking accommodations for mental health conditions should submit a written request to the HR department or any designated\n- **Confidentiality Commitment**: MoreYeahs IT Technologies Pvt. Ltd. recognizes the sensitive nature of mental health information and is committed to maintaining the highest level of confidentiality.\n- **Limited Access**: Access to mental health information will be restricted to authorized personnel who have a legitimate need to know, such as supervisors, HR personnel, and individuals involved in the accommodation process.\n- **Security Measures**: MoreYeahs will implement appropriate security measures to protect the confidentiality and integrity of mental health information.\n- **Consent For Disclosure**: The company will obtain explicit consent from employees before disclosing any mental health-related information to third parties, except where required by law or in cases where there is a significant risk to the individual or others.\n- **Necessity And Proportionality**: MoreYeahs will exercise discretion and make disclosures of mental health information only when necessary and proportionate to the circumstances.\n- **Reporting Obligations**: In certain situations where there is a legal or ethical duty to report, such as instances of self-harm, harm to others, or abuse, MoreYeahs may be obligated to disclose mental health information without the employee's consent.\n- **Retention Period**: Not specified in the provided document text.\n- **Wellness Initiatives**: educational programs, workshops, seminars, and awareness campaigns\n- **Work Environment Goals**: open communication, collaboration, and mutual respect among employees\n- **Workload Management Strategy**: monitoring work distribution, providing resources or tools to enhance productivity, and encouraging employees to take breaks and utilize their allocated vacation time\n- **Employee Assistance Programs**: confidential counseling, mental health consultations, referrals to mental health professionals\n- **Communication And Promotion Of Eaps**: through various channels, such as employee handbooks, intranet portals, and periodic reminders\n- **Mental Health Awareness Programs**: workshops, seminars, or online resources that educate employees about common mental health conditions, signs of distress, destigmatization, and the importance of seeking help when needed\n- **Manager Training**: specialized training for managers and supervisors to equip them with the skills to identify signs of mental health issues, initiate supportive conversations, and appropriately refer employees to available resources\n- **Manager And Supervisor Training**: Mental health awareness, recognition and support, accommodation process, confidentiality and privacy\n- **Employee Training**: Mental health awareness, recognizing signs of distress, accessing resources\n- **Policy Awareness**: MoreYeahs IT Technologies Pvt. Ltd. will ensure that all employees are aware of the mental health policy and their rights and responsibilities outlined within it.\n- **New Employee Onboarding**: New employees will receive a comprehensive orientation that includes an overview of the mental health policy.\n- **Updates And Reminders**: The company will periodically communicate updates or revisions to the mental health policy to all employees.\n- **Non-Retaliation**: MoreYeahs strictly prohibits retaliation against employees who report concerns, violations, or instances of non-compliance related to the mental health policy.\n- **Reporting Channels**: The policy will provide clear guidance on the reporting channels available to employees.\n- **Complaint Resolution**: MoreYeahs will establish procedures for promptly addressing and investigating complaints related to mental health concerns, discrimination, harassment, or any violations of the policy.\n- **Compliance Monitoring**: MoreYeahs will implement monitoring mechanisms to assess compliance with the mental health policy.\n- **Information Protection**: MoreYeahs IT Technologies Pvt. Ltd. acknowledges the importance of safeguarding the privacy and confidentiality of employees' mental health information.\n- **Need-To-Know Basis**: Access to an employee's mental health information will be limited to those individuals who have a legitimate need to know in order to fulfill their job responsibilities or provide necessary support, such as HR personnel, managers, and medical professionals involved in the accommodation process.\n- **Consent And Disclosure**: MoreYeahs will obtain explicit written consent from employees before disclosing any mental health information to third parties, except where required by law or to ensure employee safety.\n- **Stigma-Free Environment**: MoreYeahs will foster a work environment that is free from discrimination, prejudice, and stigma related to mental health conditions.\n- **Education And Awareness**: The company will provide education and awareness programs to employees regarding mental health conditions, their impact, and the importance of respecting confidentiality.\n- **Secure Data Storage**: MoreYeahs will implement robust data protection measures to ensure the secure storage of mental health-related information.\n- **Data Retention Policy**: The company will establish a data retention policy that specifies the duration for which mental health information will be retained.\n- **Company Name**: MoreYeahs IT Technologies Pvt. Ltd.\n- **Policy Name**: mental health policy<br/>Mental Health Policy\n- **Evaluation Criteria**: increased employee satisfaction, reduced absenteeism, improved performance, increased utilization of mental health resources, and positive feedback from employees\n- **Feedback Mechanisms**: surveys, focus groups, suggestion boxes, or designated individuals\n- **Employee Involvement**: employee committees, task forces, or other forms of employee representation\n- **Policy Accessibility**: easily accessible to all employees\n- **Policy Formats**: company's intranet portal, employee handbooks, and printed copies posted in common areas\n- **Language Considerations**: provide the mental health policy in multiple languages as necessary\n- **Cultural Considerations**: consider cultural sensitivities and provide relevant examples and case studies\n- **Communication Plan**: periodic email reminders, posters, newsletters, or inclusion of policy-related topics in company-wide meetings\n- **Mandatory Training**: all employees, including managers and supervisors, will be required to complete the training\n- **Training Content**: recognizing signs of mental health issues, addressing stigma and biases, promoting respectful communication, fostering psychological safety, and understanding the rights and responsibilities of employees and the organization\n- **Training Delivery**: in-person workshops, online modules, webinars, or a combination of these approaches\n- **Reporting And Support Mechanisms**: REPORTING AND SUPPORT MECHANISMS\n- **Reporting Procedures**: REPORTING PROCEDURES\n- **Encouraging Reporting**: MoreYeahs IT Technologies Pvt. Ltd. is committed to providing a safe and supportive environment for employees to report any concerns related to mental health or well-being.\n- **Multiple Reporting Channels**: The company will establish multiple reporting channels to ensure that employees have options for reporting incidents.\n- **Whistleblower Protection**: MoreYeahs guarantees protection against retaliation for employees who report in good faith.\n- **Investigation And Resolution Process**: INVESTIGATION AND RESOLUTION PROCESS\n- **Prompt Investigation**: Upon receipt of a report, MoreYeahs will initiate a prompt and impartial investigation.\n- **Confidentiality During Investigation**: The company will maintain confidentiality to the greatest extent possible during the investigation, while ensuring that necessary information is shared with relevant parties involved in the resolution process.\n- **Support For Involved Parties**: MoreYeahs acknowledges the potential impact on the mental health and well-being of the parties involved in the investigation.\n- **Timely Resolution**: The company is committed to achieving a timely resolution of reported incidents.\n- **Employee Responsibility**: All employees of MoreYeahs IT Technologies Pvt. Ltd. are expected to familiarize themselves with the mental health policy and comply with its provisions.\n- **Manager And Supervisor Accountability**: Managers and supervisors play a crucial role in ensuring policy compliance within their teams.\n- **Training On Policy Compliance**: The company will provide training to all employees, including managers and supervisors, on their obligations and responsibilities under the mental health policy.\n- **Violations Of The Policy**: Any violations of the mental health policy, including discrimination, harassment, or failure to adhere to the established procedures, will be taken seriously by MoreYeahs.\n- **Investigation Of Policy Violations**: Reported incidents will be thoroughly investigated, and if substantiated, appropriate disciplinary measures will be taken.\n- **Confidentiality Of Disciplinary Process**: The company will handle all disciplinary processes with utmost confidentiality, respecting the privacy and rights of all parties involved.\n- **Non-Retaliation Commitment**: MoreYeahs prohibits any form of retaliation against individuals who raise concerns, report incidents, or participate in investigations related to the mental health policy.\n- **Review Committee Composition**: representatives from HR, legal, management, and employee representatives\n- **Stakeholder Input**: employees, management, internal experts, and external consultants\n- **Amendment Evaluation**: thorough evaluation by the review committee\n- **Approval And Implementation**: approved amendments will be communicated to all employees through various channels\n- **Training And Education**: appropriate training and educational resources will be provided for significant amendments",
+      "word_count": 1846,
+      "generated_at": "2026-06-29T12:10:23.048754",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "source_material",
+      "references": []
+    },
+    "Document Summary": {
+      "title": "Document Summary",
+      "markdown_content": "MoreYeahs IT Technologies Pvt. Ltd. issued a Mental Health",
+      "word_count": 9,
+      "generated_at": "2026-06-29T12:10:23.048754",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "source_material",
+      "references": []
+    }
+  },
+  "visuals": {},
+  "token_summary": {}
+}

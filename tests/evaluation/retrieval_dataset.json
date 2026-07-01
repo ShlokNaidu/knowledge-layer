@@ -1,0 +1,832 @@
+[
+  {
+    "query": "Evaluation query 0 for RESEARCH",
+    "expected_chunk_ids": [
+      "3e4808ca-bc3f-4a99-bbf3-3422c522106e"
+    ],
+    "expected_document_ids": [
+      "74cc3d40-76f2-4c20-a882-e7db8ca0b147"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 1 for RESEARCH",
+    "expected_chunk_ids": [
+      "6ea1f1ba-f43e-4cc6-9c1a-e0bd8f694504"
+    ],
+    "expected_document_ids": [
+      "28f3d069-ddb5-45af-b923-2c1ec463ee11"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 2 for RESEARCH",
+    "expected_chunk_ids": [
+      "09e1b954-439f-4c4e-ae6b-45584461f276"
+    ],
+    "expected_document_ids": [
+      "12125ecc-7533-41a9-b742-d8161e659adf"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 3 for RESEARCH",
+    "expected_chunk_ids": [
+      "6fa9fc47-48ef-448c-8766-dbf77a3e69d5"
+    ],
+    "expected_document_ids": [
+      "2ec76f41-b1cb-40aa-bf11-9a62cbc5500f"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 4 for RESEARCH",
+    "expected_chunk_ids": [
+      "8bd1f569-24cf-4b04-bf4a-ebdd824ce23e"
+    ],
+    "expected_document_ids": [
+      "5f0e0c24-c6d8-447e-adca-97b4aee82c6c"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 5 for RESEARCH",
+    "expected_chunk_ids": [
+      "08036ae2-f2bf-4f91-a7f1-3c56280c3c2d"
+    ],
+    "expected_document_ids": [
+      "29724cac-2d26-4ba3-9a0c-56062c133564"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 6 for RESEARCH",
+    "expected_chunk_ids": [
+      "99b9d1fc-681f-4887-9cd4-f360428389fd"
+    ],
+    "expected_document_ids": [
+      "e5685ad0-ef8e-42ac-a359-9036b0f8e6c5"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 7 for RESEARCH",
+    "expected_chunk_ids": [
+      "d53212da-16f7-4acd-bc56-bf78873a505c"
+    ],
+    "expected_document_ids": [
+      "b341a24a-e2de-45fd-a5b4-c3a703148d93"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 8 for RESEARCH",
+    "expected_chunk_ids": [
+      "47e79d2b-9d7a-4d70-ab72-64083cfc2559"
+    ],
+    "expected_document_ids": [
+      "7bcd870d-992f-4f15-aa80-70cf2a0588c9"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 9 for RESEARCH",
+    "expected_chunk_ids": [
+      "ef47b4ed-1fbc-4a40-9d12-f798253e00cf"
+    ],
+    "expected_document_ids": [
+      "e472bab0-cfa3-4905-a58e-aa8ccfa53d6b"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 10 for RESEARCH",
+    "expected_chunk_ids": [
+      "6762d511-1850-4a7c-a268-20be67348528"
+    ],
+    "expected_document_ids": [
+      "b005b142-4ada-4506-92b2-b89540cd7d58"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 11 for RESEARCH",
+    "expected_chunk_ids": [
+      "636e228c-3aef-4330-8a2f-3f2e044c2bcf"
+    ],
+    "expected_document_ids": [
+      "51f058a2-21d5-4f03-b73d-fd6a9690d017"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 12 for RESEARCH",
+    "expected_chunk_ids": [
+      "2406683f-4cc3-4e14-9340-6f4b0b85dfc6"
+    ],
+    "expected_document_ids": [
+      "7bcceb3c-be43-4214-9ceb-d2a0b3170816"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 13 for RESEARCH",
+    "expected_chunk_ids": [
+      "bb527bbb-c805-42bd-b6ab-212df2d1321b"
+    ],
+    "expected_document_ids": [
+      "d4dc1a22-0428-4742-b5a1-cb94f3ca6d88"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 14 for RESEARCH",
+    "expected_chunk_ids": [
+      "a4eeb19b-4680-4f83-85b7-af5b212806e3"
+    ],
+    "expected_document_ids": [
+      "4f426ad5-3222-4d67-a0e0-297e93bf4962"
+    ],
+    "metadata_filters": {
+      "source_agent": "RESEARCH"
+    }
+  },
+  {
+    "query": "Evaluation query 0 for CODE",
+    "expected_chunk_ids": [
+      "3fd5151f-2a37-45cb-b38b-222dd5755c8c"
+    ],
+    "expected_document_ids": [
+      "5d45e4ab-fd83-448c-9d29-696014fc8ff3"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 1 for CODE",
+    "expected_chunk_ids": [
+      "8fa92e49-b2d4-4795-9b7b-e6f8938e47bb"
+    ],
+    "expected_document_ids": [
+      "fa0ff194-93d5-457d-8e22-288a2efb36ed"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 2 for CODE",
+    "expected_chunk_ids": [
+      "fe508ac3-3ee0-4933-8c59-518e6df9d8c2"
+    ],
+    "expected_document_ids": [
+      "ba28ecb8-61a5-45a3-bf1e-343d0c9c95fe"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 3 for CODE",
+    "expected_chunk_ids": [
+      "70592350-5dd5-471a-8aa8-6dd9c6346280"
+    ],
+    "expected_document_ids": [
+      "437f34c4-2b40-4300-8173-a6fb09d87802"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 4 for CODE",
+    "expected_chunk_ids": [
+      "39ebf209-9dfe-4fe5-a2a1-93c69b96980d"
+    ],
+    "expected_document_ids": [
+      "884577f2-91b4-4bf0-b100-243709da1833"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 5 for CODE",
+    "expected_chunk_ids": [
+      "c05620af-1811-435d-9748-5523a8662651"
+    ],
+    "expected_document_ids": [
+      "59f9199f-4c1f-448e-910b-b24a592e2000"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 6 for CODE",
+    "expected_chunk_ids": [
+      "9c6c501c-0713-422a-b4d4-2e6cb87499bf"
+    ],
+    "expected_document_ids": [
+      "c1147e15-d6f7-483c-8461-29f24ca3a4cb"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 7 for CODE",
+    "expected_chunk_ids": [
+      "1d932bc7-3639-453b-b638-0115460770d6"
+    ],
+    "expected_document_ids": [
+      "3bb4dd83-20e0-4c03-aaa3-b805c5324959"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 8 for CODE",
+    "expected_chunk_ids": [
+      "ab642f9d-0361-43cc-bdf4-90d5c8f0f9cc"
+    ],
+    "expected_document_ids": [
+      "10fad925-331a-45ff-b376-912cdadc793f"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 9 for CODE",
+    "expected_chunk_ids": [
+      "bae325eb-8aa9-49d8-b300-10d020d5c90c"
+    ],
+    "expected_document_ids": [
+      "460f6477-8dec-4173-9375-ab31a7d9e685"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 10 for CODE",
+    "expected_chunk_ids": [
+      "e3ea4fc3-32c7-49fc-9b7d-7a3001853882"
+    ],
+    "expected_document_ids": [
+      "9ddedbd5-80ec-48dc-8b25-59dc50d33229"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 11 for CODE",
+    "expected_chunk_ids": [
+      "ff082e13-625f-4202-8492-01c8432bfc35"
+    ],
+    "expected_document_ids": [
+      "087ce859-3a5e-421c-9a2e-8a37508e30bc"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 12 for CODE",
+    "expected_chunk_ids": [
+      "b1fa0815-33e9-4705-8ab6-cc5e1bbf127e"
+    ],
+    "expected_document_ids": [
+      "b579e06c-714d-406f-ba6e-f8c0091be86a"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 13 for CODE",
+    "expected_chunk_ids": [
+      "09251ac2-1cae-4ddb-aca4-ffa756aff1de"
+    ],
+    "expected_document_ids": [
+      "7d63a4a9-8099-41ea-88cb-3eff783ecbc7"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 14 for CODE",
+    "expected_chunk_ids": [
+      "27a69790-410f-46f2-ba2b-0d4322428bc8"
+    ],
+    "expected_document_ids": [
+      "75b1db91-5b02-49ec-a337-b096c6e1b3e1"
+    ],
+    "metadata_filters": {
+      "source_agent": "CODE"
+    }
+  },
+  {
+    "query": "Evaluation query 0 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "d6c15e25-ea65-4fe1-9707-397ebca8720d"
+    ],
+    "expected_document_ids": [
+      "8003e243-1d22-42c0-86f5-e20d3fa5250e"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 1 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "44ac8a4d-0ed1-41ef-93b3-20543d6932e3"
+    ],
+    "expected_document_ids": [
+      "7b57f643-26af-4943-bb1c-3864e0f30cd3"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 2 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "e601b125-dea7-4e87-847d-771d70f1adaf"
+    ],
+    "expected_document_ids": [
+      "3ebd7809-4984-42a1-82ab-4b26d6f6c11a"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 3 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "d19b0305-04b6-4a22-96d5-3033873e645b"
+    ],
+    "expected_document_ids": [
+      "07c3e5fe-96d5-4443-bf16-0376e1139cf1"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 4 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "5f78d4dc-7601-47b9-8552-e3f670f2126b"
+    ],
+    "expected_document_ids": [
+      "567f9cc0-b696-4938-8acb-1ed2f1ab4382"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 5 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "2076689c-507f-4b5e-99ea-245099e646d4"
+    ],
+    "expected_document_ids": [
+      "1d49420d-0b23-4c03-9ee3-53e98ca352fc"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 6 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "2ef26acf-a733-4d2e-924c-a3c3a820d69e"
+    ],
+    "expected_document_ids": [
+      "d88b482f-fb12-44aa-be5a-40f4344a6f7f"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 7 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "e55786be-f616-4deb-a852-add89b222f24"
+    ],
+    "expected_document_ids": [
+      "3e624d6f-3e93-47c0-9147-cb702f752622"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 8 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "1969a518-1454-4de6-9c68-a9b5f18099ca"
+    ],
+    "expected_document_ids": [
+      "54d7acaf-7ebb-42fc-a063-27a3a88a549c"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 9 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "a1588d9f-82ac-40ba-8824-93e40e1f6cff"
+    ],
+    "expected_document_ids": [
+      "9d7c49c9-757a-492b-9420-be79d42909b0"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 10 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "dd7e6bcc-133b-45ec-a565-29df446ffa23"
+    ],
+    "expected_document_ids": [
+      "b35edb74-31ca-4ec6-83a7-3a83856605c3"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 11 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "d1a946d2-613c-4681-8d99-de11d89947b3"
+    ],
+    "expected_document_ids": [
+      "b8a0612a-9f45-4cf2-9180-f72202e01977"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 12 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "9b70f9f5-5128-4c25-b61b-dc698c373dff"
+    ],
+    "expected_document_ids": [
+      "33610eb4-b4e5-42e8-8841-fd70533b3c73"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 13 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "28078cad-fe87-406d-b4f5-481f9d665f21"
+    ],
+    "expected_document_ids": [
+      "37f2bf58-87e1-4b88-9ed8-cf8eb0fce235"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 14 for DOCUMENT_ANALYSIS",
+    "expected_chunk_ids": [
+      "1393e8d9-6679-4028-a04a-a50eb9097c5e"
+    ],
+    "expected_document_ids": [
+      "758c8370-44df-4d39-b7b2-0221eda2ab5e"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_ANALYSIS"
+    }
+  },
+  {
+    "query": "Evaluation query 0 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "875d7549-d784-4c16-9947-aacdfb22bce1"
+    ],
+    "expected_document_ids": [
+      "b48f1137-e812-44ad-861c-1bade40b1bbd"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 1 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "98ab69ef-9398-4b16-930f-b5610b2bdbb5"
+    ],
+    "expected_document_ids": [
+      "8021a0e0-9833-47e3-901a-f80654847cbb"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 2 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "27a61bd3-3a08-4483-8f28-0d19aa4c38d9"
+    ],
+    "expected_document_ids": [
+      "c91ca743-b9f8-43b3-a581-ac258258670b"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 3 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "49067e9d-ed6d-4c5a-b9c5-d0b2f5112cf4"
+    ],
+    "expected_document_ids": [
+      "2ffbe90c-269d-45bc-9438-7656789e8927"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 4 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "6208068b-bf62-4fc5-a719-4a57c39a99f5"
+    ],
+    "expected_document_ids": [
+      "6504ada5-546e-4c0d-97c2-9fdb4fa14a03"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 5 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "7871d36c-0573-40ff-95a8-b20000b70524"
+    ],
+    "expected_document_ids": [
+      "61694b24-9f41-4191-8e04-9083c49d229b"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 6 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "f34929aa-93ac-43f0-beee-c8ccebb5e154"
+    ],
+    "expected_document_ids": [
+      "3fd47a8b-86d4-4f91-922f-ece220e3ae9b"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 7 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "57a2f321-835b-46f3-88ce-fb4c581b805c"
+    ],
+    "expected_document_ids": [
+      "b44a6212-29ff-4c2c-bc0f-13dc696ca31c"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 8 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "4fabf117-d53e-44b8-ac0d-b0448d098f69"
+    ],
+    "expected_document_ids": [
+      "e2c38444-52aa-433d-928e-4292147bbfbb"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 9 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "a8d16bf3-cfba-417d-ab3a-90510d189793"
+    ],
+    "expected_document_ids": [
+      "146613ea-0cdd-492d-9497-3f56d7d2308f"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 10 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "a66412b1-f231-4b1a-9cb6-ae1356e81e04"
+    ],
+    "expected_document_ids": [
+      "f538907f-276a-480b-82ed-1c62e92527f9"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 11 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "50116f5c-0f86-4f69-a9cc-d60722441af1"
+    ],
+    "expected_document_ids": [
+      "aa3eafc6-e74a-4e11-9ae9-d3f9950c4fe6"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 12 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "0f8f6ecd-dc8b-41ac-b17e-8dc98d99cdcc"
+    ],
+    "expected_document_ids": [
+      "066a32b7-d996-4a1b-9829-57a5760d7fc8"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 13 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "53b2307f-d40c-4af2-bcad-ba7503fa1a42"
+    ],
+    "expected_document_ids": [
+      "9d1b919d-8a65-4791-8c8b-1658d009e068"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 14 for DOCUMENT_GENERATOR",
+    "expected_chunk_ids": [
+      "6482473f-42f3-4aa1-8353-aa1ee8db889b"
+    ],
+    "expected_document_ids": [
+      "24e9e000-d090-48e0-914a-9d2ba947c15b"
+    ],
+    "metadata_filters": {
+      "source_agent": "DOCUMENT_GENERATOR"
+    }
+  },
+  {
+    "query": "Evaluation query 0 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "1a36464b-1fe5-4e42-a19e-083de4bef804"
+    ],
+    "expected_document_ids": [
+      "17f128f4-2bbe-414c-9e34-fec882399866"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  },
+  {
+    "query": "Evaluation query 1 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "ea6e3047-eec8-44f3-83ed-1950b553b9ab"
+    ],
+    "expected_document_ids": [
+      "08ecb5be-e982-4ec1-b910-05acf3ec594c"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 2 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "a842aff3-e4ad-4e6d-ad70-e33fa0d1d83d"
+    ],
+    "expected_document_ids": [
+      "d49bd9b6-4153-41d9-8fa9-5c4a53727e07"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  },
+  {
+    "query": "Evaluation query 3 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "19ff0963-0a87-45c9-9fd1-4b6c1e907afc"
+    ],
+    "expected_document_ids": [
+      "bf9cea1c-a94c-4cac-8b4e-19caad858956"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 4 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "76f61bd9-8d99-4877-98c5-92236f9d011e"
+    ],
+    "expected_document_ids": [
+      "54984ace-5b7d-40f3-8d47-c1281d0e4073"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  },
+  {
+    "query": "Evaluation query 5 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "fe9a93ab-90cb-4615-a359-298a844e69bb"
+    ],
+    "expected_document_ids": [
+      "685f8ad7-ddc4-4cef-bcf6-0f5295736c46"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 6 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "8b4507a7-3f71-4cda-8461-f0c5c11dab20"
+    ],
+    "expected_document_ids": [
+      "bb56db36-1b7f-4a0a-9d46-9b746e4a5c8b"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  },
+  {
+    "query": "Evaluation query 7 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "a8d999cb-7549-47da-bdd5-d5c81948d56e"
+    ],
+    "expected_document_ids": [
+      "ef305096-0412-4a29-bd09-a486dbb0e5a5"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 8 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "c466c8ae-ca8a-4368-9cea-4bb93fefa65f"
+    ],
+    "expected_document_ids": [
+      "65589c81-9557-4705-98cd-48eb5e1f6872"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  },
+  {
+    "query": "Evaluation query 9 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "d7432062-ca65-4bb5-bffa-cdb70aeb581b"
+    ],
+    "expected_document_ids": [
+      "2678ce81-fd63-4237-9db1-5f254293a46d"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 10 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "7701994f-d74b-4093-aa93-42bf93bfe9bc"
+    ],
+    "expected_document_ids": [
+      "ccc4036d-ac08-4c11-8864-142bf50e5079"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  },
+  {
+    "query": "Evaluation query 11 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "11ec6bd4-5642-45c4-bcf4-efbb4507ad56"
+    ],
+    "expected_document_ids": [
+      "8ca02ef0-1e77-48fd-98fb-39cf20472617"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 12 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "e96dd841-0f5a-4ffc-b7de-1421d15a61e6"
+    ],
+    "expected_document_ids": [
+      "99456d00-55b2-4428-b191-02391c660ce1"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  },
+  {
+    "query": "Evaluation query 13 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "350882e1-49b6-4de2-a67f-95294a83bf17"
+    ],
+    "expected_document_ids": [
+      "6439c62b-473f-443c-8909-bc1414cf627e"
+    ],
+    "metadata_filters": {}
+  },
+  {
+    "query": "Evaluation query 14 for VISUALIZATION",
+    "expected_chunk_ids": [
+      "2eeba203-55cf-4cb0-be24-bf095328ec05"
+    ],
+    "expected_document_ids": [
+      "5ec08890-dda9-4b96-af26-54bbdcee5917"
+    ],
+    "metadata_filters": {
+      "source_agent": "VISUALIZATION"
+    }
+  }
+]

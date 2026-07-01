@@ -1,16 +1,25 @@
-from datetime import datetime
-from typing import Dict, Any, Optional
-from uuid import UUID
 from pydantic import BaseModel, Field
+from uuid import UUID
+from typing import Optional, List, Dict, Any
+from .enums import AgentType, DocumentType, ChunkingStrategy
+from .relationship import KnowledgeRelationship
 
-class Document(BaseModel):
-    id: UUID
-    source_agent_id: UUID
-    document_type: str
+class KnowledgeDocument(BaseModel):
+    knowledge_id: UUID
+    user_id: Optional[UUID] = None
+    chat_id: Optional[UUID] = None
+    message_id: Optional[UUID] = None
+    execution_id: Optional[UUID] = None
+    request_id: Optional[UUID] = None
+    
+    source_agent: AgentType
+    source_version: Optional[str] = None
+    document_type: DocumentType
+    title: Optional[str] = None
+    
     raw_content: Dict[str, Any]
-    normalized_content: Dict[str, Any]
-    markdown_content: str
+    searchable_content: str
     metadata: Dict[str, Any] = Field(default_factory=dict)
-    created_at: datetime = Field(default_factory=datetime.utcnow)
-    updated_at: datetime = Field(default_factory=datetime.utcnow)
-    version: int = 1
+    
+    relationships: List[KnowledgeRelationship] = Field(default_factory=list)
+    chunking_strategy: ChunkingStrategy

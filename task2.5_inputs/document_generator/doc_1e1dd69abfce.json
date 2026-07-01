@@ -1,0 +1,898 @@
+{
+  "metadata": {
+    "title": "in pdf",
+    "document_type": "data_report",
+    "tone": "Analytical, Objective",
+    "template_name": "professional",
+    "length_mode": "standard",
+    "document_mode": "report",
+    "academic_mode": false,
+    "author": "Document Studio Engine",
+    "created_at": "2026-06-29T12:31:01.437209",
+    "source_attribution": {},
+    "research_mode": null,
+    "answers": {
+      "request_id": "req-1782723715229",
+      "status": "success",
+      "session_id": "53759c55-8e13-4128-96bf-6bb6a8fb7333",
+      "dataset_summary": {
+        "rows": 24,
+        "columns": 5,
+        "duplicate_rows": 0,
+        "missing_values": 0
+      },
+      "feature_selection": null,
+      "kpis": {
+        "Attendance": {
+          "total": 1993.0,
+          "average": 83.04166666666667,
+          "min": 68.0,
+          "max": 100.0,
+          "contributors": {
+            "Course": {
+              "top": {
+                "category": "CSE",
+                "value": 730.0,
+                "share": 0.36628198695434017
+              },
+              "bottom": {
+                "category": "AI",
+                "value": 164.0,
+                "share": 0.08228800802809834
+              }
+            },
+            "Grade": {
+              "top": {
+                "category": "D",
+                "value": 770.0,
+                "share": 0.386352232814852
+              },
+              "bottom": {
+                "category": "A",
+                "value": 347.0,
+                "share": 0.1741093828399398
+              }
+            }
+          },
+          "growth_percentage": null
+        }
+      },
+      "charts": [
+        "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png",
+        "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png",
+        "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png"
+      ],
+      "insights": [
+        {
+          "title": "Statistical Finding",
+          "description": "The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.",
+          "supporting_evidence": "0.51",
+          "confidence_level": "High"
+        },
+        {
+          "title": "Statistical Finding",
+          "description": "The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.",
+          "supporting_evidence": "0.25",
+          "confidence_level": "High"
+        },
+        {
+          "title": "Statistical Finding",
+          "description": "The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.",
+          "supporting_evidence": "0.18",
+          "confidence_level": "High"
+        },
+        {
+          "title": "Statistical Finding",
+          "description": "The total detected outliers count is 0, suggesting that the data is relatively consistent.",
+          "supporting_evidence": "0",
+          "confidence_level": "High"
+        },
+        {
+          "title": "Statistical Finding",
+          "description": "The average attendance is 83.04, with a total of 1,993.00.",
+          "supporting_evidence": "83.04, 1,993.00",
+          "confidence_level": "High"
+        }
+      ],
+      "correlations": {
+        "matrix": {
+          "Semester": {
+            "Semester": 1.0,
+            "Attendance": 0.1823023107437856,
+            "Marks": -0.505532210166575
+          },
+          "Attendance": {
+            "Semester": 0.1823023107437856,
+            "Attendance": 1.0,
+            "Marks": -0.2486164111032972
+          },
+          "Marks": {
+            "Semester": -0.505532210166575,
+            "Attendance": -0.2486164111032972,
+            "Marks": 1.0
+          }
+        },
+        "heatmap_path": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png",
+        "pairs": [
+          {
+            "column1": "Semester",
+            "column2": "Attendance",
+            "coefficient": 0.1823023107437856,
+            "strength": "Weak",
+            "direction": "Positive"
+          },
+          {
+            "column1": "Semester",
+            "column2": "Marks",
+            "coefficient": -0.505532210166575,
+            "strength": "Moderate",
+            "direction": "Negative"
+          },
+          {
+            "column1": "Attendance",
+            "column2": "Marks",
+            "coefficient": -0.2486164111032972,
+            "strength": "Weak",
+            "direction": "Negative"
+          }
+        ]
+      },
+      "outliers": {},
+      "forecast": {},
+      "whatif": {},
+      "recommendations": [
+        "Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.",
+        "Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.",
+        "Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns."
+      ],
+      "assistant_response": null,
+      "pdf_report": {
+        "file_url": null
+      },
+      "execution_metrics": {
+        "analysis_time": 18.49,
+        "token_usage": 491
+      },
+      "report_json": {
+        "report_id": "req-1782723715229",
+        "session_id": "53759c55-8e13-4128-96bf-6bb6a8fb7333",
+        "title": "Data Analysis Report",
+        "document_type": "data_report",
+        "template_name": "professional",
+        "callback_url": "https://my-visualization-agent-url/api/document-ready",
+        "export_formats": [
+          "pdf",
+          "pptx",
+          "docx"
+        ],
+        "source_material": {
+          "dataset_summary": {
+            "rows": 24,
+            "columns": 5,
+            "duplicate_rows": 0,
+            "missing_values": 0
+          },
+          "executive_summary": "The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.",
+          "insights": [
+            {
+              "title": "Statistical Finding",
+              "description": "The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.",
+              "supporting_evidence": "0.51",
+              "confidence_level": "High"
+            },
+            {
+              "title": "Statistical Finding",
+              "description": "The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.",
+              "supporting_evidence": "0.25",
+              "confidence_level": "High"
+            },
+            {
+              "title": "Statistical Finding",
+              "description": "The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.",
+              "supporting_evidence": "0.18",
+              "confidence_level": "High"
+            },
+            {
+              "title": "Statistical Finding",
+              "description": "The total detected outliers count is 0, suggesting that the data is relatively consistent.",
+              "supporting_evidence": "0",
+              "confidence_level": "High"
+            },
+            {
+              "title": "Statistical Finding",
+              "description": "The average attendance is 83.04, with a total of 1,993.00.",
+              "supporting_evidence": "83.04, 1,993.00",
+              "confidence_level": "High"
+            }
+          ],
+          "visualizations": [
+            {
+              "title": "Semester by Course",
+              "chart_type": "bar",
+              "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png"
+            },
+            {
+              "title": "Attendance vs Semester",
+              "chart_type": "scatter",
+              "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png"
+            },
+            {
+              "title": "Semester Distribution by Course",
+              "chart_type": "pie",
+              "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png"
+            },
+            {
+              "title": "Correlation Analysis Heatmap",
+              "chart_type": "heatmap",
+              "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png"
+            }
+          ],
+          "forecast": {},
+          "what_if_analysis": [],
+          "whatif": {},
+          "ai_assistant": {
+            "executive_summary": "The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks."
+          },
+          "recommendations": [
+            "Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.",
+            "Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.",
+            "Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns."
+          ]
+        }
+      },
+      "_integration_endpoint_used": "https://r4qw54fl-8002.inc1.devtunnels.ms/execute",
+      "_integration_contract_used": "direct",
+      "_integration_task_sent": "dataset_analysis",
+      "source_material": {
+        "request_id": "req-1782723715229",
+        "status": "success",
+        "session_id": "53759c55-8e13-4128-96bf-6bb6a8fb7333",
+        "dataset_summary": {
+          "rows": 24,
+          "columns": 5,
+          "duplicate_rows": 0,
+          "missing_values": 0
+        },
+        "feature_selection": null,
+        "kpis": {
+          "Attendance": {
+            "total": 1993.0,
+            "average": 83.04166666666667,
+            "min": 68.0,
+            "max": 100.0,
+            "contributors": {
+              "Course": {
+                "top": {
+                  "category": "CSE",
+                  "value": 730.0,
+                  "share": 0.36628198695434017
+                },
+                "bottom": {
+                  "category": "AI",
+                  "value": 164.0,
+                  "share": 0.08228800802809834
+                }
+              },
+              "Grade": {
+                "top": {
+                  "category": "D",
+                  "value": 770.0,
+                  "share": 0.386352232814852
+                },
+                "bottom": {
+                  "category": "A",
+                  "value": 347.0,
+                  "share": 0.1741093828399398
+                }
+              }
+            },
+            "growth_percentage": null
+          }
+        },
+        "charts": [
+          "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png",
+          "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png",
+          "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png"
+        ],
+        "insights": [
+          {
+            "title": "Statistical Finding",
+            "description": "The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.",
+            "supporting_evidence": "0.51",
+            "confidence_level": "High"
+          },
+          {
+            "title": "Statistical Finding",
+            "description": "The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.",
+            "supporting_evidence": "0.25",
+            "confidence_level": "High"
+          },
+          {
+            "title": "Statistical Finding",
+            "description": "The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.",
+            "supporting_evidence": "0.18",
+            "confidence_level": "High"
+          },
+          {
+            "title": "Statistical Finding",
+            "description": "The total detected outliers count is 0, suggesting that the data is relatively consistent.",
+            "supporting_evidence": "0",
+            "confidence_level": "High"
+          },
+          {
+            "title": "Statistical Finding",
+            "description": "The average attendance is 83.04, with a total of 1,993.00.",
+            "supporting_evidence": "83.04, 1,993.00",
+            "confidence_level": "High"
+          }
+        ],
+        "correlations": {
+          "matrix": {
+            "Semester": {
+              "Semester": 1.0,
+              "Attendance": 0.1823023107437856,
+              "Marks": -0.505532210166575
+            },
+            "Attendance": {
+              "Semester": 0.1823023107437856,
+              "Attendance": 1.0,
+              "Marks": -0.2486164111032972
+            },
+            "Marks": {
+              "Semester": -0.505532210166575,
+              "Attendance": -0.2486164111032972,
+              "Marks": 1.0
+            }
+          },
+          "heatmap_path": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png",
+          "pairs": [
+            {
+              "column1": "Semester",
+              "column2": "Attendance",
+              "coefficient": 0.1823023107437856,
+              "strength": "Weak",
+              "direction": "Positive"
+            },
+            {
+              "column1": "Semester",
+              "column2": "Marks",
+              "coefficient": -0.505532210166575,
+              "strength": "Moderate",
+              "direction": "Negative"
+            },
+            {
+              "column1": "Attendance",
+              "column2": "Marks",
+              "coefficient": -0.2486164111032972,
+              "strength": "Weak",
+              "direction": "Negative"
+            }
+          ]
+        },
+        "outliers": {},
+        "forecast": {},
+        "whatif": {},
+        "recommendations": [
+          "Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.",
+          "Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.",
+          "Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns."
+        ],
+        "assistant_response": null,
+        "pdf_report": {
+          "file_url": null
+        },
+        "execution_metrics": {
+          "analysis_time": 18.49,
+          "token_usage": 491
+        },
+        "report_json": {
+          "report_id": "req-1782723715229",
+          "session_id": "53759c55-8e13-4128-96bf-6bb6a8fb7333",
+          "title": "Data Analysis Report",
+          "document_type": "data_report",
+          "template_name": "professional",
+          "callback_url": "https://my-visualization-agent-url/api/document-ready",
+          "export_formats": [
+            "pdf",
+            "pptx",
+            "docx"
+          ],
+          "source_material": {
+            "dataset_summary": {
+              "rows": 24,
+              "columns": 5,
+              "duplicate_rows": 0,
+              "missing_values": 0
+            },
+            "executive_summary": "The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.",
+            "insights": [
+              {
+                "title": "Statistical Finding",
+                "description": "The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.",
+                "supporting_evidence": "0.51",
+                "confidence_level": "High"
+              },
+              {
+                "title": "Statistical Finding",
+                "description": "The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.",
+                "supporting_evidence": "0.25",
+                "confidence_level": "High"
+              },
+              {
+                "title": "Statistical Finding",
+                "description": "The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.",
+                "supporting_evidence": "0.18",
+                "confidence_level": "High"
+              },
+              {
+                "title": "Statistical Finding",
+                "description": "The total detected outliers count is 0, suggesting that the data is relatively consistent.",
+                "supporting_evidence": "0",
+                "confidence_level": "High"
+              },
+              {
+                "title": "Statistical Finding",
+                "description": "The average attendance is 83.04, with a total of 1,993.00.",
+                "supporting_evidence": "83.04, 1,993.00",
+                "confidence_level": "High"
+              }
+            ],
+            "visualizations": [
+              {
+                "title": "Semester by Course",
+                "chart_type": "bar",
+                "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png"
+              },
+              {
+                "title": "Attendance vs Semester",
+                "chart_type": "scatter",
+                "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png"
+              },
+              {
+                "title": "Semester Distribution by Course",
+                "chart_type": "pie",
+                "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png"
+              },
+              {
+                "title": "Correlation Analysis Heatmap",
+                "chart_type": "heatmap",
+                "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png"
+              }
+            ],
+            "forecast": {},
+            "what_if_analysis": [],
+            "whatif": {},
+            "ai_assistant": {
+              "executive_summary": "The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks."
+            },
+            "recommendations": [
+              "Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.",
+              "Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.",
+              "Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns."
+            ]
+          }
+        },
+        "_integration_endpoint_used": "https://r4qw54fl-8002.inc1.devtunnels.ms/execute",
+        "_integration_contract_used": "direct",
+        "_integration_task_sent": "dataset_analysis"
+      },
+      "knowledge_package": {
+        "summary": "",
+        "facts": [],
+        "metrics": [],
+        "references": [],
+        "action_items": [],
+        "tables": [],
+        "visual_candidates": [],
+        "derived_metrics": {},
+        "business_segments": {},
+        "risks": [],
+        "market_conditions": [],
+        "recommendations": [],
+        "named_entities": [],
+        "validation_warnings": [],
+        "metadata": {
+          "source_type": "json"
+        }
+      },
+      "raw_source_material": "{\n  \"request_id\": \"req-1782723715229\",\n  \"status\": \"success\",\n  \"session_id\": \"53759c55-8e13-4128-96bf-6bb6a8fb7333\",\n  \"dataset_summary\": {\n    \"rows\": 24,\n    \"columns\": 5,\n    \"duplicate_rows\": 0,\n    \"missing_values\": 0\n  },\n  \"feature_selection\": null,\n  \"kpis\": {\n    \"Attendance\": {\n      \"total\": 1993.0,\n      \"average\": 83.04166666666667,\n      \"min\": 68.0,\n      \"max\": 100.0,\n      \"contributors\": {\n        \"Course\": {\n          \"top\": {\n            \"category\": \"CSE\",\n            \"value\": 730.0,\n            \"share\": 0.36628198695434017\n          },\n          \"bottom\": {\n            \"category\": \"AI\",\n            \"value\": 164.0,\n            \"share\": 0.08228800802809834\n          }\n        },\n        \"Grade\": {\n          \"top\": {\n            \"category\": \"D\",\n            \"value\": 770.0,\n            \"share\": 0.386352232814852\n          },\n          \"bottom\": {\n            \"category\": \"A\",\n            \"value\": 347.0,\n            \"share\": 0.1741093828399398\n          }\n        }\n      },\n      \"growth_percentage\": null\n    }\n  },\n  \"charts\": [\n    \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png\",\n    \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png\",\n    \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png\"\n  ],\n  \"insights\": [\n    {\n      \"title\": \"Statistical Finding\",\n      \"description\": \"The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.\",\n      \"supporting_evidence\": \"0.51\",\n      \"confidence_level\": \"High\"\n    },\n    {\n      \"title\": \"Statistical Finding\",\n      \"description\": \"The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.\",\n      \"supporting_evidence\": \"0.25\",\n      \"confidence_level\": \"High\"\n    },\n    {\n      \"title\": \"Statistical Finding\",\n      \"description\": \"The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.\",\n      \"supporting_evidence\": \"0.18\",\n      \"confidence_level\": \"High\"\n    },\n    {\n      \"title\": \"Statistical Finding\",\n      \"description\": \"The total detected outliers count is 0, suggesting that the data is relatively consistent.\",\n      \"supporting_evidence\": \"0\",\n      \"confidence_level\": \"High\"\n    },\n    {\n      \"title\": \"Statistical Finding\",\n      \"description\": \"The average attendance is 83.04, with a total of 1,993.00.\",\n      \"supporting_evidence\": \"83.04, 1,993.00\",\n      \"confidence_level\": \"High\"\n    }\n  ],\n  \"correlations\": {\n    \"matrix\": {\n      \"Semester\": {\n        \"Semester\": 1.0,\n        \"Attendance\": 0.1823023107437856,\n        \"Marks\": -0.505532210166575\n      },\n      \"Attendance\": {\n        \"Semester\": 0.1823023107437856,\n        \"Attendance\": 1.0,\n        \"Marks\": -0.2486164111032972\n      },\n      \"Marks\": {\n        \"Semester\": -0.505532210166575,\n        \"Attendance\": -0.2486164111032972,\n        \"Marks\": 1.0\n      }\n    },\n    \"heatmap_path\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png\",\n    \"pairs\": [\n      {\n        \"column1\": \"Semester\",\n        \"column2\": \"Attendance\",\n        \"coefficient\": 0.1823023107437856,\n        \"strength\": \"Weak\",\n        \"direction\": \"Positive\"\n      },\n      {\n        \"column1\": \"Semester\",\n        \"column2\": \"Marks\",\n        \"coefficient\": -0.505532210166575,\n        \"strength\": \"Moderate\",\n        \"direction\": \"Negative\"\n      },\n      {\n        \"column1\": \"Attendance\",\n        \"column2\": \"Marks\",\n        \"coefficient\": -0.2486164111032972,\n        \"strength\": \"Weak\",\n        \"direction\": \"Negative\"\n      }\n    ]\n  },\n  \"outliers\": {},\n  \"forecast\": {},\n  \"whatif\": {},\n  \"recommendations\": [\n    \"Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.\",\n    \"Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.\",\n    \"Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns.\"\n  ],\n  \"assistant_response\": null,\n  \"pdf_report\": {\n    \"file_url\": null\n  },\n  \"execution_metrics\": {\n    \"analysis_time\": 18.49,\n    \"token_usage\": 491\n  },\n  \"report_json\": {\n    \"report_id\": \"req-1782723715229\",\n    \"session_id\": \"53759c55-8e13-4128-96bf-6bb6a8fb7333\",\n    \"title\": \"Data Analysis Report\",\n    \"document_type\": \"data_report\",\n    \"template_name\": \"professional\",\n    \"callback_url\": \"https://my-visualization-agent-url/api/document-ready\",\n    \"export_formats\": [\n      \"pdf\",\n      \"pptx\",\n      \"docx\"\n    ],\n    \"source_material\": {\n      \"dataset_summary\": {\n        \"rows\": 24,\n        \"columns\": 5,\n        \"duplicate_rows\": 0,\n        \"missing_values\": 0\n      },\n      \"executive_summary\": \"The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.\",\n      \"insights\": [\n        {\n          \"title\": \"Statistical Finding\",\n          \"description\": \"The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.\",\n          \"supporting_evidence\": \"0.51\",\n          \"confidence_level\": \"High\"\n        },\n        {\n          \"title\": \"Statistical Finding\",\n          \"description\": \"The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.\",\n          \"supporting_evidence\": \"0.25\",\n          \"confidence_level\": \"High\"\n        },\n        {\n          \"title\": \"Statistical Finding\",\n          \"description\": \"The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.\",\n          \"supporting_evidence\": \"0.18\",\n          \"confidence_level\": \"High\"\n        },\n        {\n          \"title\": \"Statistical Finding\",\n          \"description\": \"The total detected outliers count is 0, suggesting that the data is relatively consistent.\",\n          \"supporting_evidence\": \"0\",\n          \"confidence_level\": \"High\"\n        },\n        {\n          \"title\": \"Statistical Finding\",\n          \"description\": \"The average attendance is 83.04, with a total of 1,993.00.\",\n          \"supporting_evidence\": \"83.04, 1,993.00\",\n          \"confidence_level\": \"High\"\n        }\n      ],\n      \"visualizations\": [\n        {\n          \"title\": \"Semester by Course\",\n          \"chart_type\": \"bar\",\n          \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png\"\n        },\n        {\n          \"title\": \"Attendance vs Semester\",\n          \"chart_type\": \"scatter\",\n          \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png\"\n        },\n        {\n          \"title\": \"Semester Distribution by Course\",\n          \"chart_type\": \"pie\",\n          \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png\"\n        },\n        {\n          \"title\": \"Correlation Analysis Heatmap\",\n          \"chart_type\": \"heatmap\",\n          \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png\"\n        }\n      ],\n      \"forecast\": {},\n      \"what_if_analysis\": [],\n      \"whatif\": {},\n      \"ai_assistant\": {\n        \"executive_summary\": \"The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.\"\n      },\n      \"recommendations\": [\n        \"Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.\",\n        \"Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.\",\n        \"Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns.\"\n      ]\n    }\n  },\n  \"_integration_endpoint_used\": \"https://r4qw54fl-8002.inc1.devtunnels.ms/execute\",\n  \"_integration_contract_used\": \"direct\",\n  \"_integration_task_sent\": \"dataset_analysis\"\n}"
+    }
+  },
+  "outline": {
+    "title": "in pdf",
+    "document_type": "data_report",
+    "sections": [
+      {
+        "title": "Request Id",
+        "instructions": "Analyze the following data provided for the 'Request Id' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\nreq-1782723715229",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Status",
+        "instructions": "Analyze the following data provided for the 'Status' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\nsuccess",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Session Id",
+        "instructions": "Analyze the following data provided for the 'Session Id' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n53759c55-8e13-4128-96bf-6bb6a8fb7333",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Dataset Summary",
+        "instructions": "Analyze the following data provided for the 'Dataset Summary' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{\n  \"rows\": 24,\n  \"columns\": 5,\n  \"duplicate_rows\": 0,\n  \"missing_values\": 0\n}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Feature Selection",
+        "instructions": "Analyze the following data provided for the 'Feature Selection' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\nNone",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Kpis",
+        "instructions": "Analyze the following data provided for the 'Kpis' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{\n  \"Attendance\": {\n    \"total\": 1993.0,\n    \"average\": 83.04166666666667,\n    \"min\": 68.0,\n    \"max\": 100.0,\n    \"contributors\": {\n      \"Course\": {\n        \"top\": {\n          \"category\": \"CSE\",\n          \"value\": 730.0,\n          \"share\": 0.36628198695434017\n        },\n        \"bottom\": {\n          \"category\": \"AI\",\n          \"value\": 164.0,\n          \"share\": 0.08228800802809834\n        }\n      },\n      \"Grade\": {\n        \"top\": {\n          \"category\": \"D\",\n          \"value\": 770.0,\n          \"share\": 0.386352232814852\n        },\n        \"bottom\": {\n          \"category\": \"A\",\n          \"value\": 347.0,\n          \"share\": 0.1741093828399398\n        }\n      }\n    },\n    \"growth_percentage\": null\n  }\n}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Charts",
+        "instructions": "Analyze the following data provided for the 'Charts' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n[\n  \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png\",\n  \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png\",\n  \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png\"\n]",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Insights",
+        "instructions": "Analyze the following data provided for the 'Insights' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n[\n  {\n    \"title\": \"Statistical Finding\",\n    \"description\": \"The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.\",\n    \"supporting_evidence\": \"0.51\",\n    \"confidence_level\": \"High\"\n  },\n  {\n    \"title\": \"Statistical Finding\",\n    \"description\": \"The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.\",\n    \"supporting_evidence\": \"0.25\",\n    \"confidence_level\": \"High\"\n  },\n  {\n    \"title\": \"Statistical Finding\",\n    \"description\": \"The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.\",\n    \"supporting_evidence\": \"0.18\",\n    \"confidence_level\": \"High\"\n  },\n  {\n    \"title\": \"Statistical Finding\",\n    \"description\": \"The total detected outliers count is 0, suggesting that the data is relatively consistent.\",\n    \"supporting_evidence\": \"0\",\n    \"confidence_level\": \"High\"\n  },\n  {\n    \"title\": \"Statistical Finding\",\n    \"description\": \"The average attendance is 83.04, with a total of 1,993.00.\",\n    \"supporting_evidence\": \"83.04, 1,993.00\",\n    \"confidence_level\": \"High\"\n  }\n]",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Correlations",
+        "instructions": "Analyze the following data provided for the 'Correlations' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{\n  \"matrix\": {\n    \"Semester\": {\n      \"Semester\": 1.0,\n      \"Attendance\": 0.1823023107437856,\n      \"Marks\": -0.505532210166575\n    },\n    \"Attendance\": {\n      \"Semester\": 0.1823023107437856,\n      \"Attendance\": 1.0,\n      \"Marks\": -0.2486164111032972\n    },\n    \"Marks\": {\n      \"Semester\": -0.505532210166575,\n      \"Attendance\": -0.2486164111032972,\n      \"Marks\": 1.0\n    }\n  },\n  \"heatmap_path\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png\",\n  \"pairs\": [\n    {\n      \"column1\": \"Semester\",\n      \"column2\": \"Attendance\",\n      \"coefficient\": 0.1823023107437856,\n      \"strength\": \"Weak\",\n      \"direction\": \"Positive\"\n    },\n    {\n      \"column1\": \"Semester\",\n      \"column2\": \"Marks\",\n      \"coefficient\": -0.505532210166575,\n      \"strength\": \"Moderate\",\n      \"direction\": \"Negative\"\n    },\n    {\n      \"column1\": \"Attendance\",\n      \"column2\": \"Marks\",\n      \"coefficient\": -0.2486164111032972,\n      \"strength\": \"Weak\",\n      \"direction\": \"Negative\"\n    }\n  ]\n}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Outliers",
+        "instructions": "Analyze the following data provided for the 'Outliers' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Forecast",
+        "instructions": "Analyze the following data provided for the 'Forecast' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Whatif",
+        "instructions": "Analyze the following data provided for the 'Whatif' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Recommendations",
+        "instructions": "Analyze the following data provided for the 'Recommendations' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n[\n  \"Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.\",\n  \"Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.\",\n  \"Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns.\"\n]",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Assistant Response",
+        "instructions": "Analyze the following data provided for the 'Assistant Response' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\nNone",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Pdf Report",
+        "instructions": "Analyze the following data provided for the 'Pdf Report' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{\n  \"file_url\": null\n}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Execution Metrics",
+        "instructions": "Analyze the following data provided for the 'Execution Metrics' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{\n  \"analysis_time\": 18.49,\n  \"token_usage\": 491\n}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": "Report Json",
+        "instructions": "Analyze the following data provided for the 'Report Json' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\n{\n  \"report_id\": \"req-1782723715229\",\n  \"session_id\": \"53759c55-8e13-4128-96bf-6bb6a8fb7333\",\n  \"title\": \"Data Analysis Report\",\n  \"document_type\": \"data_report\",\n  \"template_name\": \"professional\",\n  \"callback_url\": \"https://my-visualization-agent-url/api/document-ready\",\n  \"export_formats\": [\n    \"pdf\",\n    \"pptx\",\n    \"docx\"\n  ],\n  \"source_material\": {\n    \"dataset_summary\": {\n      \"rows\": 24,\n      \"columns\": 5,\n      \"duplicate_rows\": 0,\n      \"missing_values\": 0\n    },\n    \"executive_summary\": \"The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.\",\n    \"insights\": [\n      {\n        \"title\": \"Statistical Finding\",\n        \"description\": \"The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship.\",\n        \"supporting_evidence\": \"0.51\",\n        \"confidence_level\": \"High\"\n      },\n      {\n        \"title\": \"Statistical Finding\",\n        \"description\": \"The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship.\",\n        \"supporting_evidence\": \"0.25\",\n        \"confidence_level\": \"High\"\n      },\n      {\n        \"title\": \"Statistical Finding\",\n        \"description\": \"The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship.\",\n        \"supporting_evidence\": \"0.18\",\n        \"confidence_level\": \"High\"\n      },\n      {\n        \"title\": \"Statistical Finding\",\n        \"description\": \"The total detected outliers count is 0, suggesting that the data is relatively consistent.\",\n        \"supporting_evidence\": \"0\",\n        \"confidence_level\": \"High\"\n      },\n      {\n        \"title\": \"Statistical Finding\",\n        \"description\": \"The average attendance is 83.04, with a total of 1,993.00.\",\n        \"supporting_evidence\": \"83.04, 1,993.00\",\n        \"confidence_level\": \"High\"\n      }\n    ],\n    \"visualizations\": [\n      {\n        \"title\": \"Semester by Course\",\n        \"chart_type\": \"bar\",\n        \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png\"\n      },\n      {\n        \"title\": \"Attendance vs Semester\",\n        \"chart_type\": \"scatter\",\n        \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png\"\n      },\n      {\n        \"title\": \"Semester Distribution by Course\",\n        \"chart_type\": \"pie\",\n        \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png\"\n      },\n      {\n        \"title\": \"Correlation Analysis Heatmap\",\n        \"chart_type\": \"heatmap\",\n        \"image_url\": \"https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png\"\n      }\n    ],\n    \"forecast\": {},\n    \"what_if_analysis\": [],\n    \"whatif\": {},\n    \"ai_assistant\": {\n      \"executive_summary\": \"The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.\"\n    },\n    \"recommendations\": [\n      \"Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.\",\n      \"Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.\",\n      \"Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns.\"\n    ]\n  }\n}",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": " Integration Endpoint Used",
+        "instructions": "Analyze the following data provided for the ' Integration Endpoint Used' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\nhttps://r4qw54fl-8002.inc1.devtunnels.ms/execute",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": " Integration Contract Used",
+        "instructions": "Analyze the following data provided for the ' Integration Contract Used' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\ndirect",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      },
+      {
+        "title": " Integration Task Sent",
+        "instructions": "Analyze the following data provided for the ' Integration Task Sent' section.\nConvert this structured data into a professional narrative report section.\nCRITICAL RULE: Keep this section VERY brief and concise (2-3 paragraphs max). Use bullet points for key insights. Do not write a long narrative.\nDATA:\ndataset_analysis",
+        "estimated_word_count": 150,
+        "budget": null,
+        "subsections": [],
+        "format_type": "paragraph"
+      }
+    ],
+    "planned_visuals": []
+  },
+  "sections": {
+    "Request Id": {
+      "title": "Request Id",
+      "markdown_content": "### Request Id\n\nreq-1782723715229",
+      "word_count": 4,
+      "generated_at": "2026-06-29T12:31:01.438953",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Status": {
+      "title": "Status",
+      "markdown_content": "### Status\n\nsuccess",
+      "word_count": 3,
+      "generated_at": "2026-06-29T12:31:01.438953",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Session Id": {
+      "title": "Session Id",
+      "markdown_content": "### Session Id\n\n53759c55-8e13-4128-96bf-6bb6a8fb7333",
+      "word_count": 4,
+      "generated_at": "2026-06-29T12:31:01.440695",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Dataset Summary": {
+      "title": "Dataset Summary",
+      "markdown_content": "### Dataset Overview\n\n- **Rows**: 24\n- **Columns**: 5\n- **Duplicate Rows**: 0\n- **Missing Values**: 0",
+      "word_count": 17,
+      "generated_at": "2026-06-29T12:31:01.440695",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Feature Selection": {
+      "title": "Feature Selection",
+      "markdown_content": "Data for Feature Selection not explicitly found in payload.",
+      "word_count": 9,
+      "generated_at": "2026-06-29T12:31:01.443493",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Kpis": {
+      "title": "Kpis",
+      "markdown_content": "### Kpis\n\n- **Attendance**:\n- **Total**: 1993.0\n- **Average**: 83.04166666666667\n- **Min**: 68.0\n- **Max**: 100.0\n- **Contributors**:\n- **Course**:\n- **Top**:\n- **Category**: CSE\n- **Value**: 730.0\n- **Share**: 0.36628198695434017\n- **Bottom**:\n- **Category**: AI\n- **Value**: 164.0\n- **Share**: 0.08228800802809834\n- **Grade**:\n- **Top**:\n- **Category**: D\n- **Value**: 770.0\n- **Share**: 0.386352232814852\n- **Bottom**:\n- **Category**: A\n- **Value**: 347.0\n- **Share**: 0.1741093828399398",
+      "word_count": 66,
+      "generated_at": "2026-06-29T12:31:01.443493",
+      "status": "generated",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Charts": {
+      "title": "Charts",
+      "markdown_content": "### Charts",
+      "word_count": 2,
+      "generated_at": "2026-06-29T12:31:01.445066",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Insights": {
+      "title": "Insights",
+      "markdown_content": "### Executive Insights\n\n- **Statistical Finding**: The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship. *(Confidence: High)*\n- **Supporting Evidence**: 0.51\n- **Statistical Finding**: The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship. *(Confidence: High)*\n- **Supporting Evidence**: 0.25\n- **Statistical Finding**: The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship. *(Confidence: High)*\n- **Supporting Evidence**: 0.18\n- **Statistical Finding**: The total detected outliers count is 0, suggesting that the data is relatively consistent. *(Confidence: High)*\n- **Supporting Evidence**: 0\n- **Statistical Finding**: The average attendance is 83.04, with a total of 1,993.00. *(Confidence: High)*\n- **Supporting Evidence**: 83.04, 1,993.00",
+      "word_count": 115,
+      "generated_at": "2026-06-29T12:31:01.447093",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Correlations": {
+      "title": "Correlations",
+      "markdown_content": "### Correlations\n\n- **Matrix**:\n- **Semester**:\n- **Semester**: 1.0\n- **Attendance**: 0.1823023107437856\n- **Marks**: -0.505532210166575\n- **Attendance**:\n- **Semester**: 0.1823023107437856\n- **Attendance**: 1.0\n- **Marks**: -0.2486164111032972\n- **Marks**:\n- **Semester**: -0.505532210166575\n- **Attendance**: -0.2486164111032972\n- **Marks**: 1.0\n\n### Pairs\n\n| Column1 | Column2 | Direction | Coefficient | Strength |\n| --- | --- | --- | --- | --- |\n| Semester | Attendance | Positive | 0.1823023107437856 | Weak |\n| Semester | Marks | Negative | -0.505532210166575 | Moderate |\n| Attendance | Marks | Negative | -0.2486164111032972 | Weak |",
+      "word_count": 94,
+      "generated_at": "2026-06-29T12:31:01.447093",
+      "status": "generated",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Outliers": {
+      "title": "Outliers",
+      "markdown_content": "Data for Outliers not explicitly found in payload.",
+      "word_count": 8,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Forecast": {
+      "title": "Forecast",
+      "markdown_content": "No forecast data provided.",
+      "word_count": 4,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Whatif": {
+      "title": "Whatif",
+      "markdown_content": "Data for Whatif not explicitly found in payload.",
+      "word_count": 8,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Recommendations": {
+      "title": "Recommendations",
+      "markdown_content": "### Strategic Recommendations\n\n1. **Action Item**: Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.\n2. **Action Item**: Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.\n3. **Action Item**: Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns.",
+      "word_count": 70,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "generated",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Assistant Response": {
+      "title": "Assistant Response",
+      "markdown_content": "No AI Scenario Analysis provided.",
+      "word_count": 5,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Pdf Report": {
+      "title": "Pdf Report",
+      "markdown_content": "### Pdf Report",
+      "word_count": 3,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Execution Metrics": {
+      "title": "Execution Metrics",
+      "markdown_content": "### Execution Metrics\n\n- **Analysis Time**: 18.49\n- **Token Usage**: 491",
+      "word_count": 11,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    "Report Json": {
+      "title": "Report Json",
+      "markdown_content": "### Report Json\n\n- **Report Id**: req-1782723715229\n- **Session Id**: 53759c55-8e13-4128-96bf-6bb6a8fb7333\n- **Title**: Data Analysis Report\n- **Document Type**: data_report\n- **Template Name**: professional\n- **Callback Url**: https://my-visualization-agent-url/api/document-ready\n- **Export Formats**:\n- pdf\n- pptx\n- docx\n- **Source Material**:\n- **Dataset Summary**:\n- **Rows**: 24\n- **Columns**: 5\n- **Duplicate Rows**: 0\n- **Missing Values**: 0\n- **Executive Summary**: The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.\n\n### Insights\n\n| Confidence Level | Supporting Evidence | Description | Title |\n| --- | --- | --- | --- |\n| High | 0.51 | The correlation coefficient between Semester and Marks is -0.51, indicating a moderate negative relationship. | Statistical Finding |\n| High | 0.25 | The correlation coefficient between Attendance and Marks is -0.25, suggesting a weak negative relationship. | Statistical Finding |\n| High | 0.18 | The correlation coefficient between Semester and Attendance is 0.18, indicating a weak positive relationship. | Statistical Finding |\n| High | 0 | The total detected outliers count is 0, suggesting that the data is relatively consistent. | Statistical Finding |\n| High | 83.04, 1,993.00 | The average attendance is 83.04, with a total of 1,993.00. | Statistical Finding |\n\n### Visualizations\n\n| Chart Type | Title | Image Url |\n| --- | --- | --- |\n| bar | Semester by Course | https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/v3epfndiy0d7mgerobiu.png |\n| scatter | Attendance vs Semester | https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723725/data_visualization_agent/ihucbxrpgjtjd6l3s19h.png |\n| pie | Semester Distribution by Course | https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723726/data_visualization_agent/uwreakqaviecxfcutttc.png |\n| heatmap | Correlation Analysis Heatmap | https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782723735/data_visualization_agent/xd25iawixneipvwotvmg.png |\n\n- **Forecast**:\n- **Whatif**:\n- **Ai Assistant**:\n- **Executive Summary**: The compact analysis summary provides an overview of the data, highlighting key performance indicators (KPIs) such as attendance and correlations between variables. The average attendance is 83.04, with a total of 1,993.00. The analysis also reveals correlations between semester, attendance, and marks.\n- **Recommendations**:\n- Investigate the negative correlation between Semester and Marks to identify potential causes and areas for improvement.\n- Analyze the relationship between Attendance and Marks to determine if there are any opportunities to improve student performance.\n- Review the Semester by Course and Attendance vs Semester charts to gain a deeper understanding of the data and identify potential trends or patterns.",
+      "word_count": 406,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    " Integration Endpoint Used": {
+      "title": " Integration Endpoint Used",
+      "markdown_content": "###  Integration Endpoint Used",
+      "word_count": 4,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    " Integration Contract Used": {
+      "title": " Integration Contract Used",
+      "markdown_content": "###  Integration Contract Used\n\ndirect",
+      "word_count": 5,
+      "generated_at": "2026-06-29T12:31:01.449096",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    },
+    " Integration Task Sent": {
+      "title": " Integration Task Sent",
+      "markdown_content": "###  Integration Task Sent\n\ndataset_analysis",
+      "word_count": 5,
+      "generated_at": "2026-06-29T12:31:01.457696",
+      "status": "refined",
+      "quality_score": 1.0,
+      "slide_content": null,
+      "content_origin": "derived_from_source",
+      "references": []
+    }
+  },
+  "visuals": {},
+  "token_summary": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "sections": {}
+  }
+}

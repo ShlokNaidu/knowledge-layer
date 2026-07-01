@@ -1,0 +1,152 @@
+[
+  {
+    "query": "How will AI affect employment and blue collar workers?",
+    "expected_file": "Report_how_will_ai_affect_employment_20260624_164648.json",
+    "expected_doc_id": "62f0f115-6009-4193-b3ac-e26411b3349f"
+  },
+  {
+    "query": "What is the economic impact of AI adoption on businesses?",
+    "expected_file": "Report_how_will_ai_affect_employment_20260624_164648.json",
+    "expected_doc_id": "62f0f115-6009-4193-b3ac-e26411b3349f"
+  },
+  {
+    "query": "Summarize the AI employment research findings",
+    "expected_file": "Report_how_will_ai_affect_employment_20260624_164648.json",
+    "expected_doc_id": "62f0f115-6009-4193-b3ac-e26411b3349f"
+  },
+  {
+    "query": "What are the risks associated with AI automation?",
+    "expected_file": "Report_how_will_ai_affect_employment_20260624_164648.json",
+    "expected_doc_id": "62f0f115-6009-4193-b3ac-e26411b3349f"
+  },
+  {
+    "query": "What is the impact of AI on global employment?",
+    "expected_file": "Report_What_is_the_impact_of_using_ai_20260629_164446.json",
+    "expected_doc_id": "328d9acc-3445-40fb-abdb-ae10678ccd72"
+  },
+  {
+    "query": "What does the research say about AI transforming industries?",
+    "expected_file": "Report_What_is_the_impact_of_using_ai_20260629_164446.json",
+    "expected_doc_id": "328d9acc-3445-40fb-abdb-ae10678ccd72"
+  },
+  {
+    "query": "Give me the executive summary of the AI impact report",
+    "expected_file": "Report_What_is_the_impact_of_using_ai_20260629_164446.json",
+    "expected_doc_id": "328d9acc-3445-40fb-abdb-ae10678ccd72"
+  },
+  {
+    "query": "Summarize the detailed research report on AI",
+    "expected_file": "Report_create_me_detailed_research_on_20260625_112353.json",
+    "expected_doc_id": "b9615c4c-b224-4d2e-9167-058d8116a61d"
+  },
+  {
+    "query": "What are the key findings from the AI research study?",
+    "expected_file": "Report_create_me_detailed_research_on_20260625_112353.json",
+    "expected_doc_id": "b9615c4c-b224-4d2e-9167-058d8116a61d"
+  },
+  {
+    "query": "What trends were identified in the AI research?",
+    "expected_file": "Report_create_me_detailed_research_on_20260625_112353.json",
+    "expected_doc_id": "b9615c4c-b224-4d2e-9167-058d8116a61d"
+  },
+  {
+    "query": "Show me code for API rate limiting in Node.js",
+    "expected_file": "response_1.json",
+    "expected_doc_id": "ec943cc6-0919-4aa0-852d-a74263a7afae"
+  },
+  {
+    "query": "How do I implement express rate limiting middleware?",
+    "expected_file": "response_1.json",
+    "expected_doc_id": "ec943cc6-0919-4aa0-852d-a74263a7afae"
+  },
+  {
+    "query": "Give me the backend implementation using express",
+    "expected_file": "response_1.json",
+    "expected_doc_id": "ec943cc6-0919-4aa0-852d-a74263a7afae"
+  },
+  {
+    "query": "Show me the second code technical implementation",
+    "expected_file": "response_2.json",
+    "expected_doc_id": "01bf8714-c56e-412c-b4c0-6b4051afa460"
+  },
+  {
+    "query": "What was the second JavaScript backend implementation?",
+    "expected_file": "response_2.json",
+    "expected_doc_id": "01bf8714-c56e-412c-b4c0-6b4051afa460"
+  },
+  {
+    "query": "What is the Finance Bill 2026 about?",
+    "expected_file": "output_1.json",
+    "expected_doc_id": "f5c18285-d760-4579-b1a3-23a42fd714c4"
+  },
+  {
+    "query": "Summarize the financial document analysis",
+    "expected_file": "output_1.json",
+    "expected_doc_id": "f5c18285-d760-4579-b1a3-23a42fd714c4"
+  },
+  {
+    "query": "What is the document category of the analyzed document?",
+    "expected_file": "output_2.json",
+    "expected_doc_id": "4691b48c-f5b7-4e87-a3ce-134d10c3dd0c"
+  },
+  {
+    "query": "What are the extracted tables from the document?",
+    "expected_file": "output_2.json",
+    "expected_doc_id": "4691b48c-f5b7-4e87-a3ce-134d10c3dd0c"
+  },
+  {
+    "query": "What insights were discovered from the document analysis?",
+    "expected_file": "output_3.json",
+    "expected_doc_id": "e98b63b0-9099-4f9e-bce2-dc3675a4f1a7"
+  },
+  {
+    "query": "What are the sections in the generated document?",
+    "expected_file": "doc_1d024c512d1a.json",
+    "expected_doc_id": "68fa52eb-16bc-4679-93c3-f4629cf7840a"
+  },
+  {
+    "query": "Give me the outline of the generated report",
+    "expected_file": "doc_1d024c512d1a.json",
+    "expected_doc_id": "68fa52eb-16bc-4679-93c3-f4629cf7840a"
+  },
+  {
+    "query": "What is the second generated document about?",
+    "expected_file": "doc_0fe25720e2c3.json",
+    "expected_doc_id": "bb218b87-4500-4fc0-bcc9-2b74ec0858dd"
+  },
+  {
+    "query": "Show me the table of contents of the generated document",
+    "expected_file": "doc_1e1dd69abfce.json",
+    "expected_doc_id": "374459e6-291e-4365-aacb-a35e505a601a"
+  },
+  {
+    "query": "What visuals are included in the generated document?",
+    "expected_file": "doc_1e1dd69abfce.json",
+    "expected_doc_id": "374459e6-291e-4365-aacb-a35e505a601a"
+  },
+  {
+    "query": "What does the visualization report contain?",
+    "expected_file": "a83ba76e-d20e-403a-97f7-b563fc3e602b_report.json",
+    "expected_doc_id": "ae39080e-ae3a-4ba2-b41a-2c78e8473e29"
+  },
+  {
+    "query": "Summarize the data analysis report with charts",
+    "expected_file": "a83ba76e-d20e-403a-97f7-b563fc3e602b_report.json",
+    "expected_doc_id": "ae39080e-ae3a-4ba2-b41a-2c78e8473e29"
+  },
+  {
+    "query": "What is the title of the visualization template?",
+    "expected_file": "a76e738f-30b8-4d28-9e86-c27512c889d7_report.json",
+    "expected_doc_id": "016e14a8-3d40-4d8a-80fc-54140e5f0a27"
+  },
+  {
+    "query": "What template was used for the data visualization?",
+    "expected_file": "a76e738f-30b8-4d28-9e86-c27512c889d7_report.json",
+    "expected_doc_id": "016e14a8-3d40-4d8a-80fc-54140e5f0a27"
+  },
+  {
+    "query": "Show me the source material for the visualization",
+    "expected_file": "a76e738f-30b8-4d28-9e86-c27512c889d7_report.json",
+    "expected_doc_id": "016e14a8-3d40-4d8a-80fc-54140e5f0a27"
+  }
+]

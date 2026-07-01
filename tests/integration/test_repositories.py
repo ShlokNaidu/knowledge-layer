@@ -1,6 +1,7 @@
 import pytest
 import uuid
 from knowledge_service.domain.models.document import Document
+from knowledge_service.config.embedding import embedding_settings
 from knowledge_service.domain.models.chunk import Chunk, Embedding
 from knowledge_service.infrastructure.uow.sqlalchemy_uow import SQLAlchemyUnitOfWork
 
@@ -47,11 +48,11 @@ async def test_document_crud_and_cascade(uow: SQLAlchemyUnitOfWork):
         emb = Embedding(
             id=embedding_id,
             chunk_id=chunk_id,
-            embedding=[0.1] * 1536,
-            provider="test",
-            model_name="test-model",
-            model_version="1.0",
-            embedding_dimensions=1536
+            embedding=[0.1] * embedding_settings.dimensions,
+            provider="sentence_transformers",
+            model_name="BAAI/bge-base-en-v1.5",
+            model_version="1.5",
+            embedding_dimensions=embedding_settings.dimensions
         )
         await uow.embeddings.bulk_insert([emb])
         await uow.commit()

@@ -1,0 +1,67 @@
+{
+  "report_id": "req-1782130511562",
+  "session_id": "a76e738f-30b8-4d28-9e86-c27512c889d7",
+  "title": "Data Analysis Report",
+  "document_type": "data_report",
+  "template_name": "professional",
+  "callback_url": "https://my-visualization-agent-url/api/document-ready",
+  "export_formats": [
+    "pdf",
+    "pptx",
+    "docx"
+  ],
+  "source_material": {
+    "dataset_summary": {
+      "rows": 9,
+      "columns": 5,
+      "duplicate_rows": 0,
+      "missing_values": 0
+    },
+    "executive_summary": "",
+    "insights": [
+      {
+        "title": "Statistical Finding",
+        "description": "Revenue vs Target correlation coefficient: 0.87",
+        "supporting_evidence": "0.87",
+        "confidence_level": "High"
+      },
+      {
+        "title": "Statistical Finding",
+        "description": "No outliers detected in the data",
+        "supporting_evidence": "Dataset trends and metrics",
+        "confidence_level": "High"
+      }
+    ],
+    "visualizations": [
+      {
+        "title": "Revenue Over Time",
+        "chart_type": "line",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782130514/data_visualization_agent/zj1j5ospollvotfi5639.png"
+      },
+      {
+        "title": "Revenue by Month",
+        "chart_type": "bar",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782130515/data_visualization_agent/yoeemvvpzapkwrz93tiy.png"
+      },
+      {
+        "title": "Revenue Distribution by Month",
+        "chart_type": "pie",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782130516/data_visualization_agent/wx1qfmdnrmb5wrzl7mpl.png"
+      },
+      {
+        "title": "Correlation Analysis Heatmap",
+        "chart_type": "heatmap",
+        "image_url": "https://res.cloudinary.com/dcvsv2ds0/image/upload/v1782130520/data_visualization_agent/fwr9vyhbzvbpx4ajsvin.png"
+      }
+    ],
+    "forecast": {},
+    "what_if_analysis": [],
+    "whatif": {},
+    "ai_assistant": {},
+    "recommendations": [
+      "Review strategies to bridge the gap between average revenue and average target",
+      "Leverage the strong correlation between revenue and target to optimize performance",
+      "Utilize the generated charts (Revenue Over Time, Revenue by Month, Revenue Distribution by Month) for further analysis and decision-making"
+    ]
+  }
+}

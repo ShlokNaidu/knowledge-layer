@@ -2,6 +2,7 @@ from sqlalchemy import Column, String, Integer, DateTime, ForeignKey, Index
 from sqlalchemy.dialects.postgresql import UUID, JSONB
 from pgvector.sqlalchemy import Vector
 from knowledge_service.infrastructure.database.models.base import Base
+from knowledge_service.config.embedding import embedding_settings
 import uuid
 from datetime import datetime
 
@@ -25,7 +26,7 @@ class DBEmbedding(Base):
 
     id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
     chunk_id = Column(UUID(as_uuid=True), ForeignKey('chunks.id', ondelete='CASCADE'), nullable=False, index=True)
-    embedding = Column(Vector(1536), nullable=False)  # default OpenAI dimension
+    embedding = Column(Vector(embedding_settings.dimensions), nullable=False)
     provider = Column(String, nullable=False)
     model_name = Column(String, nullable=False)
     model_version = Column(String, nullable=False)
