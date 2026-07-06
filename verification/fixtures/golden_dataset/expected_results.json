@@ -1,0 +1,58 @@
+{
+  "q1": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  },
+  "q2": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  },
+  "q3": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  },
+  "q4": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  },
+  "q5": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  },
+  "q6": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  },
+  "q7": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  },
+  "q8": {
+    "min_chunks": 1,
+    "max_chunks": 5,
+    "required_keywords": [
+      "default"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "run_id": "2026-07-02_07-51-23",
+  "status": "FAIL",
+  "modules": [
+    {
+      "name": "07_Planner",
+      "status": "PASS"
+    },
+    {
+      "name": "08_Retrieval",
+      "status": "PASS"
+    },
+    {
+      "name": "10_LLM",
+      "status": "PASS"
+    },
+    {
+      "name": "11_Streaming",
+      "status": "PASS"
+    },
+    {
+      "name": "12_Conversation",
+      "status": "PASS"
+    },
+    {
+      "name": "14_Stress",
+      "status": "FAIL"
+    },
+    {
+      "name": "15_UI",
+      "status": "PASS"
+    }
+  ]
+}

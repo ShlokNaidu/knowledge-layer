@@ -1,0 +1,3832 @@
+{
+    "document_category": "Financial",
+    "document_type": "annual_report",
+    "extraction_strategy": "DenseNumerical",
+    "metadata": {
+        "format": "PDF 1.4",
+        "title": "nvda-20260125",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+        "producer": "Skia/PDF m148",
+        "creationDate": "D:20260603132402+00'00'",
+        "modDate": "D:20260603132402+00'00'",
+        "trapped": "",
+        "encryption": null
+    },
+    "completeness": {
+        "average_score": 0.45454545454545453
+    },
+    "confidence": {
+        "overall": 0.7222727272727273
+    },
+    "low_confidence_sections": [],
+    "structured_data": {
+        "Business Strategies": "Advancing the NVIDIA accelerated computing platform and Extending our technology and platform leadership in AI",
+        "Target Markets": "Data Center, Gaming, Professional Visualization, and Automotive",
+        "Key Technologies": "GPUs, CPUs, CUDA, and networking technologies",
+        "NVIDIA AI Enterprise": "A comprehensive software suite designed to simplify the development and deployment of production-grade, end-to-end generative AI applications",
+        "NVIDIA NIM": "Increases token throughput",
+        "Item": "1A",
+        "Section": "Risk Factors",
+        "Risks Related to Our Global Operating Business": "Adverse economic conditions, international sales and operations, product security and data protection incidents, business disruptions, climate change, unrealized potential benefits of business investments, concentration of sales, commercial arrangements, inability to attract and retain executives, modification of business processes, fluctuating operating results",
+        "Adverse Economic Conditions": "may harm our business",
+        "Economic and Industry Uncertainty": "may have adverse effects on our business and financial results",
+        "Potential Adverse Effects": [
+            "increased costs for wafers, components, logistics, and other supply chain expenses",
+            "increased supply, employee, facilities and infrastructure costs and volatility in the financial markets",
+            "decrease in demand for our products, services and technologies and those of our customers, partners or licensees",
+            "the inability of our suppliers to deliver on their supply commitments to us and our customers’ or our licensees’ inability to supply products to customers and/or end users",
+            "limits on our ability to forecast operating results and make business decisions",
+            "the insolvency of key suppliers, distributors, customers, CSPs, data center providers, licensing parties or other third parties we rely on",
+            "reduced profitability of customers, which may cause them to scale back operations, exit businesses, file for bankruptcy protection and potentially cease operations, or lead to mergers, consolidations or strategic alliances among other companies, which could adversely affect our ability to compete effectively",
+            "increased credit and collectability risks, higher borrowing costs or reduced availability of capital markets, reduced liquidity"
+        ],
+        "Business Disruptions": "natural disasters, extreme weather conditions, power or water shortages, critical infrastructure failures, telecommunications failures, supplier disruptions, terrorist attacks, acts of violence, political and/or civil unrest, acts of war or other military actions, epidemics or pandemics, abrupt regulatory changes, and other natural or man-made disasters and catastrophic events",
+        "Location of Corporate Headquarters": "California",
+        "Location of Data Center Capacity": "California",
+        "Location of Research and Development Activities": "California",
+        "Location of Critical Business Operations": "Asia",
+        "Location of Finished Goods Inventory": "Asia",
+        "Location of Suppliers": "Asia",
+        "Geopolitical Risks": "political instability, changes in government or adverse political developments in or around any of the major countries in which we do business",
+        "Regions of Geopolitical Tensions": "China, Hong Kong, Israel, Korea and Taiwan",
+        "Climate Change Impact": "may have a long-term impact on our business",
+        "Business Vulnerability": "vulnerable to the impacts of extreme weather events",
+        "Supply Chain Disruption": "may disrupt our business and cause us to experience higher attrition, losses and costs to maintain or resume operations",
+        "Insurance Coverage": "maintain insurance coverage for a variety of property, casualty, and other risks",
+        "Sustainability-Related Laws and Regulations": "subject to sustainability-related laws, regulations and lawsuits",
+        "Potential Costs": "greater direct costs, including costs associated with changes to manufacturing processes or the procurement of raw materials used in manufacturing processes",
+        "business_dependency": "Our business is dependent upon the proper functioning of our business processes and information systems and modification or interruption of such systems may disrupt our business and internal controls.",
+        "executive_team_importance": "We are highly dependent on the services of our longstanding executive team.",
+        "succession_planning_risk": "Failure to ensure effective succession planning, transfer of knowledge, and smooth transitions involving executives and key employees could hinder our strategic planning, execution, and long-term success.",
+        "labor_market_risk": "Labor is subject to external factors that are beyond our control, including our industry’s increasingly highly competitive market for skilled workers and leaders, and workforce participation rates.",
+        "immigration_regulation_risk": "Changes in immigration and work permit regulations, or in their administration or interpretation, could impair our ability to attract, employ and retain qualified employees.",
+        "stock_price_volatility_risk": "In times of stock price volatility, as we have experienced in the past and may experience in the future, the retentive value of our stock-based compensation may decrease.",
+        "Business Risks": "litigation, investigations and regulatory proceedings",
+        "Type of Proceedings": "legal, administrative and regulatory proceedings, claims, demands and/or investigations",
+        "Specific Issues": "shareholder, consumer, competition, intellectual property and/or other issues",
+        "Current Lawsuit": "securities class action lawsuit",
+        "Lawsuit Claims": "false and/or misleading statements related to channel inventory and the impact of cryptocurrency mining on GPU demand in 2017 and 2018",
+        "Potential Outcomes": "monetary damages or fines, or an injunction stopping us from manufacturing or selling certain products",
+        "Anti-takeover Provisions": "Delaware General Corporation Law, certificate of incorporation, bylaws and agreement with Microsoft",
+        "Provisions Details": "ability of our Board of Directors to create and issue preferred stock, change the number of directors, and to make, amend or repeal our bylaws without prior shareholder approval",
+        "Company Name": "NVIDIA",
+        "Incorporation State": "Delaware",
+        "Incorporation Year": "1998",
+        "Headquarters": "Santa Clara, California",
+        "Operating Segments": [
+            "Compute & Networking",
+            "Graphics"
+        ],
+        "Year of Revenue Growth": "2026",
+        "Revenue Growth Driver": "data center compute and networking platforms for accelerated computing and AI solutions",
+        "Majority of Data Center Revenue": "Blackwell architectures",
+        "Consolidated Balance Sheets": "In millions, except par value",
+        "Total current assets": {
+            "2025": 80126,
+            "2026": 125605
+        },
+        "Total assets": {
+            "2025": 111601,
+            "2026": 206803
+        },
+        "Total current liabilities": {
+            "2025": 18047,
+            "2026": 32163
+        },
+        "Total liabilities": {
+            "2025": 32274,
+            "2026": 49510
+        },
+        "Total shareholders' equity": {
+            "2025": 79327,
+            "2026": 157293
+        },
+        "Total liabilities and shareholders' equity": {
+            "2025": 111601,
+            "2026": 206803
+        },
+        "Preferred stock": "none issued",
+        "Common stock": {
+            "par value": 0.001,
+            "authorized shares": 80000,
+            "issued and outstanding shares as of January 25, 2026": 24304,
+            "issued and outstanding shares as of January 26, 2025": 24477
+        },
+        "Additional paid-in capital": {
+            "2025": 11237,
+            "2026": 10118
+        },
+        "Accumulated other comprehensive income": {
+            "2025": 28,
+            "2026": 178
+        },
+        "Retained earnings": {
+            "2025": 68038,
+            "2026": 146973
+        },
+        "line_items": [
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Cash and cash equivalents": {
+                    "2025": 8589,
+                    "2026": 10605
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Marketable securities": {
+                    "2025": 34621,
+                    "2026": 51951
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Accounts receivable, net": {
+                    "2025": 23065,
+                    "2026": 38466
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Inventories": {
+                    "2025": 10080,
+                    "2026": 21403
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Prepaid expenses and other current assets": {
+                    "2025": 3771,
+                    "2026": 3180
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Property and equipment, net": {
+                    "2025": 6283,
+                    "2026": 10383
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Operating lease assets": {
+                    "2025": 1793,
+                    "2026": 2867
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Goodwill": {
+                    "2025": 5188,
+                    "2026": 20832
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Intangible assets, net": {
+                    "2025": 807,
+                    "2026": 3306
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Deferred income tax assets": {
+                    "2025": 10979,
+                    "2026": 13258
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Non-marketable equity securities": {
+                    "2025": 3387,
+                    "2026": 22251
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Other assets": {
+                    "2025": 3038,
+                    "2026": 8301
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Accounts payable": {
+                    "2025": 6310,
+                    "2026": 9812
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Accrued and other current liabilities": {
+                    "2025": 11737,
+                    "2026": 21352
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Short-term debt": {
+                    "2025": 0,
+                    "2026": 999
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Long-term debt": {
+                    "2025": 8463,
+                    "2026": 7469
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Long-term operating lease liabilities": {
+                    "2025": 1519,
+                    "2026": 2572
+                }
+            },
+            {
+                "table_id": "Consolidated Balance Sheets",
+                "Other long-term liabilities": {
+                    "2025": 4245,
+                    "2026": 7306
+                }
+            }
+        ],
+        "Business Combination Accounting Method": "screen test to evaluate if substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or group of similar identifiable assets",
+        "Asset Allocation Basis": "estimated fair values",
+        "Goodwill Recording Basis": "excess of the fair value of the purchase price over the fair values of these net tangible and intangible assets acquired",
+        "Estimates and Assumptions for Intangible Assets": "amount and timing of projected future cash flows, discount rate used to determine the present value of these cash flows and asset lives",
+        "Measurement Period": "up to one year from the acquisition date",
+        "Acquisition-related Expenses Treatment": "recognized separately from the business combination and expensed as incurred",
+        "operating_expenses": 23076,
+        "operating_income": 130387,
+        "net_income": 120067,
+        "revenue": 25,
+        "cash_flow": 102718
+    },
+    "discovered_insights": [],
+    "entity_memory": [],
+    "conflicts": [],
+    "raw_tables": [
+        {
+            "table_id": "p14_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "63": "58",
+                    "Jen-Hsun Huang": "Colette M. Kress",
+                    "col_1": "",
+                    "col_3": "",
+                    "President and Chief Executive Officer": "Executive Vice President and Chief Financial Officer"
+                },
+                {
+                    "63": "71",
+                    "Jen-Hsun Huang": "Ajay K. Puri",
+                    "col_1": "",
+                    "col_3": "",
+                    "President and Chief Executive Officer": "Executive Vice President, Worldwide Field Operations"
+                },
+                {
+                    "63": "71",
+                    "Jen-Hsun Huang": "Debora Shoquist",
+                    "col_1": "",
+                    "col_3": "",
+                    "President and Chief Executive Officer": "Executive Vice President, Operations"
+                },
+                {
+                    "63": "59",
+                    "Jen-Hsun Huang": "Timothy S. Teter",
+                    "col_1": "",
+                    "col_3": "",
+                    "President and Chief Executive Officer": "Executive Vice President and General Counsel"
+                }
+            ]
+        },
+        {
+            "table_id": "p49_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "October 27, 2025 - November 23, 2025": "November 24, 2025 - December 21, 2025",
+                    "col_1": "",
+                    "5.6": "6.6",
+                    "col_3": "",
+                    "$": "$",
+                    "198.89": "179.41",
+                    "col_6": "",
+                    "col_8": "",
+                    "61.1": "59.9"
+                },
+                {
+                    "October 27, 2025 - November 23, 2025": "December 22, 2025 - January 25, 2026",
+                    "col_1": "",
+                    "5.6": "7.3",
+                    "col_3": "",
+                    "$": "$",
+                    "198.89": "186.52",
+                    "col_6": "",
+                    "col_8": "",
+                    "61.1": "58.5"
+                },
+                {
+                    "October 27, 2025 - November 23, 2025": "Total",
+                    "col_1": "",
+                    "5.6": "19.5",
+                    "col_3": "",
+                    "$": "",
+                    "198.89": "",
+                    "col_6": "",
+                    "col_8": "",
+                    "61.1": ""
+                }
+            ]
+        },
+        {
+            "table_id": "p50_t0",
+            "type": "Transactional",
+            "data": [
+                {
+                    "NVIDIA Corporation": "S&P 500",
+                    "$": "$",
+                    "100.00": "100.00",
+                    "col_3": "",
+                    "175.98": "121.00",
+                    "col_6": "",
+                    "157.05": "112.98",
+                    "col_9": "",
+                    "470.88": "137.98",
+                    "col_12": "",
+                    "1,100.68": "174.50",
+                    "col_15": "",
+                    "1,448.75": "200.33"
+                },
+                {
+                    "NVIDIA Corporation": "Nasdaq 100",
+                    "$": "$",
+                    "100.00": "100.00",
+                    "col_3": "",
+                    "175.98": "112.60",
+                    "col_6": "",
+                    "157.05": "95.60",
+                    "col_9": "",
+                    "470.88": "138.07",
+                    "col_12": "",
+                    "1,100.68": "173.95",
+                    "col_15": "",
+                    "1,448.75": "206.01"
+                }
+            ]
+        },
+        {
+            "table_id": "p52_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Revenue": "Gross margin",
+                    "$": "75.0",
+                    "215,938": "",
+                    "col_3": "%",
+                    "130,497": "",
+                    "col_6": "%",
+                    "Up 65%": "-3.9 pts"
+                },
+                {
+                    "Revenue": "Operating expenses",
+                    "$": "$",
+                    "215,938": "23,076",
+                    "col_3": "",
+                    "130,497": "16,405",
+                    "col_6": "",
+                    "Up 65%": "Up 41%"
+                },
+                {
+                    "Revenue": "Operating income",
+                    "$": "$",
+                    "215,938": "130,387",
+                    "col_3": "",
+                    "130,497": "81,453",
+                    "col_6": "",
+                    "Up 65%": "Up 60%"
+                },
+                {
+                    "Revenue": "Net income",
+                    "$": "$",
+                    "215,938": "120,067",
+                    "col_3": "",
+                    "130,497": "72,880",
+                    "col_6": "",
+                    "Up 65%": "Up 65%"
+                },
+                {
+                    "Revenue": "Net income per diluted share",
+                    "$": "$",
+                    "215,938": "4.90",
+                    "col_3": "",
+                    "130,497": "2.94",
+                    "col_6": "",
+                    "Up 65%": "Up 67%"
+                }
+            ]
+        },
+        {
+            "table_id": "p56_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Revenue": "Cost of revenue",
+                    "100.0": "25.0",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Gross profit",
+                    "100.0": "75.0",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Operating expenses",
+                    "100.0": "",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Research and development",
+                    "100.0": "9.9",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Sales, general and administrative",
+                    "100.0": "2.7",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Total operating expenses",
+                    "100.0": "12.6",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Operating income",
+                    "100.0": "62.4",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Interest income",
+                    "100.0": "1.4",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Interest expense",
+                    "100.0": "(0.2)",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Other income, net",
+                    "100.0": "0.8",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Total other income, net",
+                    "100.0": "2.0",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Income before income tax",
+                    "100.0": "64.4",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Income tax expense",
+                    "100.0": "8.6",
+                    "%": "",
+                    "col_3": ""
+                },
+                {
+                    "Revenue": "Net income",
+                    "100.0": "55.8",
+                    "%": "%",
+                    "col_3": ""
+                }
+            ]
+        },
+        {
+            "table_id": "p56_t1",
+            "type": "Generic",
+            "data": [
+                {
+                    "67": "57",
+                    "col_0": "Graphics",
+                    "$": "8,155",
+                    "193,479": "",
+                    "col_3": "",
+                    "116,193": "",
+                    "col_6": "",
+                    "77,286": "",
+                    "col_9": "",
+                    "%": "%"
+                },
+                {
+                    "67": "65",
+                    "col_0": "Total",
+                    "$": "$",
+                    "193,479": "215,938",
+                    "col_3": "",
+                    "116,193": "130,497",
+                    "col_6": "",
+                    "77,286": "85,441",
+                    "col_9": "",
+                    "%": "%"
+                }
+            ]
+        },
+        {
+            "table_id": "p56_t2",
+            "type": "Generic",
+            "data": [
+                {
+                    "57": "80",
+                    "Compute & Networking": "Graphics",
+                    "$": "4,071",
+                    "130,141": "",
+                    "col_3": "",
+                    "82,875": "",
+                    "col_6": "",
+                    "47,266": "",
+                    "col_9": "",
+                    "%": "%"
+                },
+                {
+                    "57": "58",
+                    "Compute & Networking": "Total",
+                    "$": "$",
+                    "130,141": "139,297",
+                    "col_3": "",
+                    "82,875": "87,960",
+                    "col_6": "",
+                    "47,266": "51,337",
+                    "col_9": "",
+                    "%": "%"
+                }
+            ]
+        },
+        {
+            "table_id": "p57_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "43": "31",
+                    "Research and development": "Sales, general and administrative",
+                    "$": "1,088",
+                    "18,497": "",
+                    "col_3": "",
+                    "12,914": "",
+                    "col_6": "",
+                    "5,583": "",
+                    "col_9": "",
+                    "%": "%"
+                },
+                {
+                    "43": "41",
+                    "Research and development": "Total operating expenses",
+                    "$": "$",
+                    "18,497": "23,076",
+                    "col_3": "",
+                    "12,914": "16,405",
+                    "col_6": "",
+                    "5,583": "6,671",
+                    "col_9": "",
+                    "%": "%"
+                }
+            ]
+        },
+        {
+            "table_id": "p58_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "514": "",
+                    "Interest income": "Interest expense",
+                    "$": "(12)",
+                    "2,300": "",
+                    "col_3": "",
+                    "1,786": "",
+                    "col_6": ""
+                },
+                {
+                    "514": "",
+                    "Interest income": "Other income, net",
+                    "$": "7,988",
+                    "2,300": "",
+                    "col_3": "",
+                    "1,786": "",
+                    "col_6": ""
+                },
+                {
+                    "514": "8,490",
+                    "Interest income": "Total other income, net",
+                    "$": "$",
+                    "2,300": "11,063",
+                    "col_3": "",
+                    "1,786": "2,573",
+                    "col_6": ""
+                }
+            ]
+        },
+        {
+            "table_id": "p58_t1",
+            "type": "Generic",
+            "data": [
+                {
+                    "Cash and cash equivalents": "Marketable securities",
+                    "$": "34,621",
+                    "10,605": "",
+                    "col_3": "",
+                    "8,589": ""
+                },
+                {
+                    "Cash and cash equivalents": "Cash, cash equivalents, and marketable securities",
+                    "$": "$",
+                    "10,605": "62,556",
+                    "col_3": "",
+                    "8,589": "43,210"
+                }
+            ]
+        },
+        {
+            "table_id": "p59_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "Net cash provided by operating activities": "Net cash used in investing activities",
+                    "$": "$",
+                    "102,718": "(52,228)",
+                    "64,089": "(20,421)"
+                },
+                {
+                    "Net cash provided by operating activities": "Net cash used in financing activities",
+                    "$": "$",
+                    "102,718": "(48,474)",
+                    "64,089": "(42,359)"
+                }
+            ]
+        },
+        {
+            "table_id": "p60_t0",
+            "type": "Transactional",
+            "data": [
+                {
+                    "Due in one year": "Due in one to five years",
+                    "col_1": "",
+                    "$": "2,750",
+                    "1,000": ""
+                },
+                {
+                    "Due in one year": "Due in five to ten years",
+                    "col_1": "",
+                    "$": "1,250",
+                    "1,000": ""
+                },
+                {
+                    "Due in one year": "Due in greater than ten years",
+                    "col_1": "",
+                    "$": "3,500",
+                    "1,000": ""
+                },
+                {
+                    "Due in one year": "Unamortized debt discount and issuance costs",
+                    "col_1": "",
+                    "$": "(32)",
+                    "1,000": ""
+                },
+                {
+                    "Due in one year": "Net carrying amount",
+                    "col_1": "",
+                    "$": "$",
+                    "1,000": "8,468"
+                },
+                {
+                    "Due in one year": "Less short-term portion",
+                    "col_1": "",
+                    "$": "999",
+                    "1,000": ""
+                }
+            ]
+        },
+        {
+            "table_id": "p64_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "John O. Dabiri": "Colette M. Kress",
+                    "col_1": "",
+                    "Director": "Executive Vice President and Chief Financial Officer",
+                    "col_3": "",
+                    "Adoption": "Adoption",
+                    "col_5": "",
+                    "12/10/2025": "12/18/2025",
+                    "col_7": "",
+                    "3,984*": "500,000",
+                    "col_9": "",
+                    "12/7/2026": "3/23/2027"
+                }
+            ]
+        },
+        {
+            "table_id": "p70_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Revenue": "Cost of revenue",
+                    "$": "16,621",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Gross profit",
+                    "$": "44,301",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Operating expenses",
+                    "$": "",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Research and development",
+                    "$": "8,675",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Sales, general and administrative",
+                    "$": "2,654",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Total operating expenses",
+                    "$": "11,329",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Operating income",
+                    "$": "32,972",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Interest income",
+                    "$": "866",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Interest expense",
+                    "$": "(257)",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Other income, net",
+                    "$": "237",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Total other income, net",
+                    "$": "846",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Income before income tax",
+                    "$": "33,818",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Income tax expense",
+                    "$": "4,058",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Net income",
+                    "$": "$",
+                    "215,938": "120,067",
+                    "130,497": "72,880",
+                    "60,922": "29,760"
+                },
+                {
+                    "Revenue": "Net income per share:",
+                    "$": "",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Basic",
+                    "$": "$",
+                    "215,938": "4.93",
+                    "130,497": "2.97",
+                    "60,922": "1.21"
+                },
+                {
+                    "Revenue": "Diluted",
+                    "$": "$",
+                    "215,938": "4.90",
+                    "130,497": "2.94",
+                    "60,922": "1.19"
+                },
+                {
+                    "Revenue": "Weighted average shares used in per share computation:",
+                    "$": "",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Basic",
+                    "$": "24,690",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                },
+                {
+                    "Revenue": "Diluted",
+                    "$": "24,940",
+                    "215,938": "",
+                    "130,497": "",
+                    "60,922": ""
+                }
+            ]
+        },
+        {
+            "table_id": "p71_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Net income": "Other comprehensive income, net of tax",
+                    "$": "",
+                    "120,067": "",
+                    "72,880": "",
+                    "29,760": ""
+                },
+                {
+                    "Net income": "Available-for-sale securities:",
+                    "$": "",
+                    "120,067": "",
+                    "72,880": "",
+                    "29,760": ""
+                },
+                {
+                    "Net income": "Net change in unrealized gain",
+                    "$": "80",
+                    "120,067": "",
+                    "72,880": "",
+                    "29,760": ""
+                },
+                {
+                    "Net income": "Cash flow hedges:",
+                    "$": "",
+                    "120,067": "",
+                    "72,880": "",
+                    "29,760": ""
+                },
+                {
+                    "Net income": "Net change in unrealized gain (loss)",
+                    "$": "(10)",
+                    "120,067": "",
+                    "72,880": "",
+                    "29,760": ""
+                },
+                {
+                    "Net income": "Other comprehensive income, net of tax",
+                    "$": "70",
+                    "120,067": "",
+                    "72,880": "",
+                    "29,760": ""
+                },
+                {
+                    "Net income": "Total comprehensive income",
+                    "$": "$",
+                    "120,067": "120,217",
+                    "72,880": "72,881",
+                    "29,760": "29,830"
+                }
+            ]
+        },
+        {
+            "table_id": "p72_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Assets": "Current assets:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Cash and cash equivalents",
+                    "col_1": "$",
+                    "col_2": "10,605",
+                    "col_3": "$",
+                    "col_4": "8,589"
+                },
+                {
+                    "Assets": "Marketable securities",
+                    "col_1": "51,951",
+                    "col_2": "",
+                    "col_3": "34,621",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Accounts receivable, net",
+                    "col_1": "38,466",
+                    "col_2": "",
+                    "col_3": "23,065",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Inventories",
+                    "col_1": "21,403",
+                    "col_2": "",
+                    "col_3": "10,080",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Prepaid expenses and other current assets",
+                    "col_1": "3,180",
+                    "col_2": "",
+                    "col_3": "3,771",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Total current assets",
+                    "col_1": "125,605",
+                    "col_2": "",
+                    "col_3": "80,126",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Property and equipment, net",
+                    "col_1": "10,383",
+                    "col_2": "",
+                    "col_3": "6,283",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Operating lease assets",
+                    "col_1": "2,867",
+                    "col_2": "",
+                    "col_3": "1,793",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Goodwill",
+                    "col_1": "20,832",
+                    "col_2": "",
+                    "col_3": "5,188",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Intangible assets, net",
+                    "col_1": "3,306",
+                    "col_2": "",
+                    "col_3": "807",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Deferred income tax assets",
+                    "col_1": "13,258",
+                    "col_2": "",
+                    "col_3": "10,979",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Non-marketable equity securities",
+                    "col_1": "22,251",
+                    "col_2": "",
+                    "col_3": "3,387",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Other assets",
+                    "col_1": "8,301",
+                    "col_2": "",
+                    "col_3": "3,038",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Total assets",
+                    "col_1": "$",
+                    "col_2": "206,803",
+                    "col_3": "$",
+                    "col_4": "111,601"
+                },
+                {
+                    "Assets": "Liabilities and Shareholders' Equity",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Current liabilities:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Accounts payable",
+                    "col_1": "$",
+                    "col_2": "9,812",
+                    "col_3": "$",
+                    "col_4": "6,310"
+                },
+                {
+                    "Assets": "Accrued and other current liabilities",
+                    "col_1": "21,352",
+                    "col_2": "",
+                    "col_3": "11,737",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Short-term debt",
+                    "col_1": "999",
+                    "col_2": "",
+                    "col_3": "—",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Total current liabilities",
+                    "col_1": "32,163",
+                    "col_2": "",
+                    "col_3": "18,047",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Long-term debt",
+                    "col_1": "7,469",
+                    "col_2": "",
+                    "col_3": "8,463",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Long-term operating lease liabilities",
+                    "col_1": "2,572",
+                    "col_2": "",
+                    "col_3": "1,519",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Other long-term liabilities",
+                    "col_1": "7,306",
+                    "col_2": "",
+                    "col_3": "4,245",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Total liabilities",
+                    "col_1": "49,510",
+                    "col_2": "",
+                    "col_3": "32,274",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Commitments and contingencies - see Note 12",
+                    "col_1": "—",
+                    "col_2": "",
+                    "col_3": "—",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Shareholders’ equity:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Preferred stock, $0.001 par value; 2 shares authorized; none issued",
+                    "col_1": "—",
+                    "col_2": "",
+                    "col_3": "—",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Common stock, $0.001 par value; 80,000 shares authorized; 24,304 shares issued and outstanding as of January 25, 2026; 24,477 shares issued and outstanding as of January 26, 2025",
+                    "col_1": "24",
+                    "col_2": "",
+                    "col_3": "24",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Additional paid-in capital",
+                    "col_1": "10,118",
+                    "col_2": "",
+                    "col_3": "11,237",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Accumulated other comprehensive income",
+                    "col_1": "178",
+                    "col_2": "",
+                    "col_3": "28",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Retained earnings",
+                    "col_1": "146,973",
+                    "col_2": "",
+                    "col_3": "68,038",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Total shareholders' equity",
+                    "col_1": "157,293",
+                    "col_2": "",
+                    "col_3": "79,327",
+                    "col_4": ""
+                },
+                {
+                    "Assets": "Total liabilities and shareholders' equity",
+                    "col_1": "$",
+                    "col_2": "206,803",
+                    "col_3": "$",
+                    "col_4": "111,601"
+                }
+            ]
+        },
+        {
+            "table_id": "p73_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "(In millions, except per share data)": "Balances as of Jan 29, 2023",
+                    "col_1": "24,661",
+                    "col_2": "$",
+                    "col_3": "25",
+                    "col_4": "$",
+                    "col_5": "11,948",
+                    "col_6": "$",
+                    "col_7": "(43)",
+                    "col_8": "$",
+                    "col_9": "10,171",
+                    "col_10": "$",
+                    "col_11": "22,101"
+                },
+                {
+                    "(In millions, except per share data)": "Net income",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "29,760",
+                    "col_9": "",
+                    "col_10": "29,760",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Other comprehensive income",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "70",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "70",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Issuance of common stock",
+                    "col_1": "265",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "403",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "403",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Tax withholding related to common stock",
+                    "col_1": "(72)",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "(2,783)",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "(2,783)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Shares repurchased",
+                    "col_1": "(211)",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "(27)",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "(9,719)",
+                    "col_9": "",
+                    "col_10": "(9,746)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Cash dividends declared and paid ($0.016 per common share)",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "(395)",
+                    "col_9": "",
+                    "col_10": "(395)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Stock-based compensation",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "3,568",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "3,568",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Balances as of Jan 28, 2024",
+                    "col_1": "24,643",
+                    "col_2": "25",
+                    "col_3": "",
+                    "col_4": "13,109",
+                    "col_5": "",
+                    "col_6": "27",
+                    "col_7": "",
+                    "col_8": "29,817",
+                    "col_9": "",
+                    "col_10": "42,978",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Net income",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "72,880",
+                    "col_9": "",
+                    "col_10": "72,880",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Other comprehensive income",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "1",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "1",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Issuance of common stock",
+                    "col_1": "203",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "490",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "490",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Tax withholding related to common stock",
+                    "col_1": "(59)",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "(6,930)",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "(6,930)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Shares repurchased",
+                    "col_1": "(310)",
+                    "col_2": "(1)",
+                    "col_3": "",
+                    "col_4": "(189)",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "(33,825)",
+                    "col_9": "",
+                    "col_10": "(34,015)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Cash dividends declared and paid ($0.034 per common share)",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "(834)",
+                    "col_9": "",
+                    "col_10": "(834)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Stock-based compensation",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "4,757",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "4,757",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Balances as of Jan 26, 2025",
+                    "col_1": "24,477",
+                    "col_2": "24",
+                    "col_3": "",
+                    "col_4": "11,237",
+                    "col_5": "",
+                    "col_6": "28",
+                    "col_7": "",
+                    "col_8": "68,038",
+                    "col_9": "",
+                    "col_10": "79,327",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Net income",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "120,067",
+                    "col_9": "",
+                    "col_10": "120,067",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Other comprehensive income",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "150",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "150",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Issuance of common stock",
+                    "col_1": "160",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "644",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "644",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Tax withholding related to common stock",
+                    "col_1": "(51)",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "(7,948)",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "(7,948)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Shares repurchased",
+                    "col_1": "(282)",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "(230)",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "(40,158)",
+                    "col_9": "",
+                    "col_10": "(40,388)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Cash dividends declared and paid ($0.04 per common share)",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "—",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "(974)",
+                    "col_9": "",
+                    "col_10": "(974)",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Fair value of partially vested equity awards assumed in connection with acquisitions",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "28",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "28",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Stock-based compensation",
+                    "col_1": "—",
+                    "col_2": "—",
+                    "col_3": "",
+                    "col_4": "6,387",
+                    "col_5": "",
+                    "col_6": "—",
+                    "col_7": "",
+                    "col_8": "—",
+                    "col_9": "",
+                    "col_10": "6,387",
+                    "col_11": ""
+                },
+                {
+                    "(In millions, except per share data)": "Balances as of Jan 25, 2026",
+                    "col_1": "24,304",
+                    "col_2": "$",
+                    "col_3": "24",
+                    "col_4": "$",
+                    "col_5": "10,118",
+                    "col_6": "$",
+                    "col_7": "178",
+                    "col_8": "$",
+                    "col_9": "146,973",
+                    "col_10": "$",
+                    "col_11": "157,293"
+                }
+            ]
+        },
+        {
+            "table_id": "p74_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Cash flows from operating activities:": "Net income",
+                    "col_1": "$",
+                    "col_2": "120,067",
+                    "col_3": "$",
+                    "col_4": "72,880",
+                    "col_5": "$",
+                    "col_6": "29,760"
+                },
+                {
+                    "Cash flows from operating activities:": "Adjustments to reconcile net income to net cash provided by operating activities:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Stock-based compensation expense",
+                    "col_1": "6,386",
+                    "col_2": "",
+                    "col_3": "4,737",
+                    "col_4": "",
+                    "col_5": "3,549",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Depreciation and amortization",
+                    "col_1": "2,843",
+                    "col_2": "",
+                    "col_3": "1,864",
+                    "col_4": "",
+                    "col_5": "1,508",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Gains on non-marketable equity securities and publicly-held equity securities, net",
+                    "col_1": "(8,918)",
+                    "col_2": "",
+                    "col_3": "(1,030)",
+                    "col_4": "",
+                    "col_5": "(238)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Deferred income taxes",
+                    "col_1": "(1,424)",
+                    "col_2": "",
+                    "col_3": "(4,477)",
+                    "col_4": "",
+                    "col_5": "(2,489)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Other",
+                    "col_1": "(287)",
+                    "col_2": "",
+                    "col_3": "(502)",
+                    "col_4": "",
+                    "col_5": "(278)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Changes in operating assets and liabilities, net of acquisitions:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Accounts receivable",
+                    "col_1": "(15,399)",
+                    "col_2": "",
+                    "col_3": "(13,063)",
+                    "col_4": "",
+                    "col_5": "(6,172)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Inventories",
+                    "col_1": "(11,324)",
+                    "col_2": "",
+                    "col_3": "(4,781)",
+                    "col_4": "",
+                    "col_5": "(98)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Prepaid expenses and other assets",
+                    "col_1": "577",
+                    "col_2": "",
+                    "col_3": "(395)",
+                    "col_4": "",
+                    "col_5": "(1,522)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Accounts payable",
+                    "col_1": "3,096",
+                    "col_2": "",
+                    "col_3": "3,357",
+                    "col_4": "",
+                    "col_5": "1,531",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Accrued and other current liabilities",
+                    "col_1": "5,257",
+                    "col_2": "",
+                    "col_3": "4,278",
+                    "col_4": "",
+                    "col_5": "2,025",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Other long-term liabilities",
+                    "col_1": "1,844",
+                    "col_2": "",
+                    "col_3": "1,221",
+                    "col_4": "",
+                    "col_5": "514",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Net cash provided by operating activities",
+                    "col_1": "102,718",
+                    "col_2": "",
+                    "col_3": "64,089",
+                    "col_4": "",
+                    "col_5": "28,090",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Cash flows from investing activities:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Proceeds from sales of marketable securities",
+                    "col_1": "15,157",
+                    "col_2": "",
+                    "col_3": "495",
+                    "col_4": "",
+                    "col_5": "50",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Proceeds from maturities of marketable securities",
+                    "col_1": "11,226",
+                    "col_2": "",
+                    "col_3": "11,195",
+                    "col_4": "",
+                    "col_5": "9,732",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Proceeds from sales of non-marketable equity securities",
+                    "col_1": "84",
+                    "col_2": "",
+                    "col_3": "171",
+                    "col_4": "",
+                    "col_5": "1",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Purchases of marketable securities",
+                    "col_1": "(40,616)",
+                    "col_2": "",
+                    "col_3": "(26,575)",
+                    "col_4": "",
+                    "col_5": "(18,211)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Purchases of non-marketable equity securities",
+                    "col_1": "(17,502)",
+                    "col_2": "",
+                    "col_3": "(1,486)",
+                    "col_4": "",
+                    "col_5": "(862)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Groq, Inc.",
+                    "col_1": "(13,000)",
+                    "col_2": "",
+                    "col_3": "—",
+                    "col_4": "",
+                    "col_5": "—",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Purchases related to property and equipment and intangible assets",
+                    "col_1": "(6,042)",
+                    "col_2": "",
+                    "col_3": "(3,236)",
+                    "col_4": "",
+                    "col_5": "(1,069)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Acquisitions, net of cash acquired",
+                    "col_1": "(1,535)",
+                    "col_2": "",
+                    "col_3": "(1,007)",
+                    "col_4": "",
+                    "col_5": "(83)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Other",
+                    "col_1": "—",
+                    "col_2": "",
+                    "col_3": "22",
+                    "col_4": "",
+                    "col_5": "(124)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Net cash used in investing activities",
+                    "col_1": "(52,228)",
+                    "col_2": "",
+                    "col_3": "(20,421)",
+                    "col_4": "",
+                    "col_5": "(10,566)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Cash flows from financing activities:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Proceeds related to employee stock plans",
+                    "col_1": "644",
+                    "col_2": "",
+                    "col_3": "490",
+                    "col_4": "",
+                    "col_5": "403",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Payments related to repurchases of common stock",
+                    "col_1": "(40,086)",
+                    "col_2": "",
+                    "col_3": "(33,706)",
+                    "col_4": "",
+                    "col_5": "(9,533)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Payments related to employee stock plan taxes",
+                    "col_1": "(7,948)",
+                    "col_2": "",
+                    "col_3": "(6,930)",
+                    "col_4": "",
+                    "col_5": "(2,783)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Dividends paid",
+                    "col_1": "(974)",
+                    "col_2": "",
+                    "col_3": "(834)",
+                    "col_4": "",
+                    "col_5": "(395)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Principal payments on property and equipment and intangible assets",
+                    "col_1": "(101)",
+                    "col_2": "",
+                    "col_3": "(129)",
+                    "col_4": "",
+                    "col_5": "(74)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Repayment of debt",
+                    "col_1": "—",
+                    "col_2": "",
+                    "col_3": "(1,250)",
+                    "col_4": "",
+                    "col_5": "(1,250)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Other",
+                    "col_1": "(9)",
+                    "col_2": "",
+                    "col_3": "—",
+                    "col_4": "",
+                    "col_5": "(1)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Net cash used in financing activities",
+                    "col_1": "(48,474)",
+                    "col_2": "",
+                    "col_3": "(42,359)",
+                    "col_4": "",
+                    "col_5": "(13,633)",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Change in cash and cash equivalents",
+                    "col_1": "2,016",
+                    "col_2": "",
+                    "col_3": "1,309",
+                    "col_4": "",
+                    "col_5": "3,891",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Cash and cash equivalents at beginning of period",
+                    "col_1": "8,589",
+                    "col_2": "",
+                    "col_3": "7,280",
+                    "col_4": "",
+                    "col_5": "3,389",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Cash and cash equivalents at end of period",
+                    "col_1": "$",
+                    "col_2": "10,605",
+                    "col_3": "$",
+                    "col_4": "8,589",
+                    "col_5": "$",
+                    "col_6": "7,280"
+                },
+                {
+                    "Cash flows from operating activities:": "Supplemental disclosures of cash flow information:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": ""
+                },
+                {
+                    "Cash flows from operating activities:": "Cash paid for income taxes, net",
+                    "col_1": "$",
+                    "col_2": "20,288",
+                    "col_3": "$",
+                    "col_4": "15,118",
+                    "col_5": "$",
+                    "col_6": "6,549"
+                }
+            ]
+        },
+        {
+            "table_id": "p83_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "141": "",
+                    "178": "",
+                    "261": "",
+                    "Cost of revenue": "Research and development",
+                    "$": "2,532"
+                },
+                {
+                    "141": "",
+                    "178": "",
+                    "261": "",
+                    "Cost of revenue": "Sales, general and administrative",
+                    "$": "876"
+                },
+                {
+                    "141": "3,549",
+                    "178": "4,737",
+                    "261": "6,386",
+                    "Cost of revenue": "Total",
+                    "$": "$"
+                }
+            ]
+        },
+        {
+            "table_id": "p83_t1",
+            "type": "Generic",
+            "data": [
+                {
+                    "RSUs, PSUs and Market-based PSUs": "Awards granted",
+                    "col_1": "70",
+                    "col_2": "",
+                    "col_3": "89",
+                    "col_4": "",
+                    "col_5": "140",
+                    "col_6": ""
+                },
+                {
+                    "RSUs, PSUs and Market-based PSUs": "Estimated total grant-date fair value",
+                    "col_1": "$",
+                    "col_2": "9,389",
+                    "col_3": "$",
+                    "col_4": "7,834",
+                    "col_5": "$",
+                    "col_6": "5,316"
+                },
+                {
+                    "RSUs, PSUs and Market-based PSUs": "Weighted average grant-date fair value per share",
+                    "col_1": "$",
+                    "col_2": "133.97",
+                    "col_3": "$",
+                    "col_4": "87.99",
+                    "col_5": "$",
+                    "col_6": "37.41"
+                }
+            ]
+        },
+        {
+            "table_id": "p83_t2",
+            "type": "Generic",
+            "data": [
+                {
+                    "13": "$",
+                    "30": "$",
+                    "Shares purchased": "Weighted average price per share",
+                    "col_2": "49.13",
+                    "col_4": "17.74",
+                    "col_6": "15.81"
+                },
+                {
+                    "13": "$",
+                    "30": "$",
+                    "Shares purchased": "Weighted average grant-date fair value per share",
+                    "col_2": "20.75",
+                    "col_4": "8.61",
+                    "col_6": "6.99"
+                }
+            ]
+        },
+        {
+            "table_id": "p84_t0",
+            "type": "RiskMatrix",
+            "data": [
+                {
+                    "Weighted average expected life (in years)": "Risk-free interest rate",
+                    "0.1-2.0": "3.9%-5.5%"
+                },
+                {
+                    "Weighted average expected life (in years)": "Volatility",
+                    "0.1-2.0": "31%-67%"
+                },
+                {
+                    "Weighted average expected life (in years)": "Dividend yield",
+                    "0.1-2.0": "0.06%"
+                }
+            ]
+        },
+        {
+            "table_id": "p85_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "col_0": "Balance as of Jan 26, 2025",
+                    "(In millions, except per share data)": "274",
+                    "col_2": "$",
+                    "col_3": "44.75"
+                },
+                {
+                    "col_0": "Granted",
+                    "(In millions, except per share data)": "70",
+                    "col_2": "$",
+                    "col_3": "133.97"
+                },
+                {
+                    "col_0": "Vested",
+                    "(In millions, except per share data)": "(146)",
+                    "col_2": "$",
+                    "col_3": "39.14"
+                },
+                {
+                    "col_0": "Canceled and forfeited",
+                    "(In millions, except per share data)": "(9)",
+                    "col_2": "$",
+                    "col_3": "59.29"
+                },
+                {
+                    "col_0": "Balance as of Jan 25, 2026",
+                    "(In millions, except per share data)": "189",
+                    "col_2": "$",
+                    "col_3": "81.51"
+                },
+                {
+                    "col_0": "Vested and expected to vest after Jan 25, 2026",
+                    "(In millions, except per share data)": "188",
+                    "col_2": "$",
+                    "col_3": "81.15"
+                }
+            ]
+        },
+        {
+            "table_id": "p85_t1",
+            "type": "Financial",
+            "data": [
+                {
+                    "Numerator:": "Net income",
+                    "col_1": "$",
+                    "col_2": "120,067",
+                    "col_3": "$",
+                    "col_4": "72,880",
+                    "col_5": "$",
+                    "col_6": "29,760"
+                },
+                {
+                    "Numerator:": "Denominator:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": ""
+                },
+                {
+                    "Numerator:": "Basic weighted average shares",
+                    "col_1": "24,359",
+                    "col_2": "",
+                    "col_3": "24,555",
+                    "col_4": "",
+                    "col_5": "24,690",
+                    "col_6": ""
+                },
+                {
+                    "Numerator:": "Dilutive impact of outstanding equity awards",
+                    "col_1": "155",
+                    "col_2": "",
+                    "col_3": "249",
+                    "col_4": "",
+                    "col_5": "250",
+                    "col_6": ""
+                },
+                {
+                    "Numerator:": "Diluted weighted average shares",
+                    "col_1": "24,514",
+                    "col_2": "",
+                    "col_3": "24,804",
+                    "col_4": "",
+                    "col_5": "24,940",
+                    "col_6": ""
+                },
+                {
+                    "Numerator:": "Net income per share:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": ""
+                },
+                {
+                    "Numerator:": "Basic (1)",
+                    "col_1": "$",
+                    "col_2": "4.93",
+                    "col_3": "$",
+                    "col_4": "2.97",
+                    "col_5": "$",
+                    "col_6": "1.21"
+                },
+                {
+                    "Numerator:": "Diluted (2)",
+                    "col_1": "$",
+                    "col_2": "4.90",
+                    "col_3": "$",
+                    "col_4": "2.94",
+                    "col_5": "$",
+                    "col_6": "1.19"
+                },
+                {
+                    "Numerator:": "Anti-dilutive equity awards excluded from diluted net income per share",
+                    "col_1": "41",
+                    "col_2": "",
+                    "col_3": "51",
+                    "col_4": "",
+                    "col_5": "150",
+                    "col_6": ""
+                }
+            ]
+        },
+        {
+            "table_id": "p86_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "636": "",
+                    "Acquisition-related intangible assets": "Patents and licensed technology",
+                    "$": "171",
+                    "5,656": "",
+                    "(2,580)": "",
+                    "3,076": "",
+                    "col_7": "",
+                    "2,900": "",
+                    "(2,264)": ""
+                },
+                {
+                    "636": "807",
+                    "Acquisition-related intangible assets": "Total intangible assets",
+                    "$": "$",
+                    "5,656": "6,184",
+                    "(2,580)": "(2,878)",
+                    "3,076": "3,306",
+                    "col_7": "",
+                    "2,900": "3,349",
+                    "(2,264)": "(2,542)"
+                }
+            ]
+        },
+        {
+            "table_id": "p86_t1",
+            "type": "Generic",
+            "data": [
+                {
+                    "Fiscal Year:": "2027",
+                    "col_1": "$",
+                    "col_2": "923"
+                },
+                {
+                    "Fiscal Year:": "2028",
+                    "col_1": "729",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2029",
+                    "col_1": "592",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2030",
+                    "col_1": "511",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2031",
+                    "col_1": "468",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2032 and thereafter",
+                    "col_1": "83",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "Total",
+                    "col_1": "$",
+                    "col_2": "3,306"
+                }
+            ]
+        },
+        {
+            "table_id": "p87_t0",
+            "type": "Transactional",
+            "data": [
+                {
+                    "77": "",
+                    "Debt securities issued by the U.S. Treasury": "Corporate debt securities",
+                    "Level 2": "Level 2",
+                    "$": "—",
+                    "21,635": "",
+                    "(3)": "",
+                    "21,709": "",
+                    "—": ""
+                },
+                {
+                    "77": "",
+                    "Debt securities issued by the U.S. Treasury": "Debt securities issued by U.S. government agencies",
+                    "Level 2": "Level 2",
+                    "$": "—",
+                    "21,635": "",
+                    "(3)": "",
+                    "21,709": "",
+                    "—": ""
+                },
+                {
+                    "77": "",
+                    "Debt securities issued by the U.S. Treasury": "Certificates of deposit",
+                    "Level 2": "Level 2",
+                    "$": "—",
+                    "21,635": "",
+                    "(3)": "",
+                    "21,709": "",
+                    "—": ""
+                },
+                {
+                    "77": "",
+                    "Debt securities issued by the U.S. Treasury": "Foreign government bonds",
+                    "Level 2": "Level 2",
+                    "$": "—",
+                    "21,635": "",
+                    "(3)": "",
+                    "21,709": "",
+                    "—": ""
+                },
+                {
+                    "77": "",
+                    "Debt securities issued by the U.S. Treasury": "Money market funds",
+                    "Level 2": "Level 1",
+                    "$": "—",
+                    "21,635": "",
+                    "(3)": "",
+                    "21,709": "",
+                    "—": ""
+                },
+                {
+                    "77": "",
+                    "Debt securities issued by the U.S. Treasury": "Publicly-held equity securities (1) (2)",
+                    "Level 2": "Level 1",
+                    "$": "4,840",
+                    "21,635": "",
+                    "(3)": "",
+                    "21,709": "",
+                    "—": ""
+                },
+                {
+                    "77": "174",
+                    "Debt securities issued by the U.S. Treasury": "Total",
+                    "Level 2": "",
+                    "$": "$",
+                    "21,635": "47,182",
+                    "(3)": "(6)",
+                    "21,709": "51,951",
+                    "—": "4,840"
+                }
+            ]
+        },
+        {
+            "table_id": "p88_t0",
+            "type": "Transactional",
+            "data": [
+                {
+                    "51": "",
+                    "Corporate debt securities": "Debt securities issued by the U.S. Treasury",
+                    "Level 2": "Level 2",
+                    "$": "14,968",
+                    "18,504": "",
+                    "(29)": "",
+                    "18,526": "",
+                    "2,071": "",
+                    "16,455": ""
+                },
+                {
+                    "51": "",
+                    "Corporate debt securities": "Debt securities issued by U.S. government agencies",
+                    "Level 2": "Level 2",
+                    "$": "2,777",
+                    "18,504": "",
+                    "(29)": "",
+                    "18,526": "",
+                    "2,071": "",
+                    "16,455": ""
+                },
+                {
+                    "51": "",
+                    "Corporate debt securities": "Foreign government bonds",
+                    "Level 2": "Level 2",
+                    "$": "40",
+                    "18,504": "",
+                    "(29)": "",
+                    "18,526": "",
+                    "2,071": "",
+                    "16,455": ""
+                },
+                {
+                    "51": "",
+                    "Corporate debt securities": "Certificates of deposit",
+                    "Level 2": "Level 2",
+                    "$": "—",
+                    "18,504": "",
+                    "(29)": "",
+                    "18,526": "",
+                    "2,071": "",
+                    "16,455": ""
+                },
+                {
+                    "51": "",
+                    "Corporate debt securities": "Money market funds",
+                    "Level 2": "Level 1",
+                    "$": "—",
+                    "18,504": "",
+                    "(29)": "",
+                    "18,526": "",
+                    "2,071": "",
+                    "16,455": ""
+                },
+                {
+                    "51": "",
+                    "Corporate debt securities": "Publicly-held equity securities",
+                    "Level 2": "Level 1",
+                    "$": "381",
+                    "18,504": "",
+                    "(29)": "",
+                    "18,526": "",
+                    "2,071": "",
+                    "16,455": ""
+                },
+                {
+                    "51": "100",
+                    "Corporate debt securities": "Total",
+                    "Level 2": "",
+                    "$": "$",
+                    "18,504": "42,062",
+                    "(29)": "(56)",
+                    "18,526": "42,487",
+                    "2,071": "7,866",
+                    "16,455": "34,621"
+                }
+            ]
+        },
+        {
+            "table_id": "p88_t1",
+            "type": "Transactional",
+            "data": [
+                {
+                    "Debt securities issued by the U.S. Treasury": "Corporate debt securities",
+                    "$": "5,291",
+                    "10,666": "",
+                    "(3)": "",
+                    "col_5": "",
+                    "6,315": "",
+                    "$ (22)": "(29)"
+                },
+                {
+                    "Debt securities issued by the U.S. Treasury": "Debt securities issued by U.S. government agencies",
+                    "$": "816",
+                    "10,666": "",
+                    "(3)": "",
+                    "col_5": "",
+                    "6,315": "",
+                    "$ (22)": "(5)"
+                },
+                {
+                    "Debt securities issued by the U.S. Treasury": "Total",
+                    "$": "$",
+                    "10,666": "13,132",
+                    "(3)": "(6)",
+                    "col_5": "",
+                    "6,315": "12,422",
+                    "$ (22)": "$ (56)"
+                }
+            ]
+        },
+        {
+            "table_id": "p88_t2",
+            "type": "Generic",
+            "data": [
+                {
+                    "Less than one year": "Due in 1 - 5 years",
+                    "$ 20,427": "19,093"
+                },
+                {
+                    "Less than one year": "Total",
+                    "$ 20,427": "$ 39,520"
+                }
+            ]
+        },
+        {
+            "table_id": "p89_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "Balance at beginning of period": "Adjustments related to non-marketable equity securities:",
+                    "$": "",
+                    "3,387": "",
+                    "1,321": ""
+                },
+                {
+                    "Balance at beginning of period": "Net additions",
+                    "$": "1,309",
+                    "3,387": "",
+                    "1,321": ""
+                },
+                {
+                    "Balance at beginning of period": "Unrealized gains",
+                    "$": "816",
+                    "3,387": "",
+                    "1,321": ""
+                },
+                {
+                    "Balance at beginning of period": "Reclassification (1)",
+                    "$": "—",
+                    "3,387": "",
+                    "1,321": ""
+                },
+                {
+                    "Balance at beginning of period": "Impairments and unrealized losses",
+                    "$": "(59)",
+                    "3,387": "",
+                    "1,321": ""
+                },
+                {
+                    "Balance at beginning of period": "Balance at end of period",
+                    "$": "$",
+                    "3,387": "22,251",
+                    "1,321": "3,387"
+                }
+            ]
+        },
+        {
+            "table_id": "p89_t1",
+            "type": "Generic",
+            "data": [
+                {
+                    "Raw materials": "Work in process",
+                    "$": "3,399",
+                    "3,807": "",
+                    "col_3": "",
+                    "3,408": ""
+                },
+                {
+                    "Raw materials": "Finished goods",
+                    "$": "3,273",
+                    "3,807": "",
+                    "col_3": "",
+                    "3,408": ""
+                },
+                {
+                    "Raw materials": "Total inventories (1)",
+                    "$": "$",
+                    "3,807": "21,403",
+                    "col_3": "",
+                    "3,408": "10,080"
+                }
+            ]
+        },
+        {
+            "table_id": "p89_t2",
+            "type": "Generic",
+            "data": [
+                {
+                    "511": "",
+                    "777": "",
+                    "Land": "Buildings, leasehold improvements, and furniture",
+                    "$": "2,076",
+                    "col_3": "",
+                    "col_6": "",
+                    "(A)": "(B)"
+                },
+                {
+                    "511": "",
+                    "777": "",
+                    "Land": "Equipment, compute hardware, and software",
+                    "$": "7,568",
+                    "col_3": "",
+                    "col_6": "",
+                    "(A)": "2-7"
+                },
+                {
+                    "511": "",
+                    "777": "",
+                    "Land": "Construction in process",
+                    "$": "529",
+                    "col_3": "",
+                    "col_6": "",
+                    "(A)": "(C)"
+                },
+                {
+                    "511": "",
+                    "777": "",
+                    "Land": "Total property and equipment, gross",
+                    "$": "10,684",
+                    "col_3": "",
+                    "col_6": "",
+                    "(A)": ""
+                },
+                {
+                    "511": "",
+                    "777": "",
+                    "Land": "Accumulated depreciation and amortization",
+                    "$": "(4,401)",
+                    "col_3": "",
+                    "col_6": "",
+                    "(A)": ""
+                },
+                {
+                    "511": "6,283",
+                    "777": "10,383",
+                    "Land": "Total property and equipment, net",
+                    "$": "$",
+                    "col_3": "",
+                    "col_6": "",
+                    "(A)": ""
+                }
+            ]
+        },
+        {
+            "table_id": "p91_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Customer program accruals": "Accrued purchase consideration",
+                    "$": "9",
+                    "5,318": "",
+                    "col_3": "",
+                    "4,880": ""
+                },
+                {
+                    "Customer program accruals": "Product warranty",
+                    "$": "1,290",
+                    "5,318": "",
+                    "col_3": "",
+                    "4,880": ""
+                },
+                {
+                    "Customer program accruals": "Excess inventory purchase obligations (1)",
+                    "$": "2,095",
+                    "5,318": "",
+                    "col_3": "",
+                    "4,880": ""
+                },
+                {
+                    "Customer program accruals": "Taxes payable",
+                    "$": "881",
+                    "5,318": "",
+                    "col_3": "",
+                    "4,880": ""
+                },
+                {
+                    "Customer program accruals": "Deferred revenue (2)",
+                    "$": "837",
+                    "5,318": "",
+                    "col_3": "",
+                    "4,880": ""
+                },
+                {
+                    "Customer program accruals": "Accrued payroll and related expenses",
+                    "$": "848",
+                    "5,318": "",
+                    "col_3": "",
+                    "4,880": ""
+                },
+                {
+                    "Customer program accruals": "Other",
+                    "$": "897",
+                    "5,318": "",
+                    "col_3": "",
+                    "4,880": ""
+                },
+                {
+                    "Customer program accruals": "Total accrued and other current liabilities",
+                    "$": "$",
+                    "5,318": "21,352",
+                    "col_3": "",
+                    "4,880": "11,737"
+                }
+            ]
+        },
+        {
+            "table_id": "p91_t1",
+            "type": "Financial",
+            "data": [
+                {
+                    "Income tax payable (1)": "Deferred income tax",
+                    "$": "886",
+                    "3,958": "",
+                    "col_3": "",
+                    "2,188": ""
+                },
+                {
+                    "Income tax payable (1)": "Deferred revenue (2)",
+                    "$": "976",
+                    "3,958": "",
+                    "col_3": "",
+                    "2,188": ""
+                },
+                {
+                    "Income tax payable (1)": "Other",
+                    "$": "195",
+                    "3,958": "",
+                    "col_3": "",
+                    "2,188": ""
+                },
+                {
+                    "Income tax payable (1)": "Total other long-term liabilities",
+                    "$": "$",
+                    "3,958": "7,306",
+                    "col_3": "",
+                    "2,188": "4,245"
+                }
+            ]
+        },
+        {
+            "table_id": "p91_t2",
+            "type": "Financial",
+            "data": [
+                {
+                    "Balance at beginning of period": "Deferred revenue additions (1)",
+                    "$": "5,083",
+                    "1,813": "",
+                    "col_3": "",
+                    "1,337": ""
+                },
+                {
+                    "Balance at beginning of period": "Revenue recognized (2)",
+                    "$": "(4,607)",
+                    "1,813": "",
+                    "col_3": "",
+                    "1,337": ""
+                },
+                {
+                    "Balance at beginning of period": "Balance at end of period",
+                    "$": "$",
+                    "1,813": "2,572",
+                    "col_3": "",
+                    "1,337": "1,813"
+                }
+            ]
+        },
+        {
+            "table_id": "p93_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "Designated as accounting hedges": "Not designated as accounting hedges",
+                    "$": "$",
+                    "1,765": "2,332",
+                    "col_3": "",
+                    "1,424": "1,297"
+                }
+            ]
+        },
+        {
+            "table_id": "p94_t0",
+            "type": "Transactional",
+            "data": [
+                {
+                    "3.20% Notes Due 2026": "1.55% Notes Due 2028",
+                    "col_1": "",
+                    "0.6": "2.4",
+                    "col_3": "",
+                    "3.31%": "1.64%",
+                    "col_5": "",
+                    "1,000": "1,250",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "2.85% Notes Due 2030",
+                    "col_1": "",
+                    "0.6": "4.2",
+                    "col_3": "",
+                    "3.31%": "2.93%",
+                    "col_5": "",
+                    "1,000": "1,500",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "2.00% Notes Due 2031",
+                    "col_1": "",
+                    "0.6": "5.4",
+                    "col_3": "",
+                    "3.31%": "2.09%",
+                    "col_5": "",
+                    "1,000": "1,250",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "3.50% Notes Due 2040",
+                    "col_1": "",
+                    "0.6": "14.2",
+                    "col_3": "",
+                    "3.31%": "3.54%",
+                    "col_5": "",
+                    "1,000": "1,000",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "3.50% Notes Due 2050",
+                    "col_1": "",
+                    "0.6": "24.2",
+                    "col_3": "",
+                    "3.31%": "3.54%",
+                    "col_5": "",
+                    "1,000": "2,000",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "3.70% Notes Due 2060",
+                    "col_1": "",
+                    "0.6": "34.2",
+                    "col_3": "",
+                    "3.31%": "3.73%",
+                    "col_5": "",
+                    "1,000": "500",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "Unamortized debt discount and issuance costs",
+                    "col_1": "",
+                    "0.6": "",
+                    "col_3": "",
+                    "3.31%": "",
+                    "col_5": "",
+                    "1,000": "(37)",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "Net carrying amount",
+                    "col_1": "",
+                    "0.6": "",
+                    "col_3": "",
+                    "3.31%": "",
+                    "col_5": "",
+                    "1,000": "8,463",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "Less short-term portion",
+                    "col_1": "",
+                    "0.6": "",
+                    "col_3": "",
+                    "3.31%": "",
+                    "col_5": "",
+                    "1,000": "—",
+                    "col_7": "",
+                    "col_8": "",
+                    "col_10": ""
+                },
+                {
+                    "3.20% Notes Due 2026": "Total long-term portion",
+                    "col_1": "",
+                    "0.6": "",
+                    "col_3": "",
+                    "3.31%": "",
+                    "col_5": "",
+                    "1,000": "$",
+                    "col_7": "7,469",
+                    "col_8": "",
+                    "col_10": "8,463"
+                }
+            ]
+        },
+        {
+            "table_id": "p95_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "Year Ended": "Jan 25, 2026",
+                    "col_1": "Jan 26, 2025",
+                    "col_2": "Jan 28, 2024"
+                }
+            ]
+        },
+        {
+            "table_id": "p95_t1",
+            "type": "Generic",
+            "data": [
+                {
+                    "82": "",
+                    "306": "",
+                    "Balance at beginning of period": "Additions",
+                    "$": "278",
+                    "1,290": ""
+                },
+                {
+                    "82": "",
+                    "306": "",
+                    "Balance at beginning of period": "Utilization",
+                    "$": "(54)",
+                    "1,290": ""
+                },
+                {
+                    "82": "306",
+                    "306": "1,290",
+                    "Balance at beginning of period": "Balance at end of period",
+                    "$": "$",
+                    "1,290": "2,807"
+                }
+            ]
+        },
+        {
+            "table_id": "p97_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Federal": "State",
+                    "$": "335",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "Foreign",
+                    "$": "502",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "Total current",
+                    "$": "6,547",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "Deferred income taxes:",
+                    "$": "",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "Federal",
+                    "$": "(2,499)",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "State",
+                    "$": "(206)",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "Foreign",
+                    "$": "216",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "Total deferred",
+                    "$": "(2,489)",
+                    "19,039": "",
+                    "14,032": "",
+                    "5,710": ""
+                },
+                {
+                    "Federal": "Income tax expense",
+                    "$": "$",
+                    "19,039": "21,383",
+                    "14,032": "11,146",
+                    "5,710": "4,058"
+                }
+            ]
+        },
+        {
+            "table_id": "p98_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "U.S.": "Foreign",
+                    "$": "4,323",
+                    "123,181": "",
+                    "77,456": "",
+                    "29,495": ""
+                },
+                {
+                    "U.S.": "Income before income tax",
+                    "$": "$",
+                    "123,181": "141,450",
+                    "77,456": "84,026",
+                    "29,495": "33,818"
+                }
+            ]
+        },
+        {
+            "table_id": "p98_t1",
+            "type": "Financial",
+            "data": [
+                {
+                    "US Federal Statutory Tax Rate": "State and Local Income Taxes, Net of Federal Income Tax Effect (1)",
+                    "$ 29,704": "258",
+                    "21.0": "0.2",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Foreign tax effects",
+                    "$ 29,704": "",
+                    "21.0": "",
+                    "%": ""
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Israel",
+                    "$ 29,704": "",
+                    "21.0": "",
+                    "%": ""
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Reduced statutory tax rate on qualifying income",
+                    "$ 29,704": "(3,064)",
+                    "21.0": "(2.2)",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Other",
+                    "$ 29,704": "1,606",
+                    "21.0": "1.2",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Other foreign jurisdictions",
+                    "$ 29,704": "741",
+                    "21.0": "0.5",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Effect of cross-border tax laws",
+                    "$ 29,704": "",
+                    "21.0": "",
+                    "%": ""
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Foreign-derived deduction eligible income",
+                    "$ 29,704": "(4,208)",
+                    "21.0": "(3.0)",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Other",
+                    "$ 29,704": "(142)",
+                    "21.0": "(0.1)",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Tax credits",
+                    "$ 29,704": "(1,933)",
+                    "21.0": "(1.4)",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Nontaxable or nondeductible items",
+                    "$ 29,704": "",
+                    "21.0": "",
+                    "%": ""
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Stock-based compensation",
+                    "$ 29,704": "(1,475)",
+                    "21.0": "(1.0)",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Other",
+                    "$ 29,704": "29",
+                    "21.0": "—",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Other (2)",
+                    "$ 29,704": "(133)",
+                    "21.0": "(0.1)",
+                    "%": "%"
+                },
+                {
+                    "US Federal Statutory Tax Rate": "Income tax expense",
+                    "$ 29,704": "$ 21,383",
+                    "21.0": "15.1",
+                    "%": "%"
+                }
+            ]
+        },
+        {
+            "table_id": "p99_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Tax expense computed at federal statutory rate": "Expense (benefit) resulting from:",
+                    "$": "",
+                    "17,645": "",
+                    "21.0": "",
+                    "%": "",
+                    "7,102": ""
+                },
+                {
+                    "Tax expense computed at federal statutory rate": "State income taxes, net of federal tax effect",
+                    "$": "120",
+                    "17,645": "",
+                    "21.0": "0.4",
+                    "%": "%",
+                    "7,102": ""
+                },
+                {
+                    "Tax expense computed at federal statutory rate": "Foreign-derived deduction eligible income",
+                    "$": "(1,408)",
+                    "17,645": "",
+                    "21.0": "(4.2)",
+                    "%": "%",
+                    "7,102": ""
+                },
+                {
+                    "Tax expense computed at federal statutory rate": "Stock-based compensation",
+                    "$": "(741)",
+                    "17,645": "",
+                    "21.0": "(2.2)",
+                    "%": "%",
+                    "7,102": ""
+                },
+                {
+                    "Tax expense computed at federal statutory rate": "U.S. federal research and development tax credit",
+                    "$": "(431)",
+                    "17,645": "",
+                    "21.0": "(1.3)",
+                    "%": "%",
+                    "7,102": ""
+                },
+                {
+                    "Tax expense computed at federal statutory rate": "Foreign tax rate differential",
+                    "$": "(467)",
+                    "17,645": "",
+                    "21.0": "(1.4)",
+                    "%": "%",
+                    "7,102": ""
+                },
+                {
+                    "Tax expense computed at federal statutory rate": "Other",
+                    "$": "(117)",
+                    "17,645": "",
+                    "21.0": "(0.3)",
+                    "%": "%",
+                    "7,102": ""
+                },
+                {
+                    "Tax expense computed at federal statutory rate": "Income tax expense",
+                    "$": "$",
+                    "17,645": "11,146",
+                    "21.0": "12.0",
+                    "%": "%",
+                    "7,102": "4,058"
+                }
+            ]
+        },
+        {
+            "table_id": "p99_t1",
+            "type": "Financial",
+            "data": [
+                {
+                    "Federal": "State",
+                    "$ 16,755": ""
+                },
+                {
+                    "Federal": "California",
+                    "$ 16,755": "1,049"
+                },
+                {
+                    "Federal": "Other",
+                    "$ 16,755": "1,041"
+                },
+                {
+                    "Federal": "Foreign",
+                    "$ 16,755": ""
+                },
+                {
+                    "Federal": "Israel",
+                    "$ 16,755": "1,287"
+                },
+                {
+                    "Federal": "Other",
+                    "$ 16,755": "156"
+                },
+                {
+                    "Federal": "Total income taxes paid, net of refunds",
+                    "$ 16,755": "$ 20,288"
+                }
+            ]
+        },
+        {
+            "table_id": "p100_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Deferred tax assets:": "Capitalized research and development expenditure",
+                    "col_1": "$",
+                    "col_2": "5,436",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "6,256"
+                },
+                {
+                    "Deferred tax assets:": "Net controlled foreign corporation tested income deferred tax assets",
+                    "col_1": "5,389",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "2,820",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Accruals and reserves, not currently deductible for tax purposes",
+                    "col_1": "3,644",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "2,058",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Research and other tax credit carryforwards",
+                    "col_1": "718",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "759",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Operating lease liabilities",
+                    "col_1": "554",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "299",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Net operating loss and capital loss carryforwards",
+                    "col_1": "443",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "456",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Other deferred tax assets",
+                    "col_1": "679",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "566",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Gross deferred tax assets",
+                    "col_1": "16,863",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "13,214",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Less valuation allowance",
+                    "col_1": "(768)",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "(1,610)",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Total deferred tax assets",
+                    "col_1": "16,095",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "11,604",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Deferred tax liabilities:",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Equity investments",
+                    "col_1": "(2,227)",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "(264)",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Unremitted earnings of foreign subsidiaries",
+                    "col_1": "(1,813)",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "(891)",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Operating lease assets",
+                    "col_1": "(533)",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "(286)",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Acquired intangibles",
+                    "col_1": "(38)",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "(70)",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Gross deferred tax liabilities",
+                    "col_1": "(4,611)",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "(1,511)",
+                    "col_5": ""
+                },
+                {
+                    "Deferred tax assets:": "Net deferred tax asset (1)",
+                    "col_1": "$",
+                    "col_2": "11,484",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "10,093"
+                }
+            ]
+        },
+        {
+            "table_id": "p101_t0",
+            "type": "Transactional",
+            "data": [
+                {
+                    "Balance at beginning of period": "Increases in tax positions for current year",
+                    "$": "616",
+                    "2,861": "",
+                    "col_3": "",
+                    "1,670": "",
+                    "col_6": "",
+                    "1,238": ""
+                },
+                {
+                    "Balance at beginning of period": "Increases in tax positions for prior years",
+                    "$": "87",
+                    "2,861": "",
+                    "col_3": "",
+                    "1,670": "",
+                    "col_6": "",
+                    "1,238": ""
+                },
+                {
+                    "Balance at beginning of period": "Lapse in statute of limitations",
+                    "$": "(19)",
+                    "2,861": "",
+                    "col_3": "",
+                    "1,670": "",
+                    "col_6": "",
+                    "1,238": ""
+                },
+                {
+                    "Balance at beginning of period": "Decreases in tax positions for prior years",
+                    "$": "(148)",
+                    "2,861": "",
+                    "col_3": "",
+                    "1,670": "",
+                    "col_6": "",
+                    "1,238": ""
+                },
+                {
+                    "Balance at beginning of period": "Settlements",
+                    "$": "(104)",
+                    "2,861": "",
+                    "col_3": "",
+                    "1,670": "",
+                    "col_6": "",
+                    "1,238": ""
+                },
+                {
+                    "Balance at beginning of period": "Balance at end of period",
+                    "$": "$",
+                    "2,861": "4,420",
+                    "col_3": "",
+                    "1,670": "2,861",
+                    "col_6": "",
+                    "1,238": "1,670"
+                }
+            ]
+        },
+        {
+            "table_id": "p103_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Year Ended Jan 25, 2026": "Revenue",
+                    "col_1": "$",
+                    "col_2": "193,479",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "22,459",
+                    "col_6": "",
+                    "col_7": "$",
+                    "col_8": "215,938"
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Other segment items (1)",
+                    "col_1": "63,338",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "13,303",
+                    "col_5": "",
+                    "col_6": "",
+                    "col_7": "76,641",
+                    "col_8": ""
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Operating income",
+                    "col_1": "$",
+                    "col_2": "130,141",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "9,156",
+                    "col_6": "",
+                    "col_7": "$",
+                    "col_8": "139,297"
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Year Ended Jan 26, 2025",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": "",
+                    "col_7": "",
+                    "col_8": ""
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Revenue",
+                    "col_1": "$",
+                    "col_2": "116,193",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "14,304",
+                    "col_6": "",
+                    "col_7": "$",
+                    "col_8": "130,497"
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Other segment items (1)",
+                    "col_1": "33,318",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "9,219",
+                    "col_5": "",
+                    "col_6": "",
+                    "col_7": "42,537",
+                    "col_8": ""
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Operating income",
+                    "col_1": "$",
+                    "col_2": "82,875",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "5,085",
+                    "col_6": "",
+                    "col_7": "$",
+                    "col_8": "87,960"
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Year Ended Jan 28, 2024",
+                    "col_1": "",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "",
+                    "col_5": "",
+                    "col_6": "",
+                    "col_7": "",
+                    "col_8": ""
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Revenue",
+                    "col_1": "$",
+                    "col_2": "47,405",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "13,517",
+                    "col_6": "",
+                    "col_7": "$",
+                    "col_8": "60,922"
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Other segment items (1)",
+                    "col_1": "15,389",
+                    "col_2": "",
+                    "col_3": "",
+                    "col_4": "7,671",
+                    "col_5": "",
+                    "col_6": "",
+                    "col_7": "23,060",
+                    "col_8": ""
+                },
+                {
+                    "Year Ended Jan 25, 2026": "Operating income",
+                    "col_1": "$",
+                    "col_2": "32,016",
+                    "col_3": "",
+                    "col_4": "$",
+                    "col_5": "5,846",
+                    "col_6": "",
+                    "col_7": "$",
+                    "col_8": "37,862"
+                }
+            ]
+        },
+        {
+            "table_id": "p104_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Segment operating income": "Stock-based compensation expense",
+                    "$": "(3,549)",
+                    "139,297": "",
+                    "87,960": "",
+                    "37,862": ""
+                },
+                {
+                    "Segment operating income": "Unallocated operating expenses",
+                    "$": "(728)",
+                    "139,297": "",
+                    "87,960": "",
+                    "37,862": ""
+                },
+                {
+                    "Segment operating income": "Acquisition-related and other costs",
+                    "$": "(613)",
+                    "139,297": "",
+                    "87,960": "",
+                    "37,862": ""
+                },
+                {
+                    "Segment operating income": "Interest income",
+                    "$": "866",
+                    "139,297": "",
+                    "87,960": "",
+                    "37,862": ""
+                },
+                {
+                    "Segment operating income": "Interest expense",
+                    "$": "(257)",
+                    "139,297": "",
+                    "87,960": "",
+                    "37,862": ""
+                },
+                {
+                    "Segment operating income": "Other income, net",
+                    "$": "237",
+                    "139,297": "",
+                    "87,960": "",
+                    "37,862": ""
+                },
+                {
+                    "Segment operating income": "Consolidated income before income tax",
+                    "$": "$",
+                    "139,297": "141,450",
+                    "87,960": "84,026",
+                    "37,862": "33,818"
+                }
+            ]
+        },
+        {
+            "table_id": "p104_t1",
+            "type": "Financial",
+            "data": [
+                {
+                    "United States": "Taiwan (2)",
+                    "$": "14,912",
+                    "149,617": "",
+                    "77,482": "",
+                    "31,533": ""
+                },
+                {
+                    "United States": "China (including Hong Kong)",
+                    "$": "12,330",
+                    "149,617": "",
+                    "77,482": "",
+                    "31,533": ""
+                },
+                {
+                    "United States": "Other",
+                    "$": "2,147",
+                    "149,617": "",
+                    "77,482": "",
+                    "31,533": ""
+                },
+                {
+                    "United States": "Total revenue",
+                    "$": "$",
+                    "149,617": "215,938",
+                    "77,482": "130,497",
+                    "31,533": "60,922"
+                }
+            ]
+        },
+        {
+            "table_id": "p105_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Data Center": "Compute",
+                    "$": "102,196",
+                    "193,737": "",
+                    "115,186": "",
+                    "$ 47,525": "38,950"
+                },
+                {
+                    "Data Center": "Networking",
+                    "$": "12,990",
+                    "193,737": "",
+                    "115,186": "",
+                    "$ 47,525": "8,575"
+                },
+                {
+                    "Data Center": "Gaming",
+                    "$": "11,350",
+                    "193,737": "",
+                    "115,186": "",
+                    "$ 47,525": "10,447"
+                },
+                {
+                    "Data Center": "Professional Visualization",
+                    "$": "1,878",
+                    "193,737": "",
+                    "115,186": "",
+                    "$ 47,525": "1,553"
+                },
+                {
+                    "Data Center": "Automotive",
+                    "$": "1,694",
+                    "193,737": "",
+                    "115,186": "",
+                    "$ 47,525": "1,091"
+                },
+                {
+                    "Data Center": "OEM and Other",
+                    "$": "389",
+                    "193,737": "",
+                    "115,186": "",
+                    "$ 47,525": "306"
+                },
+                {
+                    "Data Center": "Total revenue",
+                    "$": "$",
+                    "193,737": "215,938",
+                    "115,186": "130,497",
+                    "$ 47,525": "$ 60,922"
+                }
+            ]
+        },
+        {
+            "table_id": "p105_t1",
+            "type": "Financial",
+            "data": [
+                {
+                    "United States": "Taiwan",
+                    "$": "1,481",
+                    "5,125": "",
+                    "col_3": "",
+                    "3,626": ""
+                },
+                {
+                    "United States": "Israel",
+                    "$": "840",
+                    "5,125": "",
+                    "col_3": "",
+                    "3,626": ""
+                },
+                {
+                    "United States": "Other",
+                    "$": "336",
+                    "5,125": "",
+                    "col_3": "",
+                    "3,626": ""
+                },
+                {
+                    "United States": "Total long-lived assets",
+                    "$": "$",
+                    "5,125": "10,383",
+                    "col_3": "",
+                    "3,626": "6,283"
+                }
+            ]
+        },
+        {
+            "table_id": "p105_t2",
+            "type": "Financial",
+            "data": [
+                {
+                    "Fiscal Year:": "2027",
+                    "col_1": "$",
+                    "col_2": "493"
+                },
+                {
+                    "Fiscal Year:": "2028",
+                    "col_1": "485",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2029",
+                    "col_1": "457",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2030",
+                    "col_1": "381",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2031",
+                    "col_1": "314",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "2032 and thereafter",
+                    "col_1": "1,494",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "Total",
+                    "col_1": "3,624",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "Less imputed interest",
+                    "col_1": "680",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "Present value of net future minimum lease payments",
+                    "col_1": "2,944",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "Less short-term operating lease liabilities",
+                    "col_1": "372",
+                    "col_2": ""
+                },
+                {
+                    "Fiscal Year:": "Long-term operating lease liabilities",
+                    "col_1": "$",
+                    "col_2": "2,572"
+                }
+            ]
+        },
+        {
+            "table_id": "p107_t0",
+            "type": "Financial",
+            "data": [
+                {
+                    "Supplemental cash flows information": "Operating cash flow used for operating leases",
+                    "col_1": "$",
+                    "col_2": "428",
+                    "col_3": "$",
+                    "col_4": "313",
+                    "col_5": "$",
+                    "col_6": "286"
+                },
+                {
+                    "Supplemental cash flows information": "Operating lease assets obtained in exchange for lease obligations",
+                    "col_1": "$",
+                    "col_2": "1,439",
+                    "col_3": "$",
+                    "col_4": "877",
+                    "col_5": "$",
+                    "col_6": "531"
+                }
+            ]
+        },
+        {
+            "table_id": "p108_t0",
+            "type": "Generic",
+            "data": [
+                {
+                    "4": "170",
+                    "Allowance for doubtful accounts": "Sales return allowance",
+                    "$": "$",
+                    "—": "(100)",
+                    "(1)": "(4)"
+                },
+                {
+                    "4": "768",
+                    "Allowance for doubtful accounts": "Deferred tax valuation allowance",
+                    "$": "$",
+                    "—": "(873)",
+                    "(1)": "(3)"
+                },
+                {
+                    "4": "",
+                    "Allowance for doubtful accounts": "Fiscal year 2025",
+                    "$": "",
+                    "—": "",
+                    "(1)": ""
+                },
+                {
+                    "4": "4",
+                    "Allowance for doubtful accounts": "Allowance for doubtful accounts",
+                    "$": "$",
+                    "—": "—",
+                    "(1)": "(1)"
+                },
+                {
+                    "4": "82",
+                    "Allowance for doubtful accounts": "Sales return allowance",
+                    "$": "$",
+                    "—": "(178)",
+                    "(1)": "(4)"
+                },
+                {
+                    "4": "1,610",
+                    "Allowance for doubtful accounts": "Deferred tax valuation allowance",
+                    "$": "$",
+                    "—": "—",
+                    "(1)": "(3)"
+                },
+                {
+                    "4": "",
+                    "Allowance for doubtful accounts": "Fiscal year 2024",
+                    "$": "",
+                    "—": "",
+                    "(1)": ""
+                },
+                {
+                    "4": "4",
+                    "Allowance for doubtful accounts": "Allowance for doubtful accounts",
+                    "$": "$",
+                    "—": "—",
+                    "(1)": "(1)"
+                },
+                {
+                    "4": "109",
+                    "Allowance for doubtful accounts": "Sales return allowance",
+                    "$": "$",
+                    "—": "(130)",
+                    "(1)": "(4)"
+                },
+                {
+                    "4": "1,552",
+                    "Allowance for doubtful accounts": "Deferred tax valuation allowance",
+                    "$": "$",
+                    "—": "(94)",
+                    "(1)": "(3)"
+                }
+            ]
+        }
+    ],
+    "anomalies": [],
+    "document_summary": "Annual Report for Unknown Company. Revenue: 25.0.",
+    "processing_steps": [
+        "structure] 17.82s | 0 tokens",
+        "routing] 0.03s | 0 tokens",
+        "tables] 0.04s | 0 tokens",
+        "financial_resolver] 0.03s | 0 tokens",
+        "budget] 0.00s | 0 tokens",
+        "extract] 3.05s | 27772 tokens",
+        "merge] 0.00s | 0 tokens",
+        "validate] 0.04s | 0 tokens",
+        "summarize] 1.54s | 1658 tokens",
+        "Total Runtime: 22.54s | Total Tokens: 29430"
+    ]
+}

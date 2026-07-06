@@ -9,7 +9,11 @@ class CrossEncoderReranker:
     Fetches the model instance from LocalModelManager.
     """
     def __init__(self):
-        pass
+        # Intentionally empty: LocalModelManager provides the CrossEncoder model
+        # on-demand via get_reranker_model(). No instance state is required at
+        # construction time. This is the established lazy-init pattern for
+        # CPU-bound models in this service.
+        ...
 
     async def rerank(self, context: QueryContext, candidates: List[SearchResult], top_k: Optional[int] = None) -> List[SearchResult]:
         if not candidates:

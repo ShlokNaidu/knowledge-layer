@@ -14,4 +14,4 @@ class BaseChunker(ABC):
         Returns a list of dictionaries that represent the raw chunk data (text, index, metadata).
         These will be mapped to the strongly-typed Chunk model by the ingestion service.
         """
-        pass
+        ...

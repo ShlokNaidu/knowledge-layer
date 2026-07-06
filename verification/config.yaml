@@ -1,0 +1,44 @@
+# Centralized Verification Configuration
+
+api:
+  base_url: "http://127.0.0.1:8000"
+  timeout_seconds: 120.0
+  stress_timeout_seconds: 600.0
+
+database:
+  url: "postgresql+asyncpg://postgres:postgres@localhost:5432/knowledge_db"
+
+paths:
+  golden_dataset: "verification/fixtures/golden_dataset"
+  artifacts: "verification/artifacts"
+  history: "verification/history"
+
+stress:
+  concurrent_users_tiers:
+    - 2
+    - 3
+    - 5
+
+planner:
+  queries:
+    general_qa: "What is this document about?"
+    summary: "Summarize the key points."
+    keyword: "Find information about Python."
+    comparison: "Compare strategy A and strategy B."
+    timeline: "What is the timeline of events?"
+    fact_lookup: "Give me a specific fact."
+    document_overview: "Provide an overview of the document."
+    section_lookup: "Look up this section."
+
+retrieval:
+  default_top_k: 5
+  max_top_k: 20
+
+thresholds:
+  latency_max_ms: 600000
+  memory_leak_max_mb: 50
+  
+report:
+  generate_html: true
+  generate_json: true
+  generate_manifest: true

@@ -57,4 +57,4 @@ ERROR tests/integration/test_repositories.py
 ERROR tests/integration/test_retrieval_smoke.py
 ERROR tests/integration/test_vector_store.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
-======================== 3 warnings, 3 errors in 0.43s =========================
+======================== 3 warnings, 3 errors in 0.41s =========================

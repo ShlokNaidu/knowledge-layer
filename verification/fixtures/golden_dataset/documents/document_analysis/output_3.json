@@ -1,0 +1,109 @@
+{
+    "document_category": "Transactional",
+    "document_type": "invoice",
+    "extraction_strategy": "FormExtraction",
+    "metadata": {
+        "format": "PDF 1.4",
+        "title": "Document",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "wkhtmltopdf 0.12.6",
+        "producer": "Qt 4.8.7",
+        "creationDate": "D:20230605190604Z",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+    },
+    "completeness": {
+        "average_score": 0.16666666666666666
+    },
+    "confidence": {
+        "overall": 0.2579269791666666
+    },
+    "low_confidence_sections": [],
+    "structured_data": {
+        "Date": "Sep 22 2012",
+        "City": "Berlin",
+        "Country": "Germany",
+        "Item": "Item",
+        "Quantity": "Quantity",
+        "Rate": "Rate",
+        "Amount": "Amount",
+        "line_items": [
+            {
+                "table_id": "Table Data",
+                "row": {
+                    "Item": null,
+                    "Quantity": null,
+                    "Rate": null,
+                    "Amount": null
+                }
+            }
+        ],
+        "Order ID": "IT-2012-ZC2191048-41174",
+        "Subtotal": "$1,209.84",
+        "Discount (20%)": "$199.64",
+        "Shipping": "$5,039.00",
+        "Total": "$6,049.20"
+    },
+    "discovered_insights": [],
+    "entity_memory": [],
+    "conflicts": [],
+    "raw_tables": [],
+    "anomalies": [
+        {
+            "field": "vendor_name",
+            "severity": "warning",
+            "anomaly_source": "validation_error",
+            "description": "Missing mandatory invoice field: vendor_name",
+            "expected": "Non-empty value",
+            "found": "null/empty"
+        },
+        {
+            "field": "invoice_number",
+            "severity": "warning",
+            "anomaly_source": "validation_error",
+            "description": "Missing mandatory invoice field: invoice_number",
+            "expected": "Non-empty value",
+            "found": "null/empty"
+        },
+        {
+            "field": "invoice_date",
+            "severity": "warning",
+            "anomaly_source": "validation_error",
+            "description": "Missing mandatory invoice field: invoice_date",
+            "expected": "Non-empty value",
+            "found": "null/empty"
+        },
+        {
+            "field": "subtotal",
+            "severity": "warning",
+            "anomaly_source": "validation_error",
+            "description": "Missing mandatory invoice field: subtotal",
+            "expected": "Non-empty value",
+            "found": "null/empty"
+        },
+        {
+            "field": "grand_total",
+            "severity": "warning",
+            "anomaly_source": "validation_error",
+            "description": "Missing mandatory invoice field: grand_total",
+            "expected": "Non-empty value",
+            "found": "null/empty"
+        }
+    ],
+    "document_summary": "Invoice #N/A from Unknown Vendor, dated N/A, for a total of N/A. Validation flagged 5 warning anomalies.",
+    "processing_steps": [
+        "structure] 0.06s | 0 tokens",
+        "routing] 0.00s | 0 tokens",
+        "tables] 0.00s | 0 tokens",
+        "financial_resolver] 0.00s | 0 tokens",
+        "budget] 0.00s | 0 tokens",
+        "extract] 1.07s | 5810 tokens",
+        "merge] 0.00s | 0 tokens",
+        "validate] 0.02s | 0 tokens",
+        "summarize] 1.46s | 1128 tokens",
+        "Total Runtime: 2.62s | Total Tokens: 6938"
+    ]
+}

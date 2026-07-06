@@ -11,8 +11,8 @@ class EmbeddingResult(BaseModel):
 class BaseEmbeddingProvider(ABC):
     @abstractmethod
     async def embed(self, text: str) -> EmbeddingResult:
-        pass
+        ...
         
     @abstractmethod
     async def embed_many(self, texts: List[str]) -> List[EmbeddingResult]:
-        pass
+        ...

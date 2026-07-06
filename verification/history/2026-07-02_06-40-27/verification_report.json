@@ -1,0 +1,369 @@
+{
+  "run_id": "2026-07-02_06-40-27",
+  "timestamp": "2026-07-02T06:40:27.140716",
+  "overall_score": 43.75,
+  "final_verdict": "FAIL",
+  "metadata": {
+    "git_commit": "32886c44abdfcdd7e77f7e471a20d6bedf9dab1f",
+    "git_branch": "main",
+    "is_dirty": true,
+    "python_version": "3.14.5",
+    "os": "Windows",
+    "os_release": "11",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "ram_gb": 15.95,
+    "gpu": "GeForce GT 710",
+    "gpu_available": true,
+    "verification_mode": "full"
+  },
+  "modules": [
+    {
+      "status": "FAIL",
+      "metrics": {},
+      "logs": [
+        "Native DB connection successful."
+      ],
+      "errors": [
+        "Failed to reach API: All connection attempts failed"
+      ],
+      "artifacts": {},
+      "name": "01_Environment",
+      "description": "Verifies API, PostgreSQL, models, and dependencies are loaded."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {
+        "ingested": 9,
+        "failed": 6,
+        "total_bytes": 278373
+      },
+      "logs": [
+        "Ingested output_3.json",
+        "Ingested doc_0fe25720e2c3.json",
+        "Ingested doc_1d024c512d1a.json",
+        "Ingested doc_1e1dd69abfce.json",
+        "Ingested Report_create_me_detailed_research_on_20260625_112353.json",
+        "Ingested Report_how_will_ai_affect_employment_20260624_164648.json",
+        "Ingested Report_What_is_the_impact_of_using_ai_20260629_164446.json",
+        "Ingested a76e738f-30b8-4d28-9e86-c27512c889d7_report.json",
+        "Ingested a83ba76e-d20e-403a-97f7-b563fc3e602b_report.json"
+      ],
+      "errors": [
+        "Exception on response_1.json: All connection attempts failed",
+        "Exception on response_2.json: All connection attempts failed",
+        "Exception on response_1.json: All connection attempts failed",
+        "Exception on response_2.json: All connection attempts failed",
+        "Exception on output_1.json: All connection attempts failed",
+        "Exception on output_2.json: All connection attempts failed"
+      ],
+      "artifacts": {},
+      "name": "02_Ingestion",
+      "description": "Ingests the Golden Dataset via the REST API."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "docs_checked": 9
+      },
+      "logs": [
+        "Verified processing for doc 'Unknown' (ID: 9c8817d5-8969-4b16-a1a8-dfb321cc423b)",
+        "Verified processing for doc 'Unknown' (ID: 4cc6b9b2-b0a0-46e8-bc8b-0dc5a73a2464)",
+        "Verified processing for doc 'Unknown' (ID: 16ab9a4c-3096-4140-969b-3f49f3413a75)",
+        "Verified processing for doc 'Unknown' (ID: 6b2977ac-5e59-4190-80e3-f34342d9d907)",
+        "Verified processing for doc 'Unknown' (ID: fefd5d6a-c7fc-4c69-9888-e2d206d7609e)",
+        "Verified processing for doc 'Unknown' (ID: 3175e1bf-0b8f-4d97-aded-31eb1e99323b)",
+        "Verified processing for doc 'Unknown' (ID: d215afbd-7a09-4a3e-8a73-aac363e9a650)",
+        "Verified processing for doc 'Unknown' (ID: 5ccbd755-1ecb-40ff-8288-7ab00057cb48)",
+        "Verified processing for doc 'Unknown' (ID: 3fbb4307-d18c-4492-a52e-1ab30da9f02d)"
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "03_Processing",
+      "description": "Verifies metadata extraction, cleaning, and normalization."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "total_chunks": 148,
+        "average_chunk_size": 1872
+      },
+      "logs": [
+        "Chunk sizes look normal. Average chars: 1872"
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "04_Chunking",
+      "description": "Validates chunk sizes, distributions, and chunker execution."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "total_embeddings": 148,
+        "orphan_embeddings": 0,
+        "missing_embeddings": 0
+      },
+      "logs": [
+        "Embeddings intact. Missing: 0, Orphans: 0"
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "05_Embeddings",
+      "description": "Checks vector integrity, orphan embeddings, and missing embeddings."
+    },
+    {
+      "status": "PASS",
+      "metrics": {},
+      "logs": [
+        "Saved EXPLAIN ANALYZE for vector search."
+      ],
+      "errors": [],
+      "artifacts": {
+        "vector_search_plan": "verification/artifacts/sql/vector_search.txt"
+      },
+      "name": "06_Database",
+      "description": "Validates SQL execution plans, schema integrity, and writes EXPLAIN traces."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {
+        "passed_queries": 0,
+        "failed_queries": 8
+      },
+      "logs": [],
+      "errors": [
+        "Exception on query 'What is this document about?': ",
+        "Exception on query 'Summarize the key points.': ",
+        "Exception on query 'Find information about Python.': ",
+        "Exception on query 'Compare strategy A and strategy B.': ",
+        "Exception on query 'What is the timeline of events?': ",
+        "Exception on query 'Give me a specific fact.': ",
+        "Exception on query 'Provide an overview of the document.': ",
+        "Exception on query 'Look up this section.': "
+      ],
+      "artifacts": {},
+      "name": "07_Planner",
+      "description": "Deterministically tests planner intent, routing, and template selection."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {
+        "total_retrieved_chunks": 0
+      },
+      "logs": [
+        "Query 'Compare strategy A and strategy B.' -> retrieved 0 chunks.",
+        "Query 'What is the timeline of events?' -> retrieved 0 chunks.",
+        "Query 'Give me a specific fact.' -> retrieved 0 chunks.",
+        "Query 'Provide an overview of the document.' -> retrieved 0 chunks.",
+        "Query 'Look up this section.' -> retrieved 0 chunks."
+      ],
+      "errors": [
+        "Exception on query 'What is this document about?': ",
+        "Exception on query 'Summarize the key points.': ",
+        "Exception on query 'Find information about Python.': "
+      ],
+      "artifacts": {},
+      "name": "08_Retrieval",
+      "description": "Validates retrieval pipeline (RRF, CrossEncoder, Top-K bounds)."
+    },
+    {
+      "status": "PASS",
+      "metrics": {},
+      "logs": [
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_000.md",
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_001.md",
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_002.md",
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_003.md",
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_004.md",
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_005.md",
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_006.md",
+        "Saved prompt artifact to verification/artifacts/prompts/prompt_007.md"
+      ],
+      "errors": [],
+      "artifacts": {
+        "prompt_000": "verification/artifacts/prompts/prompt_000.md",
+        "prompt_001": "verification/artifacts/prompts/prompt_001.md",
+        "prompt_002": "verification/artifacts/prompts/prompt_002.md",
+        "prompt_003": "verification/artifacts/prompts/prompt_003.md",
+        "prompt_004": "verification/artifacts/prompts/prompt_004.md",
+        "prompt_005": "verification/artifacts/prompts/prompt_005.md",
+        "prompt_006": "verification/artifacts/prompts/prompt_006.md",
+        "prompt_007": "verification/artifacts/prompts/prompt_007.md"
+      },
+      "name": "09_Prompt",
+      "description": "Validates prompt synthesis and saves prompt artifacts."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {},
+      "logs": [],
+      "errors": [
+        "LLM did not respond correctly. Got: [llm error: no groq_api_key configured in environment.]"
+      ],
+      "artifacts": {},
+      "name": "10_LLM",
+      "description": "Verifies generation capabilities, key rotation, and 429 backoff logic."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "ttft_ms": 3215.975046157837,
+        "tokens_sec": 56.828767308890875,
+        "total_tokens": 1
+      },
+      "logs": [
+        "TTFT: 3215.98ms, Tokens/Sec: 56.83"
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "11_Streaming",
+      "description": "Verifies SSE streaming and measures TTFT & Tokens/sec."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "turns_completed": 5
+      },
+      "logs": [
+        "Started session 7b8bf3e6-fa9a-4551-8277-7ec3eb78146b",
+        "Completed 5 turns of conversation."
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "12_Conversation",
+      "description": "Verifies sliding window bounds and conversational history persistence."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {
+        "01_Environment_health_check_avg_ms": 2492.393732070923,
+        "01_Environment_db_check_avg_ms": 58.6543083190918,
+        "global_execute_01_Environment_avg_ms": 2551.784038543701,
+        "02_Ingestion_golden_ingestion_avg_ms": 55719.72751617432,
+        "global_execute_02_Ingestion_avg_ms": 55719.78759765625,
+        "03_Processing_metadata_validation_avg_ms": 375.9286403656006,
+        "global_execute_03_Processing_avg_ms": 375.95677375793457,
+        "04_Chunking_chunk_distribution_avg_ms": 368.72267723083496,
+        "global_execute_04_Chunking_avg_ms": 368.7465190887451,
+        "05_Embeddings_vector_integrity_avg_ms": 27.6031494140625,
+        "global_execute_05_Embeddings_avg_ms": 27.654170989990234,
+        "06_Database_explain_analyze_avg_ms": 9.778499603271484,
+        "global_execute_06_Database_avg_ms": 10.089397430419922,
+        "07_Planner_planner_validation_avg_ms": 42645.254611968994,
+        "global_execute_07_Planner_avg_ms": 42645.76005935669,
+        "08_Retrieval_retrieval_validation_avg_ms": 25924.748182296753,
+        "global_execute_08_Retrieval_avg_ms": 25926.60355567932,
+        "09_Prompt_prompt_validation_avg_ms": 14496.770858764648,
+        "global_execute_09_Prompt_avg_ms": 14498.88277053833,
+        "10_LLM_llm_generation_avg_ms": 3263.0722522735596,
+        "global_execute_10_LLM_avg_ms": 3263.10396194458,
+        "11_Streaming_streaming_metrics_avg_ms": 3233.5801124572754,
+        "global_execute_11_Streaming_avg_ms": 3233.6111068725586,
+        "12_Conversation_multi_turn_chat_avg_ms": 18201.618671417236,
+        "global_execute_12_Conversation_avg_ms": 18201.64918899536
+      },
+      "logs": [
+        "01_Environment_health_check: avg 2492.39ms (count: 1)",
+        "01_Environment_db_check: avg 58.65ms (count: 1)",
+        "global_execute_01_Environment: avg 2551.78ms (count: 1)",
+        "02_Ingestion_golden_ingestion: avg 55719.73ms (count: 1)",
+        "global_execute_02_Ingestion: avg 55719.79ms (count: 1)",
+        "03_Processing_metadata_validation: avg 375.93ms (count: 1)",
+        "global_execute_03_Processing: avg 375.96ms (count: 1)",
+        "04_Chunking_chunk_distribution: avg 368.72ms (count: 1)",
+        "global_execute_04_Chunking: avg 368.75ms (count: 1)",
+        "05_Embeddings_vector_integrity: avg 27.60ms (count: 1)",
+        "global_execute_05_Embeddings: avg 27.65ms (count: 1)",
+        "06_Database_explain_analyze: avg 9.78ms (count: 1)",
+        "global_execute_06_Database: avg 10.09ms (count: 1)",
+        "07_Planner_planner_validation: avg 42645.25ms (count: 1)",
+        "global_execute_07_Planner: avg 42645.76ms (count: 1)",
+        "08_Retrieval_retrieval_validation: avg 25924.75ms (count: 1)",
+        "global_execute_08_Retrieval: avg 25926.60ms (count: 1)",
+        "09_Prompt_prompt_validation: avg 14496.77ms (count: 1)",
+        "global_execute_09_Prompt: avg 14498.88ms (count: 1)",
+        "10_LLM_llm_generation: avg 3263.07ms (count: 1)",
+        "global_execute_10_LLM: avg 3263.10ms (count: 1)",
+        "11_Streaming_streaming_metrics: avg 3233.58ms (count: 1)",
+        "global_execute_11_Streaming: avg 3233.61ms (count: 1)",
+        "12_Conversation_multi_turn_chat: avg 18201.62ms (count: 1)",
+        "global_execute_12_Conversation: avg 18201.65ms (count: 1)"
+      ],
+      "errors": [
+        "Performance for 02_Ingestion_golden_ingestion exceeded threshold: 55719.73ms > 15000ms",
+        "Performance for global_execute_02_Ingestion exceeded threshold: 55719.79ms > 15000ms",
+        "Performance for 07_Planner_planner_validation exceeded threshold: 42645.25ms > 15000ms",
+        "Performance for global_execute_07_Planner exceeded threshold: 42645.76ms > 15000ms",
+        "Performance for 08_Retrieval_retrieval_validation exceeded threshold: 25924.75ms > 15000ms",
+        "Performance for global_execute_08_Retrieval exceeded threshold: 25926.60ms > 15000ms",
+        "Performance for 12_Conversation_multi_turn_chat exceeded threshold: 18201.62ms > 15000ms",
+        "Performance for global_execute_12_Conversation exceeded threshold: 18201.65ms > 15000ms"
+      ],
+      "artifacts": {},
+      "name": "13_Performance",
+      "description": "Aggregates and reports latency statistics collected across modules."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {
+        "tier_5_success_pct": 100.0,
+        "tier_5_latency": 14.348764181137085,
+        "tier_10_success_pct": 100.0,
+        "tier_10_latency": 27.936519145965576,
+        "tier_25_success_pct": 44.0,
+        "tier_25_latency": 61.84208035469055,
+        "tier_50_success_pct": 24.0,
+        "tier_50_latency": 66.48444890975952
+      },
+      "logs": [
+        "Starting 5 concurrent users...",
+        "Tier 5 passed in 14.35s",
+        "Starting 10 concurrent users...",
+        "Tier 10 passed in 27.94s",
+        "Starting 25 concurrent users...",
+        "Starting 50 concurrent users..."
+      ],
+      "errors": [
+        "Tier 25 had 14 failures.",
+        "Tier 50 had 38 failures."
+      ],
+      "artifacts": {},
+      "name": "14_Stress",
+      "description": "Executes concurrent chat requests to verify memory stability and failovers."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {},
+      "logs": [],
+      "errors": [
+        "UI root returned 404"
+      ],
+      "artifacts": {},
+      "name": "15_UI",
+      "description": "Validates UI schemas and Developer Mode placeholders."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {
+        "scaffolds_found": 12
+      },
+      "logs": [],
+      "errors": [
+        "Scaffold found in base.py:21 -> pass",
+        "Scaffold found in base.py:31 -> pass",
+        "Scaffold found in base.py:17 -> pass",
+        "Scaffold found in reranker.py:12 -> pass",
+        "Scaffold found in exceptions.py:6 -> pass",
+        "Scaffold found in exceptions.py:9 -> pass",
+        "Scaffold found in exceptions.py:12 -> pass",
+        "Scaffold found in exceptions.py:15 -> pass",
+        "Scaffold found in exceptions.py:18 -> pass",
+        "Scaffold found in retrieval.py:12 -> pass",
+        "Scaffold found in base_provider.py:18 -> pass",
+        "Scaffold found in base_provider.py:30 -> pass"
+      ],
+      "artifacts": {},
+      "name": "16_Code_Audit",
+      "description": "Greps source code for scaffolding, TODOs, or unimplemented abstractions."
+    }
+  ]
+}

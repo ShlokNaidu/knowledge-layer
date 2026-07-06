@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verification Report</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding: 2rem; color: #333; max-width: 1200px; margin: 0 auto; }
+        .pass { color: #155724; background-color: #d4edda; border-color: #c3e6cb; }
+        .fail { color: #721c24; background-color: #f8d7da; border-color: #f5c6cb; }
+        .partial { color: #856404; background-color: #fff3cd; border-color: #ffeeba; }
+        .badge { padding: 0.25rem 0.5rem; border-radius: 0.25rem; font-weight: bold; }
+        .module { margin-bottom: 2rem; padding: 1.5rem; border: 1px solid #ddd; border-radius: 0.5rem; }
+        .module-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+        pre { background: #f4f4f4; padding: 1rem; border-radius: 0.25rem; overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+        th, td { padding: 0.75rem; border-bottom: 1px solid #dee2e6; text-align: left; }
+    </style>
+</head>
+<body>
+    <h1>Document Intelligence Service - Verification Report</h1>
+    <h2>Overall Score: 25.0% | Verdict: <span class="badge fail">FAIL</span></h2>
+    <hr>
+    
+    <h3>Environment Metadata</h3>
+    <table>
+        
+        <tr><th>git_commit</th><td>32886c44abdfcdd7e77f7e471a20d6bedf9dab1f</td></tr>
+        
+        <tr><th>git_branch</th><td>main</td></tr>
+        
+        <tr><th>is_dirty</th><td>True</td></tr>
+        
+        <tr><th>python_version</th><td>3.14.5</td></tr>
+        
+        <tr><th>os</th><td>Windows</td></tr>
+        
+        <tr><th>os_release</th><td>11</td></tr>
+        
+        <tr><th>cpu</th><td>Intel64 Family 6 Model 158 Stepping 10, GenuineIntel</td></tr>
+        
+        <tr><th>ram_gb</th><td>15.95</td></tr>
+        
+        <tr><th>gpu</th><td>GeForce GT 710</td></tr>
+        
+        <tr><th>gpu_available</th><td>True</td></tr>
+        
+        <tr><th>verification_mode</th><td>full</td></tr>
+        
+    </table>
+    
+    <h3>Modules</h3>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>01_Environment</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies API, PostgreSQL, models, and dependencies are loaded.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>db_connected</strong>: None</li>
+            
+            <li><strong>models_loaded</strong>: None</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Database is not connected.</li>
+            
+            <li style="color: red;">Models (Embedding/Reranker) are not loaded.</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>API is healthy.
+Native DB connection successful.</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>02_Ingestion</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Ingests the Golden Dataset via the REST API.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>ingested</strong>: 15</li>
+            
+            <li><strong>failed</strong>: 0</li>
+            
+            <li><strong>total_bytes</strong>: 378388</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Ingested response_1.json
+Ingested response_2.json
+Ingested response_1.json
+Ingested response_2.json
+Ingested output_1.json
+Ingested output_2.json
+Ingested output_3.json
+Ingested doc_0fe25720e2c3.json
+Ingested doc_1d024c512d1a.json
+Ingested doc_1e1dd69abfce.json
+Ingested Report_create_me_detailed_research_on_20260625_112353.json
+Ingested Report_how_will_ai_affect_employment_20260624_164648.json
+Ingested Report_What_is_the_impact_of_using_ai_20260629_164446.json
+Ingested a76e738f-30b8-4d28-9e86-c27512c889d7_report.json
+Ingested a83ba76e-d20e-403a-97f7-b563fc3e602b_report.json</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>03_Processing</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies metadata extraction, cleaning, and normalization.</p>
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Failed to fetch documents: 404</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>04_Chunking</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Validates chunk sizes, distributions, and chunker execution.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>total_chunks</strong>: 224</li>
+            
+            <li><strong>average_chunk_size</strong>: 1725</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Chunk sizes look normal. Average chars: 1725</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>05_Embeddings</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Checks vector integrity, orphan embeddings, and missing embeddings.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>total_embeddings</strong>: 224</li>
+            
+            <li><strong>orphan_embeddings</strong>: 0</li>
+            
+            <li><strong>missing_embeddings</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Embeddings intact. Missing: 0, Orphans: 0</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>06_Database</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Validates SQL execution plans, schema integrity, and writes EXPLAIN traces.</p>
+        
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Saved EXPLAIN ANALYZE for vector search.</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>07_Planner</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Deterministically tests planner intent, routing, and template selection.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>passed_queries</strong>: 0</li>
+            
+            <li><strong>failed_queries</strong>: 8</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">API Error on query 'What is this document about?': 404</li>
+            
+            <li style="color: red;">API Error on query 'Summarize the key points.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Find information about Python.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Compare strategy A and strategy B.': 404</li>
+            
+            <li style="color: red;">API Error on query 'What is the timeline of events?': 404</li>
+            
+            <li style="color: red;">API Error on query 'Give me a specific fact.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Provide an overview of the document.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Look up this section.': 404</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>08_Retrieval</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Validates retrieval pipeline (RRF, CrossEncoder, Top-K bounds).</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>total_retrieved_chunks</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">API Error on query 'What is this document about?': 404</li>
+            
+            <li style="color: red;">API Error on query 'Summarize the key points.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Find information about Python.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Compare strategy A and strategy B.': 404</li>
+            
+            <li style="color: red;">API Error on query 'What is the timeline of events?': 404</li>
+            
+            <li style="color: red;">API Error on query 'Give me a specific fact.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Provide an overview of the document.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Look up this section.': 404</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>09_Prompt</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Validates prompt synthesis and saves prompt artifacts.</p>
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">API Error on query 'What is this document about?': 404</li>
+            
+            <li style="color: red;">API Error on query 'Summarize the key points.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Find information about Python.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Compare strategy A and strategy B.': 404</li>
+            
+            <li style="color: red;">API Error on query 'What is the timeline of events?': 404</li>
+            
+            <li style="color: red;">API Error on query 'Give me a specific fact.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Provide an overview of the document.': 404</li>
+            
+            <li style="color: red;">API Error on query 'Look up this section.': 404</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>10_LLM</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies generation capabilities, key rotation, and 429 backoff logic.</p>
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Chat API failed: 404</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>11_Streaming</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies SSE streaming and measures TTFT & Tokens/sec.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>ttft_ms</strong>: 0</li>
+            
+            <li><strong>tokens_sec</strong>: 0.0</li>
+            
+            <li><strong>total_tokens</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Streaming API failed: 404</li>
+            
+            <li style="color: red;">No tokens were streamed.</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>12_Conversation</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies sliding window bounds and conversational history persistence.</p>
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Failed to start convo: 404</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>13_Performance</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Aggregates and reports latency statistics collected across modules.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>01_Environment_health_check_avg_ms</strong>: 451.31587982177734</li>
+            
+            <li><strong>01_Environment_db_check_avg_ms</strong>: 60.76669692993164</li>
+            
+            <li><strong>global_execute_01_Environment_avg_ms</strong>: 512.1564865112305</li>
+            
+            <li><strong>02_Ingestion_golden_ingestion_avg_ms</strong>: 62839.86759185791</li>
+            
+            <li><strong>global_execute_02_Ingestion_avg_ms</strong>: 62839.92671966553</li>
+            
+            <li><strong>03_Processing_metadata_validation_avg_ms</strong>: 369.22407150268555</li>
+            
+            <li><strong>global_execute_03_Processing_avg_ms</strong>: 369.2517280578613</li>
+            
+            <li><strong>04_Chunking_chunk_distribution_avg_ms</strong>: 378.0674934387207</li>
+            
+            <li><strong>global_execute_04_Chunking_avg_ms</strong>: 378.0949115753174</li>
+            
+            <li><strong>05_Embeddings_vector_integrity_avg_ms</strong>: 28.567075729370117</li>
+            
+            <li><strong>global_execute_05_Embeddings_avg_ms</strong>: 28.643369674682617</li>
+            
+            <li><strong>06_Database_explain_analyze_avg_ms</strong>: 10.350227355957031</li>
+            
+            <li><strong>global_execute_06_Database_avg_ms</strong>: 10.689020156860352</li>
+            
+            <li><strong>07_Planner_planner_validation_avg_ms</strong>: 366.83058738708496</li>
+            
+            <li><strong>global_execute_07_Planner_avg_ms</strong>: 367.3231601715088</li>
+            
+            <li><strong>08_Retrieval_retrieval_validation_avg_ms</strong>: 368.7739372253418</li>
+            
+            <li><strong>global_execute_08_Retrieval_avg_ms</strong>: 369.09961700439453</li>
+            
+            <li><strong>09_Prompt_prompt_validation_avg_ms</strong>: 368.0272102355957</li>
+            
+            <li><strong>global_execute_09_Prompt_avg_ms</strong>: 368.5576915740967</li>
+            
+            <li><strong>10_LLM_llm_generation_avg_ms</strong>: 386.27099990844727</li>
+            
+            <li><strong>global_execute_10_LLM_avg_ms</strong>: 386.29627227783203</li>
+            
+            <li><strong>11_Streaming_streaming_metrics_avg_ms</strong>: 358.3717346191406</li>
+            
+            <li><strong>global_execute_11_Streaming_avg_ms</strong>: 358.3993911743164</li>
+            
+            <li><strong>12_Conversation_multi_turn_chat_avg_ms</strong>: 356.6272258758545</li>
+            
+            <li><strong>global_execute_12_Conversation_avg_ms</strong>: 356.6856384277344</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Performance for 02_Ingestion_golden_ingestion exceeded threshold: 62839.87ms > 15000ms</li>
+            
+            <li style="color: red;">Performance for global_execute_02_Ingestion exceeded threshold: 62839.93ms > 15000ms</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>01_Environment_health_check: avg 451.32ms (count: 1)
+01_Environment_db_check: avg 60.77ms (count: 1)
+global_execute_01_Environment: avg 512.16ms (count: 1)
+02_Ingestion_golden_ingestion: avg 62839.87ms (count: 1)
+global_execute_02_Ingestion: avg 62839.93ms (count: 1)
+03_Processing_metadata_validation: avg 369.22ms (count: 1)
+global_execute_03_Processing: avg 369.25ms (count: 1)
+04_Chunking_chunk_distribution: avg 378.07ms (count: 1)
+global_execute_04_Chunking: avg 378.09ms (count: 1)
+05_Embeddings_vector_integrity: avg 28.57ms (count: 1)
+global_execute_05_Embeddings: avg 28.64ms (count: 1)
+06_Database_explain_analyze: avg 10.35ms (count: 1)
+global_execute_06_Database: avg 10.69ms (count: 1)
+07_Planner_planner_validation: avg 366.83ms (count: 1)
+global_execute_07_Planner: avg 367.32ms (count: 1)
+08_Retrieval_retrieval_validation: avg 368.77ms (count: 1)
+global_execute_08_Retrieval: avg 369.10ms (count: 1)
+09_Prompt_prompt_validation: avg 368.03ms (count: 1)
+global_execute_09_Prompt: avg 368.56ms (count: 1)
+10_LLM_llm_generation: avg 386.27ms (count: 1)
+global_execute_10_LLM: avg 386.30ms (count: 1)
+11_Streaming_streaming_metrics: avg 358.37ms (count: 1)
+global_execute_11_Streaming: avg 358.40ms (count: 1)
+12_Conversation_multi_turn_chat: avg 356.63ms (count: 1)
+global_execute_12_Conversation: avg 356.69ms (count: 1)</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>14_Stress</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Executes concurrent chat requests to verify memory stability and failovers.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>tier_5_success_pct</strong>: 0.0</li>
+            
+            <li><strong>tier_5_latency</strong>: 0.009557723999023438</li>
+            
+            <li><strong>tier_10_success_pct</strong>: 0.0</li>
+            
+            <li><strong>tier_10_latency</strong>: 0.014620304107666016</li>
+            
+            <li><strong>tier_25_success_pct</strong>: 0.0</li>
+            
+            <li><strong>tier_25_latency</strong>: 0.048056602478027344</li>
+            
+            <li><strong>tier_50_success_pct</strong>: 0.0</li>
+            
+            <li><strong>tier_50_latency</strong>: 0.0928654670715332</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Tier 5 had 5 failures.</li>
+            
+            <li style="color: red;">Tier 10 had 10 failures.</li>
+            
+            <li style="color: red;">Tier 25 had 25 failures.</li>
+            
+            <li style="color: red;">Tier 50 had 50 failures.</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Starting 5 concurrent users...
+Starting 10 concurrent users...
+Starting 25 concurrent users...
+Starting 50 concurrent users...</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>15_UI</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Validates UI schemas and Developer Mode placeholders.</p>
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">UI root returned 404</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>16_Code_Audit</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Greps source code for scaffolding, TODOs, or unimplemented abstractions.</p>
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>scaffolds_found</strong>: 16</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Scaffold found in knowledge.py:103 -> # Just returning a placeholder graph structure for now, but not static.</li>
+            
+            <li style="color: red;">Scaffold found in base.py:21 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in base.py:31 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in main.py:41 -> # Dummy stats for MVP</li>
+            
+            <li style="color: red;">Scaffold found in base.py:17 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in expander.py:34 -> # We mock the repository call structure as requested by architecture</li>
+            
+            <li style="color: red;">Scaffold found in reranker.py:12 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in exceptions.py:3 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in exceptions.py:6 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in exceptions.py:9 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in exceptions.py:12 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in exceptions.py:15 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in exceptions.py:18 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in retrieval.py:12 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in base_provider.py:18 -> pass</li>
+            
+            <li style="color: red;">Scaffold found in base_provider.py:30 -> pass</li>
+            
+        </ul>
+        
+        
+        
+    </div>
+    
+</body>
+</html>

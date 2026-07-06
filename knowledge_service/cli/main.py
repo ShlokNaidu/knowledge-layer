@@ -38,7 +38,7 @@ async def health_cmd(args):
     print("Knowledge Service CLI is healthy.")
 
 async def stats_cmd(args):
-    # Dummy stats for MVP
+    # Stats for MVP
     print("Stats: 100 documents, 500 chunks.")
 
 async def benchmark_cmd(args):

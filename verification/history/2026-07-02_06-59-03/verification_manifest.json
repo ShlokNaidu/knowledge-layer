@@ -1,0 +1,70 @@
+{
+  "run_id": "2026-07-02_06-59-03",
+  "status": "FAIL",
+  "modules": [
+    {
+      "name": "01_Environment",
+      "status": "PASS"
+    },
+    {
+      "name": "02_Ingestion",
+      "status": "PASS"
+    },
+    {
+      "name": "03_Processing",
+      "status": "PASS"
+    },
+    {
+      "name": "04_Chunking",
+      "status": "PASS"
+    },
+    {
+      "name": "05_Embeddings",
+      "status": "PASS"
+    },
+    {
+      "name": "06_Database",
+      "status": "PASS"
+    },
+    {
+      "name": "07_Planner",
+      "status": "FAIL"
+    },
+    {
+      "name": "08_Retrieval",
+      "status": "FAIL"
+    },
+    {
+      "name": "09_Prompt",
+      "status": "PASS"
+    },
+    {
+      "name": "10_LLM",
+      "status": "PASS"
+    },
+    {
+      "name": "11_Streaming",
+      "status": "FAIL"
+    },
+    {
+      "name": "12_Conversation",
+      "status": "FAIL"
+    },
+    {
+      "name": "13_Performance",
+      "status": "PASS"
+    },
+    {
+      "name": "14_Stress",
+      "status": "FAIL"
+    },
+    {
+      "name": "15_UI",
+      "status": "FAIL"
+    },
+    {
+      "name": "16_Code_Audit",
+      "status": "FAIL"
+    }
+  ]
+}

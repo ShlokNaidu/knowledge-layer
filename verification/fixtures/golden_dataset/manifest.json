@@ -1,0 +1,27 @@
+{
+  "dataset_version": "1.0",
+  "created_at": "2026-07-02T10:09:27.507875Z",
+  "document_count": 15,
+  "expected_chunk_count": 15,
+  "expected_embedding_count": 15,
+  "file_checksums": {
+    "expected_planner.json": "7f5849465f5d59d8d2573a315b7564cb0eee8f11d98a6c4a767a5d6f68820d4a",
+    "expected_results.json": "f82515d4f1b60ae40561d95eba7eea4a43648a16a5e59ece8029a79dd6053844",
+    "queries.json": "2ec2b7b4c77fd2c18d2c3d5721eca86f75439f6f6310ad306349056f87bfa07a",
+    "documents/response_1.json": "9b1d0537f221daffec63dde5a73d14a12c29a2d4fd12c36a6011cadcdde3dcf7",
+    "documents/response_2.json": "9ea9c2de9ce256be230e54941ba13112e5d53d614de121b43253b6f82f6e8001",
+    "documents/code/response_1.json": "9b1d0537f221daffec63dde5a73d14a12c29a2d4fd12c36a6011cadcdde3dcf7",
+    "documents/code/response_2.json": "9ea9c2de9ce256be230e54941ba13112e5d53d614de121b43253b6f82f6e8001",
+    "documents/document_analysis/output_1.json": "a8036d235a2ddeacbdf23bdad35ab1002d83561d2f261cec73ff4b57c95e950d",
+    "documents/document_analysis/output_2.json": "9d6cde65ac4747854f70149e46dec3b4a2728db628bf138203c2c53ceaaa6c5f",
+    "documents/document_analysis/output_3.json": "5407592fd3048d71acc262e0b084d718345de7f29df55033394a6ee49706d87f",
+    "documents/document_generator/doc_0fe25720e2c3.json": "723be8c4e2ca7d9c18ce92d6fadb2406feda7db78633fe7827e8a90556332583",
+    "documents/document_generator/doc_1d024c512d1a.json": "02e2eabd080d71c45e00709d8d588eaaba6aa794b2b179cd6f2e1fd0c7eafa9d",
+    "documents/document_generator/doc_1e1dd69abfce.json": "6addb40add599259df4fadfeda833ec97ac2d97038f90c6f663de6baeb6d946f",
+    "documents/research/Report_create_me_detailed_research_on_20260625_112353.json": "ebd5e72356500202fbdf9dea69a5a53a766aa8828804f68d02d7ef54347b076e",
+    "documents/research/Report_how_will_ai_affect_employment_20260624_164648.json": "4a6616c022bd3f44df8160dc613c4041fe7e1878fe995aae2667835bb28936ea",
+    "documents/research/Report_What_is_the_impact_of_using_ai_20260629_164446.json": "6d1f1c33a31c9db1ac35163922f30e0b006596f9dec05e0f5480290c7bbd9e75",
+    "documents/visualization/a76e738f-30b8-4d28-9e86-c27512c889d7_report.json": "f8960e17d843fa4cc5e7af7ad049002ed2248bc7815aa35866b92705273f3d18",
+    "documents/visualization/a83ba76e-d20e-403a-97f7-b563fc3e602b_report.json": "a443c19743ec2976cab0bd2196ceafd90c4b6a2c6f4b53734e9006f9e958d2f8"
+  }
+}

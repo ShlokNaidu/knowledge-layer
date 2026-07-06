@@ -1,0 +1,44 @@
+{
+  "run_id": "2026-07-02_08-01-11",
+  "timestamp": "2026-07-02T08:01:11.985078",
+  "overall_score": 100.0,
+  "final_verdict": "PASS",
+  "metadata": {
+    "git_commit": "32886c44abdfcdd7e77f7e471a20d6bedf9dab1f",
+    "git_branch": "main",
+    "is_dirty": true,
+    "python_version": "3.14.5",
+    "os": "Windows",
+    "os_release": "11",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "ram_gb": 15.95,
+    "gpu": "GeForce GT 710",
+    "gpu_available": true,
+    "verification_mode": "full"
+  },
+  "modules": [
+    {
+      "status": "PASS",
+      "metrics": {
+        "tier_2_success_pct": 100.0,
+        "tier_2_latency": 17.317857027053833,
+        "tier_3_success_pct": 100.0,
+        "tier_3_latency": 101.45285820960999,
+        "tier_5_success_pct": 100.0,
+        "tier_5_latency": 136.001811504364
+      },
+      "logs": [
+        "Starting 2 concurrent users (max 3 simultaneous LLM calls)...",
+        "Tier 2 passed: 2/2 succeeded in 17.32s (0% failures, within 20% threshold)",
+        "Starting 3 concurrent users (max 3 simultaneous LLM calls)...",
+        "Tier 3 passed: 3/3 succeeded in 101.45s (0% failures, within 20% threshold)",
+        "Starting 5 concurrent users (max 3 simultaneous LLM calls)...",
+        "Tier 5 passed: 5/5 succeeded in 136.00s (0% failures, within 20% threshold)"
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "14_Stress",
+      "description": "Executes concurrent chat requests to verify memory stability and failovers."
+    }
+  ]
+}

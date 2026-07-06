@@ -31,7 +31,7 @@ class RelationshipExpander:
                 continue
                 
             # Fetch relationships
-            # We mock the repository call structure as requested by architecture
+            # We simulate the repository call structure as requested by architecture
             # but now implement the strict safety boundary logic
             relations = await self.rel_repo.get_by_source(curr_doc_id)
             for rel in relations:

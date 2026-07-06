@@ -1,0 +1,97 @@
+{
+  "run_id": "2026-07-02_10-06-18",
+  "status": "NOT PRODUCTION READY",
+  "checklist": {
+    "Implemented": true,
+    "Runtime Executed": true,
+    "Runtime Verified": false,
+    "Regression Tested": true,
+    "Evidence Collected": true,
+    "No Critical Bugs": false,
+    "No Verifier Assumptions": true,
+    "No Placeholder Logic": true,
+    "No Unsupported PASS": false
+  },
+  "modules": [
+    {
+      "name": "01_Environment",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "02_Ingestion",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "03_Processing",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "04_Chunking",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "05_Embeddings",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "06_Database",
+      "status": "FAIL",
+      "classification": "Application Bug"
+    },
+    {
+      "name": "07_Planner",
+      "status": "FAIL",
+      "classification": "Application Bug"
+    },
+    {
+      "name": "08_Retrieval",
+      "status": "FAIL",
+      "classification": "Regression"
+    },
+    {
+      "name": "09_Prompt",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "10_LLM",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "11_Streaming",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "12_Conversation",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "13_Performance",
+      "status": "FAIL",
+      "classification": null
+    },
+    {
+      "name": "14_Stress",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "15_UI",
+      "status": "PASS",
+      "classification": null
+    },
+    {
+      "name": "16_Code_Audit",
+      "status": "PASS",
+      "classification": null
+    }
+  ]
+}

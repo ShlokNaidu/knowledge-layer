@@ -22,30 +22,35 @@ class SentenceTransformerEmbeddingProvider(BaseEmbeddingProvider):
         results = await self.embed_many([text])
         return results[0]
 
-    async def embed_many(self, texts: List[str]) -> List[EmbeddingResult]:
+    async def embed_many(self, texts: List[str], batch_size: int = 32) -> List[EmbeddingResult]:
         try:
             manager = LocalModelManager()
             model = await manager.get_embedding_model()
             
-            # Run the synchronous encode function in an executor to avoid blocking the event loop
-            embeddings = await asyncio.to_thread(
-                model.encode,
-                texts,
-                normalize_embeddings=True,
-                convert_to_numpy=True,
-                show_progress_bar=False
-            )
-            
             results = []
-            for i, emb in enumerate(embeddings):
-                results.append(
-                    EmbeddingResult(
-                        embedding=emb.tolist(),
-                        model_version=self.model_version,
-                        dimensions=self.dimensions,
-                        tokens_used=0 # tiktoken is not used here; len(texts) is roughly proportional
-                    )
+            
+            for i in range(0, len(texts), batch_size):
+                batch_texts = texts[i:i+batch_size]
+                
+                # Run the synchronous encode function in an executor to avoid blocking the event loop
+                embeddings = await asyncio.to_thread(
+                    model.encode,
+                    batch_texts,
+                    batch_size=batch_size,
+                    normalize_embeddings=True,
+                    convert_to_numpy=True,
+                    show_progress_bar=False
                 )
+                
+                for emb in embeddings:
+                    results.append(
+                        EmbeddingResult(
+                            embedding=emb.tolist(),
+                            model_version=self.model_version,
+                            dimensions=self.dimensions,
+                            tokens_used=0
+                        )
+                    )
             return results
         except Exception as e:
             logger.error("SentenceTransformer generation failed", error=str(e))

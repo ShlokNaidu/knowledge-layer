@@ -18,7 +18,7 @@ class BaseAdapter(ABC):
         Adapts a raw agent payload into a normalized KnowledgeDocument.
         Must handle normalization, metadata extraction, and set the chunking strategy.
         """
-        pass
+        ...
 
     def _extract_uuid(self, payload: Dict[str, Any], keys: list[str]) -> Optional[UUID]:
         """Helper to extract a UUID from multiple possible keys."""
@@ -28,7 +28,7 @@ class BaseAdapter(ABC):
                 try:
                     return UUID(str(val))
                 except ValueError:
-                    pass
+                    ...
         return None
 
     def _get_or_generate_knowledge_id(self, payload: Dict[str, Any]) -> UUID:

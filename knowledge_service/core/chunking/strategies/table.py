@@ -1,6 +1,7 @@
 from typing import List, Dict, Any
 from uuid import UUID
 from knowledge_service.core.chunking.base import BaseChunker
+from knowledge_service.core.chunking.strategies.recursive import RecursiveTokenChunker
 import tiktoken
 
 class TableChunker(BaseChunker):
@@ -54,12 +55,9 @@ class TableChunker(BaseChunker):
                     "metadata": metadata.copy()
                 })
         else:
-            # Fallback if not a recognized table format, just return it whole
-            results.append({
-                "document_id": document_id,
-                "chunk_text": text,
-                "chunk_index": 0,
-                "metadata": metadata.copy()
-            })
+            # Fallback if not a recognized table format, use recursive chunker
+            fallback_chunker = RecursiveTokenChunker(chunk_size=self.chunk_size)
+            fallback_chunks = fallback_chunker.chunk(text, document_id, metadata)
+            results.extend(fallback_chunks)
             
         return results

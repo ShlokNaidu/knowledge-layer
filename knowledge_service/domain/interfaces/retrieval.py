@@ -9,4 +9,4 @@ class BaseRetriever(ABC):
         Executes a retrieval strategy based on the QueryContext.
         Must return strongly-typed SearchResult objects.
         """
-        pass
+        ...

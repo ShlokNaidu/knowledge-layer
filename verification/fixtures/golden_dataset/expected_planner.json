@@ -1,0 +1,50 @@
+{
+  "q1": {
+    "intent": "GENERAL_QA",
+    "retrieval_strategy": "HYBRID",
+    "prompt_template": "qa.md",
+    "tool": "RetrieverTool"
+  },
+  "q2": {
+    "intent": "SUMMARY",
+    "retrieval_strategy": "HYBRID",
+    "prompt_template": "summary.md",
+    "tool": "RetrieverTool"
+  },
+  "q3": {
+    "intent": "KEYWORD_SEARCH",
+    "retrieval_strategy": "SPARSE",
+    "prompt_template": "keyword.md",
+    "tool": "RetrieverTool"
+  },
+  "q4": {
+    "intent": "COMPARISON",
+    "retrieval_strategy": "HYBRID",
+    "prompt_template": "comparison.md",
+    "tool": "RetrieverTool"
+  },
+  "q5": {
+    "intent": "TIMELINE",
+    "retrieval_strategy": "HYBRID",
+    "prompt_template": "qa.md",
+    "tool": "RetrieverTool"
+  },
+  "q6": {
+    "intent": "FACT_LOOKUP",
+    "retrieval_strategy": "DENSE",
+    "prompt_template": "qa.md",
+    "tool": "RetrieverTool"
+  },
+  "q7": {
+    "intent": "DOCUMENT_OVERVIEW",
+    "retrieval_strategy": "HYBRID",
+    "prompt_template": "summary.md",
+    "tool": "RetrieverTool"
+  },
+  "q8": {
+    "intent": "SECTION_LOOKUP",
+    "retrieval_strategy": "DENSE",
+    "prompt_template": "qa.md",
+    "tool": "RetrieverTool"
+  }
+}

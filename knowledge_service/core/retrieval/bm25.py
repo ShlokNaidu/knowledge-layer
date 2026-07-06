@@ -96,4 +96,14 @@ class BM25IndexManager:
             
         # Sort and return top_k
         scored_items.sort(key=lambda x: x["score"], reverse=True)
-        return scored_items[:top_k]
+        top_items = scored_items[:top_k]
+        
+        # Normalize scores to [0, 1] range using max-score normalization
+        # so they are comparable with the dense retriever's cosine similarity scores
+        if top_items:
+            max_score = top_items[0]["score"]
+            if max_score > 0:
+                for item in top_items:
+                    item["score"] = item["score"] / max_score
+                    
+        return top_items

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "q1",
+    "query": "What is this document about?",
+    "expected_chunk_keywords": [
+      "requests",
+      "const"
+    ]
+  },
+  {
+    "id": "q2",
+    "query": "Summarize the key points.",
+    "expected_chunk_keywords": [
+      "express",
+      "count"
+    ]
+  },
+  {
+    "id": "q3",
+    "query": "Find information about Python.",
+    "expected_chunk_keywords": [
+      "limit",
+      "window"
+    ]
+  },
+  {
+    "id": "q4",
+    "query": "Compare strategy A and strategy B.",
+    "expected_chunk_keywords": [
+      "timestamp",
+      "windowms"
+    ]
+  },
+  {
+    "id": "q5",
+    "query": "What is the timeline of events?",
+    "expected_chunk_keywords": [
+      "require",
+      "limiter"
+    ]
+  },
+  {
+    "id": "q6",
+    "query": "Give me a specific fact.",
+    "expected_chunk_keywords": [
+      "number",
+      "address"
+    ]
+  },
+  {
+    "id": "q7",
+    "query": "Provide an overview of the document.",
+    "expected_chunk_keywords": [
+      "within",
+      "parameter"
+    ]
+  },
+  {
+    "id": "q8",
+    "query": "Look up this section.",
+    "expected_chunk_keywords": [
+      "maximum",
+      "allowed"
+    ]
+  }
+]

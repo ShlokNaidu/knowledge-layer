@@ -5,7 +5,7 @@ class RetrievalSettings(BaseSettings):
     bm25_weight: float = 0.5
     dense_weight: float = 0.5
     rerank_top_n: int = 5
-    reranker_preload: bool = False
+    reranker_preload: bool = True
     
     model_config = SettingsConfigDict(env_prefix="RETRIEVAL_", env_file=".env", extra="ignore")
 

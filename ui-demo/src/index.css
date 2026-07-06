@@ -1,34 +1,104 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0f1115;
-  --color-surface: #1e1e24;
-  --color-border: #2e3039;
-  --color-primary: #10b981;
-  --color-primary-dark: #059669;
-  --color-text: #f3f4f6;
-  --color-text-muted: #9ca3af;
+  --font-sans: "Geist", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-background: #0F1115;
+  --color-sidebar: #13161B;
+  --color-surface: #181C22;
+  
+  --color-border-subtle: #1F242C;
+  --color-border-default: #2B313A;
+  --color-border-hover: #3A424E;
+
+  --color-text-primary: #F3F4F6;
+  --color-text-secondary: #B2BAC5;
+  --color-text-muted: #8C949E;
+
+  /* Semantic Trace Colors */
+  --color-trace-planner: #93C5FD;     /* Planner: Muted Blue (changed from lavender to match a clean look, or #A78BFA for Lavender) */
+  --color-trace-planner-text: #A78BFA;
+  --color-trace-chunking-text: #FBBF24;
+  --color-trace-embedding-text: #22D3EE;
+  --color-trace-retrieval-text: #34D399;
+  --color-trace-compression-text: #F87171;
+  --color-trace-llm-text: #2DD4BF;
+  --color-trace-streaming-text: #818CF8;
+  --color-trace-db-text: #FB923C;
+
+  /* We can define arbitrary colors via tailwind utilities directly */
 }
 
-body {
-  background-color: var(--color-background);
-  color: var(--color-text);
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  -webkit-font-smoothing: antialiased;
+@layer base {
+  @font-face {
+    font-family: 'Geist';
+    src: url('https://cdn.jsdelivr.net/fontsource/fonts/geist-sans@latest/latin-400-normal.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Geist';
+    src: url('https://cdn.jsdelivr.net/fontsource/fonts/geist-sans@latest/latin-500-normal.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'JetBrains Mono';
+    src: url('https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* Custom Scrollbar for professional look */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border-default);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-hover);
+  }
 }
 
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+/* Base utility overrides for minimal look */
+* {
+  outline: none !important;
 }
-::-webkit-scrollbar-track {
-  background: transparent;
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
-::-webkit-scrollbar-thumb {
-  background: var(--color-border);
-  border-radius: 4px;
+
+@keyframes slide-in-right {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
 }
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-text-muted);
+
+.animate-fade-in {
+  animation: fade-in 150ms ease-in-out forwards;
+}
+
+.animate-slide-in {
+  animation: slide-in-right 200ms ease-out forwards;
 }

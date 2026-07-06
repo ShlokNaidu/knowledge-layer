@@ -26,8 +26,10 @@ class ResearchAdapter(BaseAdapter):
         if not searchable_content:
             searchable_content = payload.get("content", str(payload))
             
+        doc_metadata = payload.get("metadata", {})
         metadata = {
-            "task_id": payload.get("task_id")
+            "task_id": payload.get("task_id"),
+            **doc_metadata
         }
         
         return KnowledgeDocument(

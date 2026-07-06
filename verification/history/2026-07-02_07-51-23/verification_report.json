@@ -1,0 +1,137 @@
+{
+  "run_id": "2026-07-02_07-51-23",
+  "timestamp": "2026-07-02T07:51:23.156331",
+  "overall_score": 85.71428571428571,
+  "final_verdict": "FAIL",
+  "metadata": {
+    "git_commit": "32886c44abdfcdd7e77f7e471a20d6bedf9dab1f",
+    "git_branch": "main",
+    "is_dirty": true,
+    "python_version": "3.14.5",
+    "os": "Windows",
+    "os_release": "11",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "ram_gb": 15.95,
+    "gpu": "GeForce GT 710",
+    "gpu_available": true,
+    "verification_mode": "full"
+  },
+  "modules": [
+    {
+      "status": "PASS",
+      "metrics": {
+        "passed_queries": 8,
+        "failed_queries": 0
+      },
+      "logs": [
+        "Query 'What is this document about?' matched planner expectations.",
+        "Query 'Summarize the key points.' matched planner expectations.",
+        "Query 'Find information about Python.' matched planner expectations.",
+        "Query 'Compare strategy A and strategy B.' matched planner expectations.",
+        "Query 'What is the timeline of events?' matched planner expectations.",
+        "Query 'Give me a specific fact.' matched planner expectations.",
+        "Query 'Provide an overview of the document.' matched planner expectations.",
+        "Query 'Look up this section.' matched planner expectations."
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "07_Planner",
+      "description": "Deterministically tests planner intent, routing, and template selection."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "total_retrieved_chunks": 0
+      },
+      "logs": [
+        "Query 'What is this document about?' -> retrieved 0 chunks.",
+        "Query 'Summarize the key points.' -> retrieved 0 chunks.",
+        "Query 'Find information about Python.' -> retrieved 0 chunks.",
+        "Query 'Compare strategy A and strategy B.' -> retrieved 0 chunks.",
+        "Query 'What is the timeline of events?' -> retrieved 0 chunks.",
+        "Query 'Give me a specific fact.' -> retrieved 0 chunks.",
+        "Query 'Provide an overview of the document.' -> retrieved 0 chunks.",
+        "Query 'Look up this section.' -> retrieved 0 chunks."
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "08_Retrieval",
+      "description": "Validates retrieval pipeline (RRF, CrossEncoder, Top-K bounds)."
+    },
+    {
+      "status": "PASS",
+      "metrics": {},
+      "logs": [
+        "LLM generation successful."
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "10_LLM",
+      "description": "Verifies generation capabilities, key rotation, and 429 backoff logic."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "ttft_ms": 50018.76759529114,
+        "tokens_sec": 247.08130588969922,
+        "total_tokens": 10
+      },
+      "logs": [
+        "TTFT: 50018.77ms, Tokens/Sec: 247.08"
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "11_Streaming",
+      "description": "Verifies SSE streaming and measures TTFT & Tokens/sec."
+    },
+    {
+      "status": "PASS",
+      "metrics": {
+        "turns_completed": 5
+      },
+      "logs": [
+        "Started session c31837f7-f0f6-4148-8b9e-5f31cd33bfa5",
+        "Completed 5 turns of conversation."
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "12_Conversation",
+      "description": "Verifies sliding window bounds and conversational history persistence."
+    },
+    {
+      "status": "FAIL",
+      "metrics": {
+        "tier_2_success_pct": 100.0,
+        "tier_2_latency": 104.09594988822937,
+        "tier_3_success_pct": 100.0,
+        "tier_3_latency": 102.19537401199341,
+        "tier_5_success_pct": 80.0,
+        "tier_5_latency": 138.9614815711975
+      },
+      "logs": [
+        "Starting 2 concurrent users (max 3 simultaneous LLM calls)...",
+        "Tier 2 passed: 2/2 succeeded in 104.10s",
+        "Starting 3 concurrent users (max 3 simultaneous LLM calls)...",
+        "Tier 3 passed: 3/3 succeeded in 102.20s",
+        "Starting 5 concurrent users (max 3 simultaneous LLM calls)..."
+      ],
+      "errors": [
+        "Tier 5 had 1 failures."
+      ],
+      "artifacts": {},
+      "name": "14_Stress",
+      "description": "Executes concurrent chat requests to verify memory stability and failovers."
+    },
+    {
+      "status": "PASS",
+      "metrics": {},
+      "logs": [
+        "UI index HTML rendered cleanly."
+      ],
+      "errors": [],
+      "artifacts": {},
+      "name": "15_UI",
+      "description": "Validates UI schemas and Developer Mode placeholders."
+    }
+  ]
+}

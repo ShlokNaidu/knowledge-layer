@@ -30,16 +30,33 @@ class DocumentAnalysisAdapter(BaseAdapter):
             "document_category": payload.get("document_category"),
             "author": doc_metadata.get("author"),
             "format": doc_metadata.get("format"),
-            "task_id": payload.get("task_id")
+            "task_id": payload.get("task_id"),
+            **doc_metadata
         }
         
+        # Extract dynamic chunking strategy from decision trace if available
+        decision_trace = metadata.get("decision_trace", {})
+        pipeline = decision_trace.get("chunking_pipeline", ["ADAPTIVE"])
+        # Attempt to map the first pipeline stage to a strategy
+        try:
+            primary_strategy = ChunkingStrategy[pipeline[-1]]
+        except (KeyError, IndexError):
+            primary_strategy = ChunkingStrategy.ADAPTIVE
+
+        # Document type fallback
+        doc_type_str = payload.get("document_type", "OTHER").upper()
+        try:
+            doc_type = DocumentType[doc_type_str]
+        except KeyError:
+            doc_type = DocumentType.OTHER
+
         return KnowledgeDocument(
             knowledge_id=knowledge_id,
             source_agent=AgentType.DOCUMENT_ANALYSIS,
-            document_type=DocumentType.TABLE,  # Using TABLE as the chunking target
+            document_type=doc_type,
             title=doc_metadata.get("title", "Document Analysis"),
             raw_content=payload,
             searchable_content=searchable_content.strip(),
             metadata={k: v for k, v in metadata.items() if v is not None},
-            chunking_strategy=ChunkingStrategy.TABLE
+            chunking_strategy=primary_strategy
         )

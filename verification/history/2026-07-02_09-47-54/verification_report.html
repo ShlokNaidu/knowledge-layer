@@ -1,0 +1,759 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verification Report</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding: 2rem; color: #333; max-width: 1200px; margin: 0 auto; }
+        .pass { color: #155724; background-color: #d4edda; border-color: #c3e6cb; }
+        .fail { color: #721c24; background-color: #f8d7da; border-color: #f5c6cb; }
+        .partial { color: #856404; background-color: #fff3cd; border-color: #ffeeba; }
+        .badge { padding: 0.25rem 0.5rem; border-radius: 0.25rem; font-weight: bold; }
+        .module { margin-bottom: 2rem; padding: 1.5rem; border: 1px solid #ddd; border-radius: 0.5rem; }
+        .module-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+        pre { background: #f4f4f4; padding: 1rem; border-radius: 0.25rem; overflow-x: auto; font-size: 0.9em; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+        th, td { padding: 0.75rem; border-bottom: 1px solid #dee2e6; text-align: left; }
+        .evidence-box { background: #f8f9fa; border-left: 4px solid #007bff; padding: 1rem; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <h1>Document Intelligence Service - Verification Report</h1>
+    <h2>Verdict: <span class="badge fail">NOT PRODUCTION READY</span></h2>
+    <hr>
+    
+    <h3>Production Readiness Checklist</h3>
+    <table>
+        <tr><th>Condition</th><th>Status</th></tr>
+        
+        <tr><td>Implemented</td><td>✅</td></tr>
+        
+        <tr><td>Runtime Executed</td><td>✅</td></tr>
+        
+        <tr><td>Runtime Verified</td><td>❌</td></tr>
+        
+        <tr><td>Regression Tested</td><td>✅</td></tr>
+        
+        <tr><td>Evidence Collected</td><td>✅</td></tr>
+        
+        <tr><td>No Critical Bugs</td><td>❌</td></tr>
+        
+        <tr><td>No Verifier Assumptions</td><td>✅</td></tr>
+        
+        <tr><td>No Placeholder Logic</td><td>✅</td></tr>
+        
+        <tr><td>No Unsupported PASS</td><td>❌</td></tr>
+        
+    </table>
+    
+    <h3>Environment Metadata</h3>
+    <table>
+        
+        <tr><th>git_commit</th><td>32886c44abdfcdd7e77f7e471a20d6bedf9dab1f</td></tr>
+        
+        <tr><th>git_branch</th><td>main</td></tr>
+        
+        <tr><th>is_dirty</th><td>True</td></tr>
+        
+        <tr><th>python_version</th><td>3.14.5</td></tr>
+        
+        <tr><th>os</th><td>Windows</td></tr>
+        
+        <tr><th>os_release</th><td>11</td></tr>
+        
+        <tr><th>cpu</th><td>Intel64 Family 6 Model 158 Stepping 10, GenuineIntel</td></tr>
+        
+        <tr><th>ram_gb</th><td>15.95</td></tr>
+        
+        <tr><th>gpu</th><td>GeForce GT 710</td></tr>
+        
+        <tr><th>gpu_available</th><td>True</td></tr>
+        
+        <tr><th>verification_mode</th><td>full</td></tr>
+        
+    </table>
+    
+    <h3>Modules</h3>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>01_Environment</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies API, PostgreSQL, models, and dependencies are loaded.</p>
+        
+        
+        <h4><span style="color:red">Classification: Infrastructure Error</span></h4>
+        
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Failed to reach API: ConnectError('All connection attempts failed')</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Native DB connection successful.</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>02_Ingestion</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Ingests the Golden Dataset via the REST API.</p>
+        
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>ingested</strong>: 0</li>
+            
+            <li><strong>failed</strong>: 15</li>
+            
+            <li><strong>total_bytes</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Exception on response_1.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on response_2.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on response_1.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on response_2.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on output_1.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on output_2.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on output_3.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on doc_0fe25720e2c3.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on doc_1d024c512d1a.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on doc_1e1dd69abfce.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on Report_create_me_detailed_research_on_20260625_112353.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on Report_how_will_ai_affect_employment_20260624_164648.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on Report_What_is_the_impact_of_using_ai_20260629_164446.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on a76e738f-30b8-4d28-9e86-c27512c889d7_report.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on a83ba76e-d20e-403a-97f7-b563fc3e602b_report.json: ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">No documents were ingested!</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>03_Processing</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies metadata extraction, cleaning, and normalization.</p>
+        
+        
+        <h4><span style="color:red">Classification: Verification Failure</span></h4>
+        
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Unhandled exception: All connection attempts failed</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>04_Chunking</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Validates chunk sizes, distributions, and chunker execution.</p>
+        
+        
+        <h4><span style="color:red">Classification: Verification Failure</span></h4>
+        
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Unhandled exception: All connection attempts failed</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>05_Embeddings</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Checks vector integrity, orphan embeddings, and missing embeddings.</p>
+        
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>total_embeddings</strong>: 224</li>
+            
+            <li><strong>orphan_embeddings</strong>: 0</li>
+            
+            <li><strong>missing_embeddings</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Embeddings intact. Missing: 0, Orphans: 0</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>06_Database</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Validates SQL execution plans, schema integrity, and writes EXPLAIN traces.</p>
+        
+        
+        <h4><span style="color:red">Classification: Application Bug</span></h4>
+        
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Failed to generate query plans or check integrity: ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'>: relation "knowledge_documents" does not exist')</li>
+            
+        </ul>
+        
+        
+        
+        <div class="evidence-box">
+            <h4>Evidence</h4>
+            
+            <ul>
+                
+                <li>Saved EXPLAIN ANALYZE for vector search.</li>
+                
+            </ul>
+            
+            
+            <ul>
+                
+                <li><i>Artifact:</i> verification/artifacts/sql/vector_search.txt</li>
+                
+            </ul>
+            
+        </div>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>07_Planner</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Deterministically tests planner intent, routing, and template selection.</p>
+        
+        
+        <h4><span style="color:red">Classification: Infrastructure Error</span></h4>
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>passed_queries</strong>: 0</li>
+            
+            <li><strong>failed_queries</strong>: 8</li>
+            
+            <li><strong>determinism_runs</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Exception on query 'What is this document about?': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Summarize the key points.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Find information about Python.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Compare strategy A and strategy B.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'What is the timeline of events?': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Give me a specific fact.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Provide an overview of the document.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Look up this section.': ConnectError('All connection attempts failed')</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>08_Retrieval</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Validates retrieval pipeline (RRF, CrossEncoder, Top-K bounds, relevance).</p>
+        
+        
+        <h4><span style="color:red">Classification: Infrastructure Error</span></h4>
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>total_retrieved_chunks</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Exception on query 'What is this document about?': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Summarize the key points.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Find information about Python.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Compare strategy A and strategy B.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'What is the timeline of events?': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Give me a specific fact.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Provide an overview of the document.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Look up this section.': ConnectError('All connection attempts failed')</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>09_Prompt</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Validates prompt synthesis and saves prompt artifacts.</p>
+        
+        
+        <h4><span style="color:red">Classification: Infrastructure Error</span></h4>
+        
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Exception on query 'What is this document about?': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Summarize the key points.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Find information about Python.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Compare strategy A and strategy B.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'What is the timeline of events?': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Give me a specific fact.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Provide an overview of the document.': ConnectError('All connection attempts failed')</li>
+            
+            <li style="color: red;">Exception on query 'Look up this section.': ConnectError('All connection attempts failed')</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>10_LLM</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies generation capabilities, key rotation, and 429 backoff logic.</p>
+        
+        
+        <h4><span style="color:red">Classification: Infrastructure Error</span></h4>
+        
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Exception during LLM test: ConnectError('All connection attempts failed')</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>11_Streaming</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies SSE streaming and measures TTFT & Tokens/sec.</p>
+        
+        
+        <h4><span style="color:red">Classification: Infrastructure Error</span></h4>
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>ttft_ms</strong>: 0</li>
+            
+            <li><strong>tokens_sec</strong>: 0.0</li>
+            
+            <li><strong>total_tokens</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Exception during streaming test: ConnectError('All connection attempts failed')</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>12_Conversation</h3>
+            <span class="badge fail">FAIL</span>
+        </div>
+        <p>Verifies sliding window bounds and conversational history persistence.</p>
+        
+        
+        <h4><span style="color:red">Classification: Infrastructure Error</span></h4>
+        
+        
+        
+        
+        
+        <h4>Errors</h4>
+        <ul>
+            
+            <li style="color: red;">Exception during conversation test: ConnectError('All connection attempts failed')</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>13_Performance</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Aggregates and reports latency statistics collected across modules.</p>
+        
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>01_Environment_health_check_avg_ms</strong>: 2477.3404598236084</li>
+            
+            <li><strong>01_Environment_db_check_avg_ms</strong>: 82.35454559326172</li>
+            
+            <li><strong>global_execute_01_Environment_avg_ms</strong>: 2560.532808303833</li>
+            
+            <li><strong>02_Ingestion_golden_ingestion_avg_ms</strong>: 31034.379959106445</li>
+            
+            <li><strong>global_execute_02_Ingestion_avg_ms</strong>: 31035.561561584473</li>
+            
+            <li><strong>03_Processing_metadata_validation_avg_ms</strong>: 2401.2694358825684</li>
+            
+            <li><strong>global_execute_03_Processing_avg_ms</strong>: 2485.584020614624</li>
+            
+            <li><strong>04_Chunking_chunk_distribution_avg_ms</strong>: 2372.9114532470703</li>
+            
+            <li><strong>global_execute_04_Chunking_avg_ms</strong>: 2377.1300315856934</li>
+            
+            <li><strong>05_Embeddings_vector_integrity_avg_ms</strong>: 24.579286575317383</li>
+            
+            <li><strong>global_execute_05_Embeddings_avg_ms</strong>: 24.641036987304688</li>
+            
+            <li><strong>06_Database_explain_analyze_avg_ms</strong>: 14.02592658996582</li>
+            
+            <li><strong>global_execute_06_Database_avg_ms</strong>: 14.308929443359375</li>
+            
+            <li><strong>07_Planner_planner_validation_avg_ms</strong>: 16703.71103286743</li>
+            
+            <li><strong>global_execute_07_Planner_avg_ms</strong>: 16704.817295074463</li>
+            
+            <li><strong>08_Retrieval_retrieval_validation_avg_ms</strong>: 16660.370349884033</li>
+            
+            <li><strong>global_execute_08_Retrieval_avg_ms</strong>: 16662.099838256836</li>
+            
+            <li><strong>09_Prompt_prompt_validation_avg_ms</strong>: 16660.677909851074</li>
+            
+            <li><strong>global_execute_09_Prompt_avg_ms</strong>: 16662.256240844727</li>
+            
+            <li><strong>10_LLM_llm_generation_avg_ms</strong>: 2380.2409172058105</li>
+            
+            <li><strong>global_execute_10_LLM_avg_ms</strong>: 2382.7857971191406</li>
+            
+            <li><strong>11_Streaming_streaming_metrics_avg_ms</strong>: 2491.8551445007324</li>
+            
+            <li><strong>global_execute_11_Streaming_avg_ms</strong>: 2492.626428604126</li>
+            
+            <li><strong>12_Conversation_multi_turn_chat_avg_ms</strong>: 2387.491226196289</li>
+            
+            <li><strong>global_execute_12_Conversation_avg_ms</strong>: 2390.061616897583</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>01_Environment_health_check: avg 2477.34ms (count: 1)
+01_Environment_db_check: avg 82.35ms (count: 1)
+global_execute_01_Environment: avg 2560.53ms (count: 1)
+02_Ingestion_golden_ingestion: avg 31034.38ms (count: 1)
+global_execute_02_Ingestion: avg 31035.56ms (count: 1)
+03_Processing_metadata_validation: avg 2401.27ms (count: 1)
+global_execute_03_Processing: avg 2485.58ms (count: 1)
+04_Chunking_chunk_distribution: avg 2372.91ms (count: 1)
+global_execute_04_Chunking: avg 2377.13ms (count: 1)
+05_Embeddings_vector_integrity: avg 24.58ms (count: 1)
+global_execute_05_Embeddings: avg 24.64ms (count: 1)
+06_Database_explain_analyze: avg 14.03ms (count: 1)
+global_execute_06_Database: avg 14.31ms (count: 1)
+07_Planner_planner_validation: avg 16703.71ms (count: 1)
+global_execute_07_Planner: avg 16704.82ms (count: 1)
+08_Retrieval_retrieval_validation: avg 16660.37ms (count: 1)
+global_execute_08_Retrieval: avg 16662.10ms (count: 1)
+09_Prompt_prompt_validation: avg 16660.68ms (count: 1)
+global_execute_09_Prompt: avg 16662.26ms (count: 1)
+10_LLM_llm_generation: avg 2380.24ms (count: 1)
+global_execute_10_LLM: avg 2382.79ms (count: 1)
+11_Streaming_streaming_metrics: avg 2491.86ms (count: 1)
+global_execute_11_Streaming: avg 2492.63ms (count: 1)
+12_Conversation_multi_turn_chat: avg 2387.49ms (count: 1)
+global_execute_12_Conversation: avg 2390.06ms (count: 1)</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>14_Stress</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Executes concurrent chat requests to verify memory stability and failovers.</p>
+        
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>tier_2_success_pct</strong>: 100.0</li>
+            
+            <li><strong>tier_2_latency</strong>: 1.9933125972747803</li>
+            
+            <li><strong>tier_3_success_pct</strong>: 100.0</li>
+            
+            <li><strong>tier_3_latency</strong>: 1.8032569885253906</li>
+            
+            <li><strong>tier_5_success_pct</strong>: 100.0</li>
+            
+            <li><strong>tier_5_latency</strong>: 2.721238613128662</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        
+        
+        <h4>Logs</h4>
+        <pre>Starting 2 concurrent users (max 3 simultaneous LLM calls)...
+Tier 2 passed: 2/2 succeeded in 1.99s (0% failures, within 20% threshold)
+Starting 3 concurrent users (max 3 simultaneous LLM calls)...
+Tier 3 passed: 3/3 succeeded in 1.80s (0% failures, within 20% threshold)
+Starting 5 concurrent users (max 3 simultaneous LLM calls)...
+Tier 5 passed: 5/5 succeeded in 2.72s (0% failures, within 20% threshold)</pre>
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>15_UI</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Validates UI schemas and Developer Mode placeholders.</p>
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="evidence-box">
+            <h4>Evidence</h4>
+            
+            <ul>
+                
+                <li>GET /docs returned 200 OK (1016 bytes).</li>
+                
+                <li>GET /openapi.json returned 200 OK (6484 bytes).</li>
+                
+                <li>openapi.json parsed successfully, valid schema detected.</li>
+                
+                <li>GET /api/v1/knowledge/health returned 200 OK (364 bytes).</li>
+                
+            </ul>
+            
+            
+        </div>
+        
+        
+        
+    </div>
+    
+    <div class="module">
+        <div class="module-header">
+            <h3>16_Code_Audit</h3>
+            <span class="badge pass">PASS</span>
+        </div>
+        <p>Statically verifies all abstract interfaces are implemented and no placeholder pass/... logic exists in concrete methods.</p>
+        
+        
+        
+        
+        <h4>Metrics</h4>
+        <ul>
+            
+            <li><strong>files_scanned</strong>: 88</li>
+            
+            <li><strong>violations_found</strong>: 0</li>
+            
+        </ul>
+        
+        
+        
+        
+        
+        <div class="evidence-box">
+            <h4>Evidence</h4>
+            
+            <ul>
+                
+                <li>Scanned 88 Python files.</li>
+                
+                <li>No unauthorized placeholder logic found.</li>
+                
+            </ul>
+            
+            
+        </div>
+        
+        
+        
+    </div>
+    
+</body>
+</html>

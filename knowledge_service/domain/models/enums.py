@@ -26,6 +26,10 @@ class ChunkingStrategy(str, Enum):
     CODE = 'CODE'
     TABLE = 'TABLE'
     CUSTOM = 'CUSTOM'
+    SEMANTIC = 'SEMANTIC'
+    SLIDING_WINDOW = 'SLIDING_WINDOW'
+    ADAPTIVE = 'ADAPTIVE'
+    HYBRID = 'HYBRID'
 
 class RetrievalStrategy(str, Enum):
     DENSE = 'DENSE'
